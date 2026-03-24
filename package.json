@@ -1,0 +1,12 @@
+{
+  "name": "widelab-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --filter starter dev",
+    "build": "pnpm --filter starter build",
+    "preview": "pnpm --filter starter preview"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  }
+}
