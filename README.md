@@ -6,10 +6,12 @@ A prototype workspace for building apps with the Widelab Design System using AI 
 
 **Prerequisites:** [Node.js](https://nodejs.org) and [pnpm](https://pnpm.io/installation)
 
-```bash
-pnpm install
-pnpm dev
-```
+1. Clone the repository - https://github.com/widelab-development/wideset-test-template.git
+2. Navigate to the repository - cd wideset-test-template
+3. Install dependencies - pnpm install
+4. Start the development server - pnpm dev
+5. Open the application - http://localhost:5173
+
 
 Open [http://localhost:5173](http://localhost:5173) — you're live.
 
