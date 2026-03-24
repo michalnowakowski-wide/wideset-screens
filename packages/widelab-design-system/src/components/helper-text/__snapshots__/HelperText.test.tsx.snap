@@ -1,0 +1,41 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`HelperText Snapshots > matches snapshot for state default 1`] = `
+<span
+  class="typography-body-sm flex items-center gap-3 text-static-subtle"
+>
+  Helper text
+</span>
+`;
+
+exports[`HelperText Snapshots > matches snapshot for state error 1`] = `
+<span
+  class="typography-body-sm flex items-center gap-3 text-semantic-negative"
+>
+  Helper text
+</span>
+`;
+
+exports[`HelperText Snapshots > matches snapshot for state success 1`] = `
+<span
+  class="typography-body-sm flex items-center gap-3 text-semantic-positive"
+>
+  Helper text
+</span>
+`;
+
+exports[`HelperText Snapshots > matches snapshot for state warning 1`] = `
+<span
+  class="typography-body-sm flex items-center gap-3 text-semantic-notice"
+>
+  Helper text
+</span>
+`;
+
+exports[`HelperText Snapshots > matches snapshot without icon 1`] = `
+<span
+  class="typography-body-sm flex items-center gap-3 text-semantic-negative"
+>
+  Helper text
+</span>
+`;

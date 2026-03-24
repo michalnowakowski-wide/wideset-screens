@@ -10,12 +10,9 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@widelab-development/design-system": "workspace:*",
     "react": "^19.2.4",
     "react-dom": "^19.2.4"
-  },
-  "//": "Uncomment below after copying DS into packages/widelab-design-system",
-  "/_dependencies": {
-    "@widelab-development/design-system": "workspace:*"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.4",

@@ -1,0 +1,169 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`FormField Snapshots > matches snapshot for default form field 1`] = `
+<div
+  class="flex flex-col gap-1.5"
+>
+  <div
+    class=""
+  >
+    <div
+      class="flex flex-wrap items-start gap-3 w-fit"
+    >
+      <div
+        class="flex min-w-0 flex-1 items-center gap-3"
+      >
+        <label
+          class="text-static-strong typography-label-strong-sm flex min-w-0 flex-wrap items-center gap-3"
+        >
+          <span
+            class="min-w-0 break-words"
+          >
+            Label
+          </span>
+        </label>
+      </div>
+    </div>
+  </div>
+  <div
+    class="flex flex-col gap-1.5"
+  >
+    <div>
+      Child
+    </div>
+    <span
+      class="typography-body-sm flex items-center gap-3 text-static-subtle"
+    >
+      Help
+    </span>
+  </div>
+</div>
+`;
+
+exports[`FormField Snapshots > matches snapshot for horizontal variant 1`] = `
+<div
+  class="flex flex-row items-start gap-5"
+>
+  <div
+    class="flex w-full max-w-40 shrink-0 flex-col gap-5"
+  >
+    <div
+      class="flex flex-wrap items-start gap-3 w-fit"
+    >
+      <div
+        class="flex min-w-0 flex-1 items-center gap-3"
+      >
+        <label
+          class="text-static-strong typography-label-strong-sm flex min-w-0 flex-wrap items-center gap-3"
+        >
+          <span
+            class="min-w-0 break-words"
+          >
+            Label
+          </span>
+        </label>
+      </div>
+    </div>
+    <span
+      class="typography-body-sm flex items-center gap-3 text-static-subtle"
+    >
+      Description
+    </span>
+  </div>
+  <div
+    class="flex flex-col gap-1.5 min-w-0 flex-1"
+  >
+    <div>
+      Child
+    </div>
+  </div>
+</div>
+`;
+
+exports[`FormField Snapshots > matches snapshot with error and icon 1`] = `
+<div
+  class="flex flex-col gap-1.5"
+>
+  <div
+    class=""
+  >
+    <div
+      class="flex flex-wrap items-start gap-3 w-fit"
+    >
+      <div
+        class="flex min-w-0 flex-1 items-center gap-3"
+      >
+        <label
+          class="text-static-strong typography-label-strong-sm flex min-w-0 flex-wrap items-center gap-3"
+        >
+          <span
+            class="min-w-0 break-words"
+          >
+            Email
+          </span>
+        </label>
+      </div>
+    </div>
+  </div>
+  <div
+    class="flex flex-col gap-1.5"
+  >
+    <div>
+      Child
+    </div>
+    <span
+      class="typography-body-sm flex items-center gap-3 text-semantic-negative"
+    >
+      <svg
+        class="h-control-sm w-control-sm text-semantic-negative"
+        fill="none"
+        height="1em"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m1 15h-2v-2h2zm0-4h-2V7h2z"
+          fill="currentColor"
+        />
+      </svg>
+      Invalid email
+    </span>
+  </div>
+</div>
+`;
+
+exports[`FormField Snapshots > matches snapshot with fieldset 1`] = `
+<fieldset
+  class="flex flex-col gap-1.5"
+>
+  <div
+    class=""
+  >
+    <div
+      class="flex flex-wrap items-start gap-3 w-fit"
+    >
+      <div
+        class="flex min-w-0 flex-1 items-center gap-3"
+      >
+        <label
+          class="text-static-strong typography-label-strong-sm flex min-w-0 flex-wrap items-center gap-3"
+        >
+          <span
+            class="min-w-0 break-words"
+          >
+            Label
+          </span>
+        </label>
+      </div>
+    </div>
+  </div>
+  <div
+    class="flex flex-col gap-1.5"
+  >
+    <div>
+      Child
+    </div>
+  </div>
+</fieldset>
+`;

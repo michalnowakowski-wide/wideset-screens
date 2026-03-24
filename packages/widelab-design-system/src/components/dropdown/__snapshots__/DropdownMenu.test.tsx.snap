@@ -1,0 +1,212 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`DropdownMenu > DropdownMenu Snapshots > matches snapshot for basic dropdown 1`] = `
+<div
+  aria-labelledby="radix-_r_b_"
+  aria-orientation="vertical"
+  class="rounded-container-sm p-3 outline-hidden bg-static-overlay text-dynamic-secondary-default shadow-elevation-md data-[state=open]:animate-in data-[state=open]:fade-in-0 data-[state=open]:zoom-in-95 data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=closed]:zoom-out-95 data-[side=bottom]:slide-in-from-top-2 data-[side=left]:slide-in-from-right-2 data-[side=right]:slide-in-from-left-2 data-[side=top]:slide-in-from-bottom-2"
+  data-align="center"
+  data-orientation="vertical"
+  data-radix-menu-content=""
+  data-side="bottom"
+  data-state="open"
+  dir="ltr"
+  id="radix-_r_c_"
+  role="menu"
+  style="outline: none; --radix-dropdown-menu-content-transform-origin: var(--radix-popper-transform-origin); --radix-dropdown-menu-content-available-width: var(--radix-popper-available-width); --radix-dropdown-menu-content-available-height: var(--radix-popper-available-height); --radix-dropdown-menu-trigger-width: var(--radix-popper-anchor-width); --radix-dropdown-menu-trigger-height: var(--radix-popper-anchor-height); pointer-events: auto;"
+  tabindex="-1"
+>
+  <div
+    class="rounded-control-medium typography-label-strong-sm flex cursor-pointer flex-row items-center justify-between gap-5 px-5 py-3 focus:outline-none aria-disabled:cursor-default aria-disabled:bg-none aria-disabled:select-none bg-dynamic-secondary-alpha-default text-dynamic-secondary-default hover:not-aria-disabled:bg-dynamic-secondary-alpha-hover hover:not-aria-disabled:text-dynamic-secondary-hover active:not-aria-disabled:bg-dynamic-secondary-alpha-pressed active:not-aria-disabled:text-dynamic-secondary-pressed focus:not-aria-disabled:bg-dynamic-secondary-alpha-hover focus:not-aria-disabled:text-dynamic-secondary-default data-[state=checked]:not-aria-disabled:bg-dynamic-primary-alpha-strong-default aria-disabled:text-dynamic-secondary-disabled outline-hidden"
+    data-orientation="vertical"
+    data-radix-collection-item=""
+    role="menuitem"
+    tabindex="-1"
+  >
+    <div
+      class="typography-label-sm min-w-0 flex-1 truncate"
+    >
+      Item 1
+    </div>
+  </div>
+  <div
+    class="rounded-control-medium typography-label-strong-sm flex cursor-pointer flex-row items-center justify-between gap-5 px-5 py-3 focus:outline-none aria-disabled:cursor-default aria-disabled:bg-none aria-disabled:select-none bg-dynamic-secondary-alpha-default text-dynamic-secondary-default hover:not-aria-disabled:bg-dynamic-secondary-alpha-hover hover:not-aria-disabled:text-dynamic-secondary-hover active:not-aria-disabled:bg-dynamic-secondary-alpha-pressed active:not-aria-disabled:text-dynamic-secondary-pressed focus:not-aria-disabled:bg-dynamic-secondary-alpha-hover focus:not-aria-disabled:text-dynamic-secondary-default data-[state=checked]:not-aria-disabled:bg-dynamic-primary-alpha-strong-default aria-disabled:text-dynamic-secondary-disabled outline-hidden"
+    data-orientation="vertical"
+    data-radix-collection-item=""
+    role="menuitem"
+    tabindex="-1"
+  >
+    <div
+      class="typography-label-sm min-w-0 flex-1 truncate"
+    >
+      Item 2
+    </div>
+  </div>
+  <div
+    class="rounded-control-medium typography-label-strong-sm flex cursor-pointer flex-row items-center justify-between gap-5 px-5 py-3 focus:outline-none aria-disabled:cursor-default aria-disabled:bg-none aria-disabled:select-none bg-dynamic-secondary-alpha-default text-dynamic-secondary-default hover:not-aria-disabled:bg-dynamic-secondary-alpha-hover hover:not-aria-disabled:text-dynamic-secondary-hover active:not-aria-disabled:bg-dynamic-secondary-alpha-pressed active:not-aria-disabled:text-dynamic-secondary-pressed focus:not-aria-disabled:bg-dynamic-secondary-alpha-hover focus:not-aria-disabled:text-dynamic-secondary-default data-[state=checked]:not-aria-disabled:bg-dynamic-primary-alpha-strong-default aria-disabled:text-dynamic-secondary-disabled outline-hidden"
+    data-orientation="vertical"
+    data-radix-collection-item=""
+    role="menuitem"
+    tabindex="-1"
+  >
+    <div
+      class="typography-label-sm min-w-0 flex-1 truncate"
+    >
+      Item 3
+    </div>
+  </div>
+</div>
+`;
+
+exports[`DropdownMenu > DropdownMenu Snapshots > matches snapshot for dropdown with danger variant item 1`] = `
+<div
+  aria-labelledby="radix-_r_n_"
+  aria-orientation="vertical"
+  class="rounded-container-sm p-3 outline-hidden bg-static-overlay text-dynamic-secondary-default shadow-elevation-md data-[state=open]:animate-in data-[state=open]:fade-in-0 data-[state=open]:zoom-in-95 data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=closed]:zoom-out-95 data-[side=bottom]:slide-in-from-top-2 data-[side=left]:slide-in-from-right-2 data-[side=right]:slide-in-from-left-2 data-[side=top]:slide-in-from-bottom-2"
+  data-align="center"
+  data-orientation="vertical"
+  data-radix-menu-content=""
+  data-side="bottom"
+  data-state="open"
+  dir="ltr"
+  id="radix-_r_o_"
+  role="menu"
+  style="outline: none; --radix-dropdown-menu-content-transform-origin: var(--radix-popper-transform-origin); --radix-dropdown-menu-content-available-width: var(--radix-popper-available-width); --radix-dropdown-menu-content-available-height: var(--radix-popper-available-height); --radix-dropdown-menu-trigger-width: var(--radix-popper-anchor-width); --radix-dropdown-menu-trigger-height: var(--radix-popper-anchor-height); pointer-events: auto;"
+  tabindex="-1"
+>
+  <div
+    class="rounded-control-medium typography-label-strong-sm flex cursor-pointer flex-row items-center justify-between gap-5 px-5 py-3 focus:outline-none aria-disabled:cursor-default aria-disabled:bg-none aria-disabled:select-none bg-dynamic-danger-alpha-default text-dynamic-danger-default hover:not-aria-disabled:bg-dynamic-danger-alpha-hover hover:not-aria-disabled:text-dynamic-danger-hover active:not-aria-disabled:bg-dynamic-danger-alpha-pressed active:not-aria-disabled:text-dynamic-danger-pressed focus:not-aria-disabled:bg-dynamic-background-danger-alpha-default focus:not-aria-disabled:text-dynamic-danger-default data-[state=checked]:not-aria-disabled:bg-dynamic-danger-alpha-strong-default data-[state=checked]:not-aria-disabled:text-dynamic-danger-default aria-disabled:text-dynamic-danger-disabled outline-hidden"
+    data-orientation="vertical"
+    data-radix-collection-item=""
+    role="menuitem"
+    tabindex="-1"
+  >
+    <div
+      class="typography-label-sm min-w-0 flex-1 truncate"
+    >
+      Danger Item
+    </div>
+  </div>
+</div>
+`;
+
+exports[`DropdownMenu > DropdownMenu Snapshots > matches snapshot for dropdown with disabled item 1`] = `
+<div
+  aria-labelledby="radix-_r_q_"
+  aria-orientation="vertical"
+  class="rounded-container-sm p-3 outline-hidden bg-static-overlay text-dynamic-secondary-default shadow-elevation-md data-[state=open]:animate-in data-[state=open]:fade-in-0 data-[state=open]:zoom-in-95 data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=closed]:zoom-out-95 data-[side=bottom]:slide-in-from-top-2 data-[side=left]:slide-in-from-right-2 data-[side=right]:slide-in-from-left-2 data-[side=top]:slide-in-from-bottom-2"
+  data-align="center"
+  data-orientation="vertical"
+  data-radix-menu-content=""
+  data-side="bottom"
+  data-state="open"
+  dir="ltr"
+  id="radix-_r_r_"
+  role="menu"
+  style="outline: none; --radix-dropdown-menu-content-transform-origin: var(--radix-popper-transform-origin); --radix-dropdown-menu-content-available-width: var(--radix-popper-available-width); --radix-dropdown-menu-content-available-height: var(--radix-popper-available-height); --radix-dropdown-menu-trigger-width: var(--radix-popper-anchor-width); --radix-dropdown-menu-trigger-height: var(--radix-popper-anchor-height); pointer-events: auto;"
+  tabindex="-1"
+>
+  <div
+    aria-disabled="true"
+    class="rounded-control-medium typography-label-strong-sm flex cursor-pointer flex-row items-center justify-between gap-5 px-5 py-3 focus:outline-none aria-disabled:cursor-default aria-disabled:bg-none aria-disabled:select-none bg-dynamic-secondary-alpha-default text-dynamic-secondary-default hover:not-aria-disabled:bg-dynamic-secondary-alpha-hover hover:not-aria-disabled:text-dynamic-secondary-hover active:not-aria-disabled:bg-dynamic-secondary-alpha-pressed active:not-aria-disabled:text-dynamic-secondary-pressed focus:not-aria-disabled:bg-dynamic-secondary-alpha-hover focus:not-aria-disabled:text-dynamic-secondary-default data-[state=checked]:not-aria-disabled:bg-dynamic-primary-alpha-strong-default aria-disabled:text-dynamic-secondary-disabled outline-hidden"
+    data-disabled=""
+    data-orientation="vertical"
+    data-radix-collection-item=""
+    role="menuitem"
+    tabindex="-1"
+  >
+    <div
+      class="typography-label-sm min-w-0 flex-1 truncate"
+    >
+      Disabled Item
+    </div>
+  </div>
+</div>
+`;
+
+exports[`DropdownMenu > DropdownMenu Snapshots > matches snapshot for dropdown with label 1`] = `
+<div
+  aria-labelledby="radix-_r_k_"
+  aria-orientation="vertical"
+  class="rounded-container-sm p-3 outline-hidden bg-static-overlay text-dynamic-secondary-default shadow-elevation-md data-[state=open]:animate-in data-[state=open]:fade-in-0 data-[state=open]:zoom-in-95 data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=closed]:zoom-out-95 data-[side=bottom]:slide-in-from-top-2 data-[side=left]:slide-in-from-right-2 data-[side=right]:slide-in-from-left-2 data-[side=top]:slide-in-from-bottom-2"
+  data-align="center"
+  data-orientation="vertical"
+  data-radix-menu-content=""
+  data-side="bottom"
+  data-state="open"
+  dir="ltr"
+  id="radix-_r_l_"
+  role="menu"
+  style="outline: none; --radix-dropdown-menu-content-transform-origin: var(--radix-popper-transform-origin); --radix-dropdown-menu-content-available-width: var(--radix-popper-available-width); --radix-dropdown-menu-content-available-height: var(--radix-popper-available-height); --radix-dropdown-menu-trigger-width: var(--radix-popper-anchor-width); --radix-dropdown-menu-trigger-height: var(--radix-popper-anchor-height); pointer-events: auto;"
+  tabindex="-1"
+>
+  <div
+    class="typography-label-sm text-dynamic-secondary-default px-2 py-1.5"
+  >
+    Group 1
+  </div>
+  <div
+    class="rounded-control-medium typography-label-strong-sm flex cursor-pointer flex-row items-center justify-between gap-5 px-5 py-3 focus:outline-none aria-disabled:cursor-default aria-disabled:bg-none aria-disabled:select-none bg-dynamic-secondary-alpha-default text-dynamic-secondary-default hover:not-aria-disabled:bg-dynamic-secondary-alpha-hover hover:not-aria-disabled:text-dynamic-secondary-hover active:not-aria-disabled:bg-dynamic-secondary-alpha-pressed active:not-aria-disabled:text-dynamic-secondary-pressed focus:not-aria-disabled:bg-dynamic-secondary-alpha-hover focus:not-aria-disabled:text-dynamic-secondary-default data-[state=checked]:not-aria-disabled:bg-dynamic-primary-alpha-strong-default aria-disabled:text-dynamic-secondary-disabled outline-hidden"
+    data-orientation="vertical"
+    data-radix-collection-item=""
+    role="menuitem"
+    tabindex="-1"
+  >
+    <div
+      class="typography-label-sm min-w-0 flex-1 truncate"
+    >
+      Item 1
+    </div>
+  </div>
+</div>
+`;
+
+exports[`DropdownMenu > DropdownMenu Snapshots > matches snapshot for dropdown with separator 1`] = `
+<div
+  aria-labelledby="radix-_r_g_"
+  aria-orientation="vertical"
+  class="rounded-container-sm p-3 outline-hidden bg-static-overlay text-dynamic-secondary-default shadow-elevation-md data-[state=open]:animate-in data-[state=open]:fade-in-0 data-[state=open]:zoom-in-95 data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=closed]:zoom-out-95 data-[side=bottom]:slide-in-from-top-2 data-[side=left]:slide-in-from-right-2 data-[side=right]:slide-in-from-left-2 data-[side=top]:slide-in-from-bottom-2"
+  data-align="center"
+  data-orientation="vertical"
+  data-radix-menu-content=""
+  data-side="bottom"
+  data-state="open"
+  dir="ltr"
+  id="radix-_r_h_"
+  role="menu"
+  style="outline: none; --radix-dropdown-menu-content-transform-origin: var(--radix-popper-transform-origin); --radix-dropdown-menu-content-available-width: var(--radix-popper-available-width); --radix-dropdown-menu-content-available-height: var(--radix-popper-available-height); --radix-dropdown-menu-trigger-width: var(--radix-popper-anchor-width); --radix-dropdown-menu-trigger-height: var(--radix-popper-anchor-height); pointer-events: auto;"
+  tabindex="-1"
+>
+  <div
+    class="rounded-control-medium typography-label-strong-sm flex cursor-pointer flex-row items-center justify-between gap-5 px-5 py-3 focus:outline-none aria-disabled:cursor-default aria-disabled:bg-none aria-disabled:select-none bg-dynamic-secondary-alpha-default text-dynamic-secondary-default hover:not-aria-disabled:bg-dynamic-secondary-alpha-hover hover:not-aria-disabled:text-dynamic-secondary-hover active:not-aria-disabled:bg-dynamic-secondary-alpha-pressed active:not-aria-disabled:text-dynamic-secondary-pressed focus:not-aria-disabled:bg-dynamic-secondary-alpha-hover focus:not-aria-disabled:text-dynamic-secondary-default data-[state=checked]:not-aria-disabled:bg-dynamic-primary-alpha-strong-default aria-disabled:text-dynamic-secondary-disabled outline-hidden"
+    data-orientation="vertical"
+    data-radix-collection-item=""
+    role="menuitem"
+    tabindex="-1"
+  >
+    <div
+      class="typography-label-sm min-w-0 flex-1 truncate"
+    >
+      Item 1
+    </div>
+  </div>
+  <div
+    aria-orientation="horizontal"
+    class="bg-static-border-base -mx-3 my-4 h-px"
+    role="separator"
+  />
+  <div
+    class="rounded-control-medium typography-label-strong-sm flex cursor-pointer flex-row items-center justify-between gap-5 px-5 py-3 focus:outline-none aria-disabled:cursor-default aria-disabled:bg-none aria-disabled:select-none bg-dynamic-secondary-alpha-default text-dynamic-secondary-default hover:not-aria-disabled:bg-dynamic-secondary-alpha-hover hover:not-aria-disabled:text-dynamic-secondary-hover active:not-aria-disabled:bg-dynamic-secondary-alpha-pressed active:not-aria-disabled:text-dynamic-secondary-pressed focus:not-aria-disabled:bg-dynamic-secondary-alpha-hover focus:not-aria-disabled:text-dynamic-secondary-default data-[state=checked]:not-aria-disabled:bg-dynamic-primary-alpha-strong-default aria-disabled:text-dynamic-secondary-disabled outline-hidden"
+    data-orientation="vertical"
+    data-radix-collection-item=""
+    role="menuitem"
+    tabindex="-1"
+  >
+    <div
+      class="typography-label-sm min-w-0 flex-1 truncate"
+    >
+      Item 2
+    </div>
+  </div>
+</div>
+`;

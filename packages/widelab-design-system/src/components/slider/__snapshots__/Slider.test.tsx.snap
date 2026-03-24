@@ -1,0 +1,514 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Slider Snapshots > should match snapshot for default single slider 1`] = `
+<div
+  class=""
+>
+  <div
+    class="w-full"
+  >
+    <span
+      aria-disabled="false"
+      class="relative flex h-4 w-full touch-none items-center select-none"
+      data-orientation="horizontal"
+      dir="ltr"
+      style="--radix-slider-thumb-transform: translateX(-50%);"
+    >
+      <span
+        class="rounded-control-100 bg-static-background-strong relative h-3 w-full grow overflow-hidden"
+        data-orientation="horizontal"
+      >
+        <span
+          class="absolute h-full bg-dynamic-primary-default"
+          data-orientation="horizontal"
+          style="left: 0%; right: 50%;"
+        />
+      </span>
+      <span
+        style="transform: var(--radix-slider-thumb-transform); position: absolute; left: calc(50% + 0px);"
+      >
+        <span
+          aria-label="Slider thumb"
+          aria-orientation="horizontal"
+          aria-valuemax="100"
+          aria-valuemin="0"
+          aria-valuenow="50"
+          class="group shadow-forms-base flex h-9 w-12 items-center justify-center gap-2 rounded-full px-4 py-2 border-dynamic-primary-default bg-static-foreground border-2 hover:border-dynamic-primary-hover active:border-dynamic-primary-strong-default cursor-pointer outline-2 outline-offset-2 outline-transparent data-disabled:border-dynamic-secondary-disabled data-disabled:pointer-events-none"
+          data-orientation="horizontal"
+          data-radix-collection-item=""
+          role="slider"
+          style=""
+          tabindex="0"
+        >
+          <span
+            class="bg-dynamic-primary-default block h-3 w-1 group-data-disabled:hidden"
+          />
+          <span
+            class="bg-dynamic-primary-default block h-3 w-1 group-data-disabled:hidden"
+          />
+          <span
+            class="bg-dynamic-primary-default block h-3 w-1 group-data-disabled:hidden"
+          />
+        </span>
+      </span>
+    </span>
+  </div>
+</div>
+`;
+
+exports[`Slider Snapshots > should match snapshot for disabled slider 1`] = `
+<div
+  class=""
+>
+  <div
+    class="w-full"
+  >
+    <span
+      aria-disabled="true"
+      class="relative flex h-4 w-full touch-none items-center select-none"
+      data-disabled=""
+      data-orientation="horizontal"
+      dir="ltr"
+      style="--radix-slider-thumb-transform: translateX(-50%);"
+    >
+      <span
+        class="rounded-control-100 bg-static-background-strong relative h-3 w-full grow overflow-hidden"
+        data-disabled=""
+        data-orientation="horizontal"
+      >
+        <span
+          class="absolute h-full bg-dynamic-primary-disabled"
+          data-disabled=""
+          data-orientation="horizontal"
+          style="left: 0%; right: 50%;"
+        />
+      </span>
+      <span
+        style="transform: var(--radix-slider-thumb-transform); position: absolute; left: calc(50% + 0px);"
+      >
+        <span
+          aria-label="Slider thumb"
+          aria-orientation="horizontal"
+          aria-valuemax="100"
+          aria-valuemin="0"
+          aria-valuenow="50"
+          class="group shadow-forms-base flex h-9 w-12 items-center justify-center gap-2 rounded-full px-4 py-2 border-dynamic-primary-default bg-static-foreground border-2 hover:border-dynamic-primary-hover active:border-dynamic-primary-strong-default cursor-pointer outline-2 outline-offset-2 outline-transparent data-disabled:border-dynamic-secondary-disabled data-disabled:pointer-events-none"
+          data-disabled=""
+          data-orientation="horizontal"
+          data-radix-collection-item=""
+          role="slider"
+          style=""
+        >
+          <span
+            class="bg-dynamic-primary-default block h-3 w-1 group-data-disabled:hidden"
+          />
+          <span
+            class="bg-dynamic-primary-default block h-3 w-1 group-data-disabled:hidden"
+          />
+          <span
+            class="bg-dynamic-primary-default block h-3 w-1 group-data-disabled:hidden"
+          />
+        </span>
+      </span>
+    </span>
+  </div>
+</div>
+`;
+
+exports[`Slider Snapshots > should match snapshot for range slider 1`] = `
+<div
+  class=""
+>
+  <div
+    class="w-full"
+  >
+    <span
+      aria-disabled="false"
+      class="relative flex h-4 w-full touch-none items-center select-none"
+      data-orientation="horizontal"
+      dir="ltr"
+      style="--radix-slider-thumb-transform: translateX(-50%);"
+    >
+      <span
+        class="rounded-control-100 bg-static-background-strong relative h-3 w-full grow overflow-hidden"
+        data-orientation="horizontal"
+      >
+        <span
+          class="absolute h-full bg-dynamic-primary-default"
+          data-orientation="horizontal"
+          style="left: 25%; right: 25%;"
+        />
+      </span>
+      <span
+        style="transform: var(--radix-slider-thumb-transform); position: absolute; left: calc(25% + 0px);"
+      >
+        <span
+          aria-label="Slider thumb"
+          aria-orientation="horizontal"
+          aria-valuemax="100"
+          aria-valuemin="0"
+          aria-valuenow="25"
+          class="group shadow-forms-base flex h-9 w-12 items-center justify-center gap-2 rounded-full px-4 py-2 border-dynamic-primary-default bg-static-foreground border-2 hover:border-dynamic-primary-hover active:border-dynamic-primary-strong-default cursor-pointer outline-2 outline-offset-2 outline-transparent data-disabled:border-dynamic-secondary-disabled data-disabled:pointer-events-none"
+          data-orientation="horizontal"
+          data-radix-collection-item=""
+          role="slider"
+          style=""
+          tabindex="0"
+        >
+          <span
+            class="bg-dynamic-primary-default block h-3 w-1 group-data-disabled:hidden"
+          />
+          <span
+            class="bg-dynamic-primary-default block h-3 w-1 group-data-disabled:hidden"
+          />
+          <span
+            class="bg-dynamic-primary-default block h-3 w-1 group-data-disabled:hidden"
+          />
+        </span>
+      </span>
+      <span
+        style="transform: var(--radix-slider-thumb-transform); position: absolute; left: calc(75% + 0px);"
+      >
+        <span
+          aria-label="Slider thumb"
+          aria-orientation="horizontal"
+          aria-valuemax="100"
+          aria-valuemin="0"
+          aria-valuenow="75"
+          class="group shadow-forms-base flex h-9 w-12 items-center justify-center gap-2 rounded-full px-4 py-2 border-dynamic-primary-default bg-static-foreground border-2 hover:border-dynamic-primary-hover active:border-dynamic-primary-strong-default cursor-pointer outline-2 outline-offset-2 outline-transparent data-disabled:border-dynamic-secondary-disabled data-disabled:pointer-events-none"
+          data-orientation="horizontal"
+          data-radix-collection-item=""
+          role="slider"
+          style=""
+          tabindex="0"
+        >
+          <span
+            class="bg-dynamic-primary-default block h-3 w-1 group-data-disabled:hidden"
+          />
+          <span
+            class="bg-dynamic-primary-default block h-3 w-1 group-data-disabled:hidden"
+          />
+          <span
+            class="bg-dynamic-primary-default block h-3 w-1 group-data-disabled:hidden"
+          />
+        </span>
+      </span>
+    </span>
+  </div>
+</div>
+`;
+
+exports[`Slider Snapshots > should match snapshot for slider with bottom labels 1`] = `
+<div
+  class=""
+>
+  <div
+    class="w-full"
+  >
+    <span
+      aria-disabled="false"
+      class="relative flex h-4 w-full touch-none items-center select-none"
+      data-orientation="horizontal"
+      dir="ltr"
+      style="--radix-slider-thumb-transform: translateX(-50%);"
+    >
+      <span
+        class="rounded-control-100 bg-static-background-strong relative h-3 w-full grow overflow-hidden"
+        data-orientation="horizontal"
+      >
+        <span
+          class="absolute h-full bg-dynamic-primary-default"
+          data-orientation="horizontal"
+          style="left: 0%; right: 50%;"
+        />
+      </span>
+      <span
+        style="transform: var(--radix-slider-thumb-transform); position: absolute; left: calc(50% + 0px);"
+      >
+        <span
+          aria-label="Slider thumb"
+          aria-orientation="horizontal"
+          aria-valuemax="100"
+          aria-valuemin="0"
+          aria-valuenow="50"
+          class="group shadow-forms-base flex h-9 w-12 items-center justify-center gap-2 rounded-full px-4 py-2 border-dynamic-primary-default bg-static-foreground border-2 hover:border-dynamic-primary-hover active:border-dynamic-primary-strong-default cursor-pointer outline-2 outline-offset-2 outline-transparent data-disabled:border-dynamic-secondary-disabled data-disabled:pointer-events-none"
+          data-orientation="horizontal"
+          data-radix-collection-item=""
+          role="slider"
+          style=""
+          tabindex="0"
+        >
+          <span
+            class="bg-dynamic-primary-default block h-3 w-1 group-data-disabled:hidden"
+          />
+          <span
+            class="bg-dynamic-primary-default block h-3 w-1 group-data-disabled:hidden"
+          />
+          <span
+            class="bg-dynamic-primary-default block h-3 w-1 group-data-disabled:hidden"
+          />
+        </span>
+      </span>
+    </span>
+    <div
+      class="flex justify-between pt-8"
+    >
+      <span
+        class="text-static-subtle typography-number-sm"
+      >
+        0
+      </span>
+      <span
+        class="text-static-subtle typography-number-sm"
+      >
+        100
+      </span>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Slider Snapshots > should match snapshot for slider with left label 1`] = `
+<div
+  class="flex items-center gap-9"
+>
+  <span
+    class="text-static-subtle typography-number-sm"
+  >
+    0
+  </span>
+  <div
+    class="w-full"
+  >
+    <span
+      aria-disabled="false"
+      class="relative flex h-4 w-full touch-none items-center select-none"
+      data-orientation="horizontal"
+      dir="ltr"
+      style="--radix-slider-thumb-transform: translateX(-50%);"
+    >
+      <span
+        class="rounded-control-100 bg-static-background-strong relative h-3 w-full grow overflow-hidden"
+        data-orientation="horizontal"
+      >
+        <span
+          class="absolute h-full bg-dynamic-primary-default"
+          data-orientation="horizontal"
+          style="left: 0%; right: 50%;"
+        />
+      </span>
+      <span
+        style="transform: var(--radix-slider-thumb-transform); position: absolute; left: calc(50% + 0px);"
+      >
+        <span
+          aria-label="Slider thumb"
+          aria-orientation="horizontal"
+          aria-valuemax="100"
+          aria-valuemin="0"
+          aria-valuenow="50"
+          class="group shadow-forms-base flex h-9 w-12 items-center justify-center gap-2 rounded-full px-4 py-2 border-dynamic-primary-default bg-static-foreground border-2 hover:border-dynamic-primary-hover active:border-dynamic-primary-strong-default cursor-pointer outline-2 outline-offset-2 outline-transparent data-disabled:border-dynamic-secondary-disabled data-disabled:pointer-events-none"
+          data-orientation="horizontal"
+          data-radix-collection-item=""
+          role="slider"
+          style=""
+          tabindex="0"
+        >
+          <span
+            class="bg-dynamic-primary-default block h-3 w-1 group-data-disabled:hidden"
+          />
+          <span
+            class="bg-dynamic-primary-default block h-3 w-1 group-data-disabled:hidden"
+          />
+          <span
+            class="bg-dynamic-primary-default block h-3 w-1 group-data-disabled:hidden"
+          />
+        </span>
+      </span>
+    </span>
+  </div>
+</div>
+`;
+
+exports[`Slider Snapshots > should match snapshot for slider with right label 1`] = `
+<div
+  class="flex items-center gap-9"
+>
+  <div
+    class="w-full"
+  >
+    <span
+      aria-disabled="false"
+      class="relative flex h-4 w-full touch-none items-center select-none"
+      data-orientation="horizontal"
+      dir="ltr"
+      style="--radix-slider-thumb-transform: translateX(-50%);"
+    >
+      <span
+        class="rounded-control-100 bg-static-background-strong relative h-3 w-full grow overflow-hidden"
+        data-orientation="horizontal"
+      >
+        <span
+          class="absolute h-full bg-dynamic-primary-default"
+          data-orientation="horizontal"
+          style="left: 0%; right: 50%;"
+        />
+      </span>
+      <span
+        style="transform: var(--radix-slider-thumb-transform); position: absolute; left: calc(50% + 0px);"
+      >
+        <span
+          aria-label="Slider thumb"
+          aria-orientation="horizontal"
+          aria-valuemax="100"
+          aria-valuemin="0"
+          aria-valuenow="50"
+          class="group shadow-forms-base flex h-9 w-12 items-center justify-center gap-2 rounded-full px-4 py-2 border-dynamic-primary-default bg-static-foreground border-2 hover:border-dynamic-primary-hover active:border-dynamic-primary-strong-default cursor-pointer outline-2 outline-offset-2 outline-transparent data-disabled:border-dynamic-secondary-disabled data-disabled:pointer-events-none"
+          data-orientation="horizontal"
+          data-radix-collection-item=""
+          role="slider"
+          style=""
+          tabindex="0"
+        >
+          <span
+            class="bg-dynamic-primary-default block h-3 w-1 group-data-disabled:hidden"
+          />
+          <span
+            class="bg-dynamic-primary-default block h-3 w-1 group-data-disabled:hidden"
+          />
+          <span
+            class="bg-dynamic-primary-default block h-3 w-1 group-data-disabled:hidden"
+          />
+        </span>
+      </span>
+    </span>
+  </div>
+  <span
+    class="text-static-subtle typography-number-sm"
+  >
+    100
+  </span>
+</div>
+`;
+
+exports[`Slider Snapshots > should match snapshot for slider with side labels 1`] = `
+<div
+  class="flex items-center gap-9"
+>
+  <span
+    class="text-static-subtle typography-number-sm"
+  >
+    0
+  </span>
+  <div
+    class="w-full"
+  >
+    <span
+      aria-disabled="false"
+      class="relative flex h-4 w-full touch-none items-center select-none"
+      data-orientation="horizontal"
+      dir="ltr"
+      style="--radix-slider-thumb-transform: translateX(-50%);"
+    >
+      <span
+        class="rounded-control-100 bg-static-background-strong relative h-3 w-full grow overflow-hidden"
+        data-orientation="horizontal"
+      >
+        <span
+          class="absolute h-full bg-dynamic-primary-default"
+          data-orientation="horizontal"
+          style="left: 0%; right: 50%;"
+        />
+      </span>
+      <span
+        style="transform: var(--radix-slider-thumb-transform); position: absolute; left: calc(50% + 0px);"
+      >
+        <span
+          aria-label="Slider thumb"
+          aria-orientation="horizontal"
+          aria-valuemax="100"
+          aria-valuemin="0"
+          aria-valuenow="50"
+          class="group shadow-forms-base flex h-9 w-12 items-center justify-center gap-2 rounded-full px-4 py-2 border-dynamic-primary-default bg-static-foreground border-2 hover:border-dynamic-primary-hover active:border-dynamic-primary-strong-default cursor-pointer outline-2 outline-offset-2 outline-transparent data-disabled:border-dynamic-secondary-disabled data-disabled:pointer-events-none"
+          data-orientation="horizontal"
+          data-radix-collection-item=""
+          role="slider"
+          style=""
+          tabindex="0"
+        >
+          <span
+            class="bg-dynamic-primary-default block h-3 w-1 group-data-disabled:hidden"
+          />
+          <span
+            class="bg-dynamic-primary-default block h-3 w-1 group-data-disabled:hidden"
+          />
+          <span
+            class="bg-dynamic-primary-default block h-3 w-1 group-data-disabled:hidden"
+          />
+        </span>
+      </span>
+    </span>
+  </div>
+  <span
+    class="text-static-subtle typography-number-sm"
+  >
+    100
+  </span>
+</div>
+`;
+
+exports[`Slider Snapshots > should match snapshot for slider with tooltip 1`] = `
+<div
+  class=""
+>
+  <div
+    class="w-full"
+  >
+    <span
+      aria-disabled="false"
+      class="relative flex h-4 w-full touch-none items-center select-none"
+      data-orientation="horizontal"
+      dir="ltr"
+      style="--radix-slider-thumb-transform: translateX(-50%);"
+    >
+      <span
+        class="rounded-control-100 bg-static-background-strong relative h-3 w-full grow overflow-hidden"
+        data-orientation="horizontal"
+      >
+        <span
+          class="absolute h-full bg-dynamic-primary-default"
+          data-orientation="horizontal"
+          style="left: 0%; right: 50%;"
+        />
+      </span>
+      <span
+        style="transform: var(--radix-slider-thumb-transform); position: absolute; left: calc(50% + 0px);"
+      >
+        <span
+          aria-label="Slider thumb"
+          aria-orientation="horizontal"
+          aria-valuemax="100"
+          aria-valuemin="0"
+          aria-valuenow="50"
+          class="group shadow-forms-base flex h-9 w-12 items-center justify-center gap-2 rounded-full px-4 py-2 border-dynamic-primary-default bg-static-foreground border-2 hover:border-dynamic-primary-hover active:border-dynamic-primary-strong-default cursor-pointer outline-2 outline-offset-2 outline-transparent data-disabled:border-dynamic-secondary-disabled data-disabled:pointer-events-none"
+          data-orientation="horizontal"
+          data-radix-collection-item=""
+          data-state="closed"
+          role="slider"
+          style=""
+          tabindex="0"
+        >
+          <span
+            class="bg-dynamic-primary-default block h-3 w-1 group-data-disabled:hidden"
+          />
+          <span
+            class="bg-dynamic-primary-default block h-3 w-1 group-data-disabled:hidden"
+          />
+          <span
+            class="bg-dynamic-primary-default block h-3 w-1 group-data-disabled:hidden"
+          />
+        </span>
+      </span>
+    </span>
+  </div>
+</div>
+`;

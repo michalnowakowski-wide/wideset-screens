@@ -1,0 +1,129 @@
+import { useCallback, useEffect, useMemo, useState } from 'react';
+import { cn } from 'src/lib/utils';
+
+import { PaginationContext } from './Pagination.context';
+import { clampPage } from './Pagination.logic';
+import type { PaginationProps, PaginationWithSubComponents } from './Pagination.types';
+import { PaginationNumbers } from './PaginationNumbers';
+import { PaginationOverflow } from './PaginationOverflow';
+import { PaginationRowsPerPage } from './PaginationRowsPerPage';
+
+const Pagination = ({
+  activePage,
+  defaultActivePage = 1,
+  pagesCount = 1,
+  onChangeActivePage,
+  itemsPerPage,
+  defaultItemsPerPage = 10,
+  onChangeItemsPerPage,
+  rowsPerPageLabel = 'Rows per page',
+  prevLabel = 'Prev',
+  nextLabel = 'Next',
+  ofLabel = 'of',
+  className,
+  maxVisiblePages = 7,
+  type = 'numbers',
+  rowsPerPageOptions = false,
+  children,
+  ...props
+}: PaginationProps) => {
+  if (pagesCount < 1) {
+    throw new Error('Pagination: `pagesCount` must be greater than or equal to 1.');
+  }
+
+  const [localActivePage, setLocalActivePage] = useState(clampPage(defaultActivePage, pagesCount));
+  const [localItemsPerPage, setLocalItemsPerPage] = useState(itemsPerPage ?? defaultItemsPerPage);
+  const isControlled = activePage !== undefined;
+  const currentPage = isControlled
+    ? clampPage(activePage, pagesCount)
+    : clampPage(localActivePage, pagesCount);
+
+  const onChange = useCallback(
+    (value: number) => {
+      const newActivePage = clampPage(value, pagesCount);
+
+      if (!isControlled) {
+        setLocalActivePage(newActivePage);
+      }
+
+      onChangeActivePage?.(newActivePage);
+    },
+    [isControlled, onChangeActivePage, pagesCount],
+  );
+
+  const onItemsPerPageChange = useCallback(
+    (value: string) => {
+      const newItemsPerPage = Number(value);
+
+      if (Number.isNaN(newItemsPerPage)) return;
+
+      setLocalItemsPerPage(newItemsPerPage);
+      onChangeItemsPerPage?.(newItemsPerPage);
+    },
+    [onChangeItemsPerPage],
+  );
+
+  useEffect(() => {
+    if (itemsPerPage) {
+      setLocalItemsPerPage(itemsPerPage);
+    }
+  }, [itemsPerPage]);
+
+  const contextValue = useMemo(
+    () => ({
+      localActivePage: currentPage,
+      pagesCount,
+      localItemsPerPage,
+      rowsPerPageLabel,
+      prevLabel,
+      nextLabel,
+      ofLabel,
+      maxVisiblePages,
+      rowsPerPageOptions: rowsPerPageOptions || [],
+      onChange,
+      onItemsPerPageChange,
+    }),
+    [
+      currentPage,
+      pagesCount,
+      localItemsPerPage,
+      rowsPerPageLabel,
+      prevLabel,
+      nextLabel,
+      ofLabel,
+      maxVisiblePages,
+      rowsPerPageOptions,
+      onChange,
+      onItemsPerPageChange,
+    ],
+  );
+
+  return (
+    <PaginationContext.Provider value={contextValue}>
+      <nav
+        role="navigation"
+        aria-label="pagination"
+        className={cn(
+          'flex items-center',
+          rowsPerPageOptions ? 'justify-between' : 'justify-end',
+          className,
+        )}
+        {...props}
+      >
+        {children ?? (
+          <>
+            {rowsPerPageOptions && <PaginationRowsPerPage />}
+            {type === 'numbers' ? <PaginationNumbers /> : <PaginationOverflow />}
+          </>
+        )}
+      </nav>
+    </PaginationContext.Provider>
+  );
+};
+
+const PaginationComponent = Pagination as PaginationWithSubComponents;
+PaginationComponent.RowsPerPage = PaginationRowsPerPage;
+PaginationComponent.Numbers = PaginationNumbers;
+PaginationComponent.Overflow = PaginationOverflow;
+
+export { PaginationComponent as Pagination };

@@ -1,0 +1,1667 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`ProgressStepper Snapshots > matches snapshot for all orientation × clickability combinations > ProgressStepper with horizontal orientation and all steps clickable 1`] = `
+<ol
+  class="flex w-full items-center justify-between gap-12"
+>
+  <li
+    class="w-full gap-9 rounded-control-md outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 grow group flex items-center"
+  >
+    <div
+      class="flex shrink-0 items-center gap-7"
+    >
+      <div
+        class="flex-none shrink-0"
+      >
+        <button
+          class="flex shrink-0 items-center justify-center rounded-full outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 typography-body-md bg-dynamic-background-primary-opacity-default text-dynamic-text-primary-default hover:bg-dynamic-background-primary-opacity-hover active:bg-dynamic-background-primary-opacity-pressed size-14 cursor-pointer"
+          title="Step 1"
+          type="button"
+        >
+          1
+        </button>
+      </div>
+      <div
+        class="flex flex-col items-start"
+      >
+        <span
+          class="typography-label-strong-sm text-static-strong"
+        >
+          Step 1
+        </span>
+        <span
+          class="typography-body-sm text-static-subtle"
+        >
+          Caption 1
+        </span>
+      </div>
+    </div>
+    <div
+      class="bg-static-border-base h-px min-w-[1rem] flex-1 grow"
+      role="none"
+    />
+  </li>
+  <li
+    class="w-full gap-9 rounded-control-md outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 grow group flex items-center"
+  >
+    <div
+      class="flex shrink-0 items-center gap-7"
+    >
+      <div
+        class="flex-none shrink-0"
+      >
+        <button
+          class="flex shrink-0 items-center justify-center rounded-full outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 typography-body-md bg-dynamic-background-secondary-opacity-default text-dynamic-on-secondary-default hover:bg-dynamic-background-secondary-opacity-hover active:bg-dynamic-background-secondary-opacity-pressed size-14 cursor-pointer"
+          title="Step 2"
+          type="button"
+        >
+          2
+        </button>
+      </div>
+      <div
+        class="flex flex-col items-start"
+      >
+        <span
+          class="typography-label-strong-sm text-static-strong"
+        >
+          Step 2
+        </span>
+        <span
+          class="typography-body-sm text-static-subtle"
+        >
+          Caption 2
+        </span>
+      </div>
+    </div>
+    <div
+      class="bg-static-border-base h-px min-w-[1rem] flex-1 grow"
+      role="none"
+    />
+  </li>
+  <li
+    class="w-full gap-9 rounded-control-md outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 grow group flex items-center"
+  >
+    <div
+      class="flex shrink-0 items-center gap-7"
+    >
+      <div
+        class="flex-none shrink-0"
+      >
+        <button
+          class="flex shrink-0 items-center justify-center rounded-full outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 typography-body-md bg-dynamic-background-secondary-opacity-default text-dynamic-on-secondary-default hover:bg-dynamic-background-secondary-opacity-hover active:bg-dynamic-background-secondary-opacity-pressed size-14 cursor-pointer"
+          title="Step 3"
+          type="button"
+        >
+          3
+        </button>
+      </div>
+      <div
+        class="flex flex-col items-start"
+      >
+        <span
+          class="typography-label-strong-sm text-static-strong"
+        >
+          Step 3
+        </span>
+        <span
+          class="typography-body-sm text-static-subtle"
+        >
+          Caption 3
+        </span>
+      </div>
+    </div>
+    <div
+      class="bg-static-border-base h-px min-w-[1rem] flex-1 grow"
+      role="none"
+    />
+  </li>
+  <li
+    class="w-full gap-9 rounded-control-md outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 group flex items-center"
+  >
+    <div
+      class="flex shrink-0 items-center gap-7"
+    >
+      <div
+        class="flex-none shrink-0"
+      >
+        <button
+          class="flex shrink-0 items-center justify-center rounded-full outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 typography-body-md bg-dynamic-background-secondary-opacity-default text-dynamic-on-secondary-default hover:bg-dynamic-background-secondary-opacity-hover active:bg-dynamic-background-secondary-opacity-pressed size-14 cursor-pointer"
+          title="Step 4"
+          type="button"
+        >
+          4
+        </button>
+      </div>
+      <div
+        class="flex flex-col items-start"
+      >
+        <span
+          class="typography-label-strong-sm text-static-strong"
+        >
+          Step 4
+        </span>
+        <span
+          class="typography-body-sm text-static-subtle"
+        >
+          Caption 4
+        </span>
+      </div>
+    </div>
+  </li>
+</ol>
+`;
+
+exports[`ProgressStepper Snapshots > matches snapshot for all orientation × clickability combinations > ProgressStepper with horizontal orientation and non-clickable future/current 1`] = `
+<ol
+  class="flex w-full items-center justify-between gap-12"
+>
+  <li
+    class="w-full gap-9 rounded-control-md outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 grow group flex items-center"
+  >
+    <div
+      class="flex shrink-0 items-center gap-7"
+    >
+      <div
+        class="flex-none shrink-0"
+      >
+        <button
+          class="flex shrink-0 items-center justify-center rounded-full outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 typography-body-md bg-dynamic-background-primary-opacity-default text-dynamic-text-primary-default hover:bg-dynamic-background-primary-opacity-hover active:bg-dynamic-background-primary-opacity-pressed size-14 cursor-pointer"
+          title="Step 1"
+          type="button"
+        >
+          1
+        </button>
+      </div>
+      <div
+        class="flex flex-col items-start"
+      >
+        <span
+          class="typography-label-strong-sm text-static-strong"
+        >
+          Step 1
+        </span>
+        <span
+          class="typography-body-sm text-static-subtle"
+        >
+          Caption 1
+        </span>
+      </div>
+    </div>
+    <div
+      class="bg-static-border-base h-px min-w-[1rem] flex-1 grow"
+      role="none"
+    />
+  </li>
+  <li
+    class="w-full gap-9 rounded-control-md outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 pointer-events-none grow group flex items-center"
+  >
+    <div
+      class="flex shrink-0 items-center gap-7"
+    >
+      <div
+        class="flex-none shrink-0"
+      >
+        <button
+          class="flex shrink-0 items-center justify-center rounded-full outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 typography-body-md hover:bg-dynamic-background-secondary-opacity-hover active:bg-dynamic-background-secondary-opacity-pressed size-14 pointer-events-none text-dynamic-on-secondary-disabled border-dynamic-secondary-disabled border bg-transparent"
+          disabled=""
+          title="Step 2"
+          type="button"
+        >
+          2
+        </button>
+      </div>
+      <div
+        class="flex flex-col items-start"
+      >
+        <span
+          class="typography-label-strong-sm text-static-subtle"
+        >
+          Step 2
+        </span>
+        <span
+          class="typography-body-sm text-static-inverse-subtle"
+        >
+          Caption 2
+        </span>
+      </div>
+    </div>
+    <div
+      class="bg-static-border-base h-px min-w-[1rem] flex-1 grow"
+      role="none"
+    />
+  </li>
+  <li
+    class="w-full gap-9 rounded-control-md outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 pointer-events-none grow group flex items-center"
+  >
+    <div
+      class="flex shrink-0 items-center gap-7"
+    >
+      <div
+        class="flex-none shrink-0"
+      >
+        <button
+          class="flex shrink-0 items-center justify-center rounded-full outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 typography-body-md hover:bg-dynamic-background-secondary-opacity-hover active:bg-dynamic-background-secondary-opacity-pressed size-14 pointer-events-none text-dynamic-on-secondary-disabled border-dynamic-secondary-disabled border bg-transparent"
+          disabled=""
+          title="Step 3"
+          type="button"
+        >
+          3
+        </button>
+      </div>
+      <div
+        class="flex flex-col items-start"
+      >
+        <span
+          class="typography-label-strong-sm text-static-subtle"
+        >
+          Step 3
+        </span>
+        <span
+          class="typography-body-sm text-static-inverse-subtle"
+        >
+          Caption 3
+        </span>
+      </div>
+    </div>
+    <div
+      class="bg-static-border-base h-px min-w-[1rem] flex-1 grow"
+      role="none"
+    />
+  </li>
+  <li
+    class="w-full gap-9 rounded-control-md outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 pointer-events-none group flex items-center"
+  >
+    <div
+      class="flex shrink-0 items-center gap-7"
+    >
+      <div
+        class="flex-none shrink-0"
+      >
+        <button
+          class="flex shrink-0 items-center justify-center rounded-full outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 typography-body-md hover:bg-dynamic-background-secondary-opacity-hover active:bg-dynamic-background-secondary-opacity-pressed size-14 pointer-events-none text-dynamic-on-secondary-disabled border-dynamic-secondary-disabled border bg-transparent"
+          disabled=""
+          title="Step 4"
+          type="button"
+        >
+          4
+        </button>
+      </div>
+      <div
+        class="flex flex-col items-start"
+      >
+        <span
+          class="typography-label-strong-sm text-static-subtle"
+        >
+          Step 4
+        </span>
+        <span
+          class="typography-body-sm text-static-inverse-subtle"
+        >
+          Caption 4
+        </span>
+      </div>
+    </div>
+  </li>
+</ol>
+`;
+
+exports[`ProgressStepper Snapshots > matches snapshot for all orientation × clickability combinations > ProgressStepper with vertical orientation and all steps clickable 1`] = `
+<ol
+  class="flex w-full flex-col gap-3"
+>
+  <li>
+    <button
+      class="w-full gap-9 rounded-control-md outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 grow cursor-pointer bg-dynamic-background-secondary-opacity-default hover:bg-dynamic-background-secondary-opacity-hover active:bg-dynamic-background-secondary-opacity-pressed group flex items-center"
+      type="button"
+    >
+      <div
+        class="flex shrink-0 items-center gap-7 px-7 py-5"
+      >
+        <div
+          class="flex-none shrink-0"
+        >
+          <div
+            class="flex shrink-0 items-center justify-center rounded-full outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 typography-body-md bg-dynamic-background-primary-opacity-default text-dynamic-text-primary-default hover:bg-dynamic-background-primary-opacity-hover active:bg-dynamic-background-primary-opacity-pressed size-12 cursor-pointer"
+            title="Step 1"
+          >
+            <div
+              class="bg-dynamic-background-primary-default size-5 rounded-full"
+            />
+          </div>
+        </div>
+        <div
+          class="flex flex-col items-start"
+        >
+          <span
+            class="typography-label-strong-sm text-static-strong"
+          >
+            Step 1
+          </span>
+          <span
+            class="typography-body-sm text-static-subtle"
+          >
+            Caption 1
+          </span>
+        </div>
+      </div>
+    </button>
+  </li>
+  <li>
+    <button
+      class="w-full gap-9 rounded-control-md outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 grow cursor-pointer hover:bg-dynamic-background-secondary-opacity-default active:bg-dynamic-background-secondary-opacity-hover group flex items-center"
+      type="button"
+    >
+      <div
+        class="flex shrink-0 items-center gap-7 px-7 py-5"
+      >
+        <div
+          class="flex-none shrink-0"
+        >
+          <div
+            class="flex shrink-0 items-center justify-center rounded-full outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 typography-body-md bg-dynamic-background-secondary-opacity-default text-dynamic-on-secondary-default hover:bg-dynamic-background-secondary-opacity-hover active:bg-dynamic-background-secondary-opacity-pressed size-12 cursor-pointer"
+            title="Step 2"
+          />
+        </div>
+        <div
+          class="flex flex-col items-start"
+        >
+          <span
+            class="typography-label-strong-sm text-static-strong"
+          >
+            Step 2
+          </span>
+          <span
+            class="typography-body-sm text-static-subtle"
+          >
+            Caption 2
+          </span>
+        </div>
+      </div>
+    </button>
+  </li>
+  <li>
+    <button
+      class="w-full gap-9 rounded-control-md outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 grow cursor-pointer hover:bg-dynamic-background-secondary-opacity-default active:bg-dynamic-background-secondary-opacity-hover group flex items-center"
+      type="button"
+    >
+      <div
+        class="flex shrink-0 items-center gap-7 px-7 py-5"
+      >
+        <div
+          class="flex-none shrink-0"
+        >
+          <div
+            class="flex shrink-0 items-center justify-center rounded-full outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 typography-body-md bg-dynamic-background-secondary-opacity-default text-dynamic-on-secondary-default hover:bg-dynamic-background-secondary-opacity-hover active:bg-dynamic-background-secondary-opacity-pressed size-12 cursor-pointer"
+            title="Step 3"
+          />
+        </div>
+        <div
+          class="flex flex-col items-start"
+        >
+          <span
+            class="typography-label-strong-sm text-static-strong"
+          >
+            Step 3
+          </span>
+          <span
+            class="typography-body-sm text-static-subtle"
+          >
+            Caption 3
+          </span>
+        </div>
+      </div>
+    </button>
+  </li>
+  <li>
+    <button
+      class="w-full gap-9 rounded-control-md outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 cursor-pointer hover:bg-dynamic-background-secondary-opacity-default active:bg-dynamic-background-secondary-opacity-hover group flex items-center"
+      type="button"
+    >
+      <div
+        class="flex shrink-0 items-center gap-7 px-7 py-5"
+      >
+        <div
+          class="flex-none shrink-0"
+        >
+          <div
+            class="flex shrink-0 items-center justify-center rounded-full outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 typography-body-md bg-dynamic-background-secondary-opacity-default text-dynamic-on-secondary-default hover:bg-dynamic-background-secondary-opacity-hover active:bg-dynamic-background-secondary-opacity-pressed size-12 cursor-pointer"
+            title="Step 4"
+          />
+        </div>
+        <div
+          class="flex flex-col items-start"
+        >
+          <span
+            class="typography-label-strong-sm text-static-strong"
+          >
+            Step 4
+          </span>
+          <span
+            class="typography-body-sm text-static-subtle"
+          >
+            Caption 4
+          </span>
+        </div>
+      </div>
+    </button>
+  </li>
+</ol>
+`;
+
+exports[`ProgressStepper Snapshots > matches snapshot for all orientation × clickability combinations > ProgressStepper with vertical orientation and non-clickable future/current 1`] = `
+<ol
+  class="flex w-full flex-col gap-3"
+>
+  <li>
+    <button
+      class="w-full gap-9 rounded-control-md outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 grow cursor-pointer bg-dynamic-background-secondary-opacity-default hover:bg-dynamic-background-secondary-opacity-hover active:bg-dynamic-background-secondary-opacity-pressed group flex items-center"
+      type="button"
+    >
+      <div
+        class="flex shrink-0 items-center gap-7 px-7 py-5"
+      >
+        <div
+          class="flex-none shrink-0"
+        >
+          <div
+            class="flex shrink-0 items-center justify-center rounded-full outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 typography-body-md bg-dynamic-background-primary-opacity-default text-dynamic-text-primary-default hover:bg-dynamic-background-primary-opacity-hover active:bg-dynamic-background-primary-opacity-pressed size-12 cursor-pointer"
+            title="Step 1"
+          >
+            <div
+              class="bg-dynamic-background-primary-default size-5 rounded-full"
+            />
+          </div>
+        </div>
+        <div
+          class="flex flex-col items-start"
+        >
+          <span
+            class="typography-label-strong-sm text-static-strong"
+          >
+            Step 1
+          </span>
+          <span
+            class="typography-body-sm text-static-subtle"
+          >
+            Caption 1
+          </span>
+        </div>
+      </div>
+    </button>
+  </li>
+  <li>
+    <button
+      class="w-full gap-9 rounded-control-md outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 pointer-events-none grow cursor-pointer hover:bg-dynamic-background-secondary-opacity-default active:bg-dynamic-background-secondary-opacity-hover group flex items-center"
+      disabled=""
+      type="button"
+    >
+      <div
+        class="flex shrink-0 items-center gap-7 px-7 py-5"
+      >
+        <div
+          class="flex-none shrink-0"
+        >
+          <div
+            class="flex shrink-0 items-center justify-center rounded-full outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 typography-body-md hover:bg-dynamic-background-secondary-opacity-hover active:bg-dynamic-background-secondary-opacity-pressed size-12 pointer-events-none text-dynamic-on-secondary-disabled border-dynamic-secondary-disabled border bg-transparent"
+            title="Step 2"
+          />
+        </div>
+        <div
+          class="flex flex-col items-start"
+        >
+          <span
+            class="typography-label-strong-sm text-static-subtle"
+          >
+            Step 2
+          </span>
+          <span
+            class="typography-body-sm text-static-inverse-subtle"
+          >
+            Caption 2
+          </span>
+        </div>
+      </div>
+    </button>
+  </li>
+  <li>
+    <button
+      class="w-full gap-9 rounded-control-md outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 pointer-events-none grow cursor-pointer hover:bg-dynamic-background-secondary-opacity-default active:bg-dynamic-background-secondary-opacity-hover group flex items-center"
+      disabled=""
+      type="button"
+    >
+      <div
+        class="flex shrink-0 items-center gap-7 px-7 py-5"
+      >
+        <div
+          class="flex-none shrink-0"
+        >
+          <div
+            class="flex shrink-0 items-center justify-center rounded-full outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 typography-body-md hover:bg-dynamic-background-secondary-opacity-hover active:bg-dynamic-background-secondary-opacity-pressed size-12 pointer-events-none text-dynamic-on-secondary-disabled border-dynamic-secondary-disabled border bg-transparent"
+            title="Step 3"
+          />
+        </div>
+        <div
+          class="flex flex-col items-start"
+        >
+          <span
+            class="typography-label-strong-sm text-static-subtle"
+          >
+            Step 3
+          </span>
+          <span
+            class="typography-body-sm text-static-inverse-subtle"
+          >
+            Caption 3
+          </span>
+        </div>
+      </div>
+    </button>
+  </li>
+  <li>
+    <button
+      class="w-full gap-9 rounded-control-md outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 pointer-events-none cursor-pointer hover:bg-dynamic-background-secondary-opacity-default active:bg-dynamic-background-secondary-opacity-hover group flex items-center"
+      disabled=""
+      type="button"
+    >
+      <div
+        class="flex shrink-0 items-center gap-7 px-7 py-5"
+      >
+        <div
+          class="flex-none shrink-0"
+        >
+          <div
+            class="flex shrink-0 items-center justify-center rounded-full outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 typography-body-md hover:bg-dynamic-background-secondary-opacity-hover active:bg-dynamic-background-secondary-opacity-pressed size-12 pointer-events-none text-dynamic-on-secondary-disabled border-dynamic-secondary-disabled border bg-transparent"
+            title="Step 4"
+          />
+        </div>
+        <div
+          class="flex flex-col items-start"
+        >
+          <span
+            class="typography-label-strong-sm text-static-subtle"
+          >
+            Step 4
+          </span>
+          <span
+            class="typography-body-sm text-static-inverse-subtle"
+          >
+            Caption 4
+          </span>
+        </div>
+      </div>
+    </button>
+  </li>
+</ol>
+`;
+
+exports[`ProgressStepper Snapshots > matches snapshot for children fallback (no steps provided) > ProgressStepper with children fallback 1`] = `
+<ol
+  class="flex w-full items-center justify-between gap-12"
+/>
+`;
+
+exports[`ProgressStepper Snapshots > matches snapshot for children usage > ProgressStepper with composed Steps as children 1`] = `
+<ol
+  class="flex w-full items-center justify-between gap-12"
+>
+  <li
+    class="w-full gap-9 rounded-control-md outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 grow group flex items-center"
+  >
+    <div
+      class="flex shrink-0 items-center gap-7"
+    >
+      <div
+        class="flex-none shrink-0"
+      >
+        <button
+          class="flex shrink-0 items-center justify-center rounded-full outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 typography-body-md bg-dynamic-success-default text-static-text-inverse-strong hover:bg-dynamic-success-hover active:bg-dynamic-success-pressed size-14 cursor-pointer"
+          title="Custom 1"
+          type="button"
+        >
+          <svg
+            class="size-11"
+            fill="none"
+            height="1em"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="m10 15.17 9.192-9.191 1.414 1.414L10 17.999l-6.364-6.364 1.414-1.414z"
+              fill="currentColor"
+            />
+          </svg>
+        </button>
+      </div>
+      <div
+        class="flex flex-col items-start"
+      >
+        <span
+          class="typography-label-strong-sm text-static-strong"
+        >
+          Custom 1
+        </span>
+        <span
+          class="typography-body-sm text-static-subtle"
+        >
+          C1
+        </span>
+      </div>
+    </div>
+    <div
+      class="bg-static-border-base h-px min-w-[1rem] flex-1 grow"
+      role="none"
+    />
+  </li>
+  <li
+    class="w-full gap-9 rounded-control-md outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 grow group flex items-center"
+  >
+    <div
+      class="flex shrink-0 items-center gap-7"
+    >
+      <div
+        class="flex-none shrink-0"
+      >
+        <button
+          class="flex shrink-0 items-center justify-center rounded-full outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 typography-body-md bg-dynamic-background-primary-opacity-default text-dynamic-text-primary-default hover:bg-dynamic-background-primary-opacity-hover active:bg-dynamic-background-primary-opacity-pressed size-14 cursor-pointer"
+          title="Custom 2"
+          type="button"
+        >
+          2
+        </button>
+      </div>
+      <div
+        class="flex flex-col items-start"
+      >
+        <span
+          class="typography-label-strong-sm text-static-strong"
+        >
+          Custom 2
+        </span>
+        <span
+          class="typography-body-sm text-static-subtle"
+        >
+          C2
+        </span>
+      </div>
+    </div>
+    <div
+      class="bg-static-border-base h-px min-w-[1rem] flex-1 grow"
+      role="none"
+    />
+  </li>
+  <li
+    class="w-full gap-9 rounded-control-md outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 group flex items-center"
+  >
+    <div
+      class="flex shrink-0 items-center gap-7"
+    >
+      <div
+        class="flex-none shrink-0"
+      >
+        <button
+          class="flex shrink-0 items-center justify-center rounded-full outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 typography-body-md bg-dynamic-background-secondary-opacity-default text-dynamic-on-secondary-default hover:bg-dynamic-background-secondary-opacity-hover active:bg-dynamic-background-secondary-opacity-pressed size-14 cursor-pointer"
+          title="Custom 3"
+          type="button"
+        >
+          3
+        </button>
+      </div>
+      <div
+        class="flex flex-col items-start"
+      >
+        <span
+          class="typography-label-strong-sm text-static-strong"
+        >
+          Custom 3
+        </span>
+        <span
+          class="typography-body-sm text-static-subtle"
+        >
+          C3
+        </span>
+      </div>
+    </div>
+  </li>
+</ol>
+`;
+
+exports[`ProgressStepper Snapshots > matches snapshot for controlled activeStep values > ProgressStepper controlled activeStep=1 1`] = `
+<ol
+  class="flex w-full items-center justify-between gap-12"
+>
+  <li
+    class="w-full gap-9 rounded-control-md outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 grow group flex items-center"
+  >
+    <div
+      class="flex shrink-0 items-center gap-7"
+    >
+      <div
+        class="flex-none shrink-0"
+      >
+        <button
+          class="flex shrink-0 items-center justify-center rounded-full outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 typography-body-md bg-dynamic-background-primary-opacity-default text-dynamic-text-primary-default hover:bg-dynamic-background-primary-opacity-hover active:bg-dynamic-background-primary-opacity-pressed size-14 cursor-pointer"
+          title="Step 1"
+          type="button"
+        >
+          1
+        </button>
+      </div>
+      <div
+        class="flex flex-col items-start"
+      >
+        <span
+          class="typography-label-strong-sm text-static-strong"
+        >
+          Step 1
+        </span>
+        <span
+          class="typography-body-sm text-static-subtle"
+        >
+          Caption 1
+        </span>
+      </div>
+    </div>
+    <div
+      class="bg-static-border-base h-px min-w-[1rem] flex-1 grow"
+      role="none"
+    />
+  </li>
+  <li
+    class="w-full gap-9 rounded-control-md outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 pointer-events-none grow group flex items-center"
+  >
+    <div
+      class="flex shrink-0 items-center gap-7"
+    >
+      <div
+        class="flex-none shrink-0"
+      >
+        <button
+          class="flex shrink-0 items-center justify-center rounded-full outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 typography-body-md hover:bg-dynamic-background-secondary-opacity-hover active:bg-dynamic-background-secondary-opacity-pressed size-14 pointer-events-none text-dynamic-on-secondary-disabled border-dynamic-secondary-disabled border bg-transparent"
+          disabled=""
+          title="Step 2"
+          type="button"
+        >
+          2
+        </button>
+      </div>
+      <div
+        class="flex flex-col items-start"
+      >
+        <span
+          class="typography-label-strong-sm text-static-subtle"
+        >
+          Step 2
+        </span>
+        <span
+          class="typography-body-sm text-static-inverse-subtle"
+        >
+          Caption 2
+        </span>
+      </div>
+    </div>
+    <div
+      class="bg-static-border-base h-px min-w-[1rem] flex-1 grow"
+      role="none"
+    />
+  </li>
+  <li
+    class="w-full gap-9 rounded-control-md outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 pointer-events-none grow group flex items-center"
+  >
+    <div
+      class="flex shrink-0 items-center gap-7"
+    >
+      <div
+        class="flex-none shrink-0"
+      >
+        <button
+          class="flex shrink-0 items-center justify-center rounded-full outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 typography-body-md hover:bg-dynamic-background-secondary-opacity-hover active:bg-dynamic-background-secondary-opacity-pressed size-14 pointer-events-none text-dynamic-on-secondary-disabled border-dynamic-secondary-disabled border bg-transparent"
+          disabled=""
+          title="Step 3"
+          type="button"
+        >
+          3
+        </button>
+      </div>
+      <div
+        class="flex flex-col items-start"
+      >
+        <span
+          class="typography-label-strong-sm text-static-subtle"
+        >
+          Step 3
+        </span>
+        <span
+          class="typography-body-sm text-static-inverse-subtle"
+        >
+          Caption 3
+        </span>
+      </div>
+    </div>
+    <div
+      class="bg-static-border-base h-px min-w-[1rem] flex-1 grow"
+      role="none"
+    />
+  </li>
+  <li
+    class="w-full gap-9 rounded-control-md outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 pointer-events-none group flex items-center"
+  >
+    <div
+      class="flex shrink-0 items-center gap-7"
+    >
+      <div
+        class="flex-none shrink-0"
+      >
+        <button
+          class="flex shrink-0 items-center justify-center rounded-full outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 typography-body-md hover:bg-dynamic-background-secondary-opacity-hover active:bg-dynamic-background-secondary-opacity-pressed size-14 pointer-events-none text-dynamic-on-secondary-disabled border-dynamic-secondary-disabled border bg-transparent"
+          disabled=""
+          title="Step 4"
+          type="button"
+        >
+          4
+        </button>
+      </div>
+      <div
+        class="flex flex-col items-start"
+      >
+        <span
+          class="typography-label-strong-sm text-static-subtle"
+        >
+          Step 4
+        </span>
+        <span
+          class="typography-body-sm text-static-inverse-subtle"
+        >
+          Caption 4
+        </span>
+      </div>
+    </div>
+  </li>
+</ol>
+`;
+
+exports[`ProgressStepper Snapshots > matches snapshot for controlled activeStep values > ProgressStepper controlled activeStep=3 1`] = `
+<ol
+  class="flex w-full items-center justify-between gap-12"
+>
+  <li
+    class="w-full gap-9 rounded-control-md outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 grow group flex items-center"
+  >
+    <div
+      class="flex shrink-0 items-center gap-7"
+    >
+      <div
+        class="flex-none shrink-0"
+      >
+        <button
+          class="flex shrink-0 items-center justify-center rounded-full outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 typography-body-md bg-dynamic-success-default text-static-text-inverse-strong hover:bg-dynamic-success-hover active:bg-dynamic-success-pressed size-14 cursor-pointer"
+          title="Step 1"
+          type="button"
+        >
+          <svg
+            class="size-11"
+            fill="none"
+            height="1em"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="m10 15.17 9.192-9.191 1.414 1.414L10 17.999l-6.364-6.364 1.414-1.414z"
+              fill="currentColor"
+            />
+          </svg>
+        </button>
+      </div>
+      <div
+        class="flex flex-col items-start"
+      >
+        <span
+          class="typography-label-strong-sm text-static-strong"
+        >
+          Step 1
+        </span>
+        <span
+          class="typography-body-sm text-static-subtle"
+        >
+          Caption 1
+        </span>
+      </div>
+    </div>
+    <div
+      class="bg-static-border-base h-px min-w-[1rem] flex-1 grow"
+      role="none"
+    />
+  </li>
+  <li
+    class="w-full gap-9 rounded-control-md outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 grow group flex items-center"
+  >
+    <div
+      class="flex shrink-0 items-center gap-7"
+    >
+      <div
+        class="flex-none shrink-0"
+      >
+        <button
+          class="flex shrink-0 items-center justify-center rounded-full outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 typography-body-md bg-dynamic-success-default text-static-text-inverse-strong hover:bg-dynamic-success-hover active:bg-dynamic-success-pressed size-14 cursor-pointer"
+          title="Step 2"
+          type="button"
+        >
+          <svg
+            class="size-11"
+            fill="none"
+            height="1em"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="m10 15.17 9.192-9.191 1.414 1.414L10 17.999l-6.364-6.364 1.414-1.414z"
+              fill="currentColor"
+            />
+          </svg>
+        </button>
+      </div>
+      <div
+        class="flex flex-col items-start"
+      >
+        <span
+          class="typography-label-strong-sm text-static-strong"
+        >
+          Step 2
+        </span>
+        <span
+          class="typography-body-sm text-static-subtle"
+        >
+          Caption 2
+        </span>
+      </div>
+    </div>
+    <div
+      class="bg-static-border-base h-px min-w-[1rem] flex-1 grow"
+      role="none"
+    />
+  </li>
+  <li
+    class="w-full gap-9 rounded-control-md outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 grow group flex items-center"
+  >
+    <div
+      class="flex shrink-0 items-center gap-7"
+    >
+      <div
+        class="flex-none shrink-0"
+      >
+        <button
+          class="flex shrink-0 items-center justify-center rounded-full outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 typography-body-md bg-dynamic-background-primary-opacity-default text-dynamic-text-primary-default hover:bg-dynamic-background-primary-opacity-hover active:bg-dynamic-background-primary-opacity-pressed size-14 cursor-pointer"
+          title="Step 3"
+          type="button"
+        >
+          3
+        </button>
+      </div>
+      <div
+        class="flex flex-col items-start"
+      >
+        <span
+          class="typography-label-strong-sm text-static-strong"
+        >
+          Step 3
+        </span>
+        <span
+          class="typography-body-sm text-static-subtle"
+        >
+          Caption 3
+        </span>
+      </div>
+    </div>
+    <div
+      class="bg-static-border-base h-px min-w-[1rem] flex-1 grow"
+      role="none"
+    />
+  </li>
+  <li
+    class="w-full gap-9 rounded-control-md outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 pointer-events-none group flex items-center"
+  >
+    <div
+      class="flex shrink-0 items-center gap-7"
+    >
+      <div
+        class="flex-none shrink-0"
+      >
+        <button
+          class="flex shrink-0 items-center justify-center rounded-full outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 typography-body-md hover:bg-dynamic-background-secondary-opacity-hover active:bg-dynamic-background-secondary-opacity-pressed size-14 pointer-events-none text-dynamic-on-secondary-disabled border-dynamic-secondary-disabled border bg-transparent"
+          disabled=""
+          title="Step 4"
+          type="button"
+        >
+          4
+        </button>
+      </div>
+      <div
+        class="flex flex-col items-start"
+      >
+        <span
+          class="typography-label-strong-sm text-static-subtle"
+        >
+          Step 4
+        </span>
+        <span
+          class="typography-body-sm text-static-inverse-subtle"
+        >
+          Caption 4
+        </span>
+      </div>
+    </div>
+  </li>
+</ol>
+`;
+
+exports[`ProgressStepper Snapshots > matches snapshot for custom className on root > ProgressStepper with custom className 1`] = `
+<ol
+  class="flex w-full items-center justify-between gap-12 custom-classname"
+>
+  <li
+    class="w-full gap-9 rounded-control-md outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 grow group flex items-center"
+  >
+    <div
+      class="flex shrink-0 items-center gap-7"
+    >
+      <div
+        class="flex-none shrink-0"
+      >
+        <button
+          class="flex shrink-0 items-center justify-center rounded-full outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 typography-body-md bg-dynamic-background-primary-opacity-default text-dynamic-text-primary-default hover:bg-dynamic-background-primary-opacity-hover active:bg-dynamic-background-primary-opacity-pressed size-14 cursor-pointer"
+          title="Step 1"
+          type="button"
+        >
+          1
+        </button>
+      </div>
+      <div
+        class="flex flex-col items-start"
+      >
+        <span
+          class="typography-label-strong-sm text-static-strong"
+        >
+          Step 1
+        </span>
+        <span
+          class="typography-body-sm text-static-subtle"
+        >
+          Caption 1
+        </span>
+      </div>
+    </div>
+    <div
+      class="bg-static-border-base h-px min-w-[1rem] flex-1 grow"
+      role="none"
+    />
+  </li>
+  <li
+    class="w-full gap-9 rounded-control-md outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 pointer-events-none grow group flex items-center"
+  >
+    <div
+      class="flex shrink-0 items-center gap-7"
+    >
+      <div
+        class="flex-none shrink-0"
+      >
+        <button
+          class="flex shrink-0 items-center justify-center rounded-full outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 typography-body-md hover:bg-dynamic-background-secondary-opacity-hover active:bg-dynamic-background-secondary-opacity-pressed size-14 pointer-events-none text-dynamic-on-secondary-disabled border-dynamic-secondary-disabled border bg-transparent"
+          disabled=""
+          title="Step 2"
+          type="button"
+        >
+          2
+        </button>
+      </div>
+      <div
+        class="flex flex-col items-start"
+      >
+        <span
+          class="typography-label-strong-sm text-static-subtle"
+        >
+          Step 2
+        </span>
+        <span
+          class="typography-body-sm text-static-inverse-subtle"
+        >
+          Caption 2
+        </span>
+      </div>
+    </div>
+    <div
+      class="bg-static-border-base h-px min-w-[1rem] flex-1 grow"
+      role="none"
+    />
+  </li>
+  <li
+    class="w-full gap-9 rounded-control-md outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 pointer-events-none grow group flex items-center"
+  >
+    <div
+      class="flex shrink-0 items-center gap-7"
+    >
+      <div
+        class="flex-none shrink-0"
+      >
+        <button
+          class="flex shrink-0 items-center justify-center rounded-full outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 typography-body-md hover:bg-dynamic-background-secondary-opacity-hover active:bg-dynamic-background-secondary-opacity-pressed size-14 pointer-events-none text-dynamic-on-secondary-disabled border-dynamic-secondary-disabled border bg-transparent"
+          disabled=""
+          title="Step 3"
+          type="button"
+        >
+          3
+        </button>
+      </div>
+      <div
+        class="flex flex-col items-start"
+      >
+        <span
+          class="typography-label-strong-sm text-static-subtle"
+        >
+          Step 3
+        </span>
+        <span
+          class="typography-body-sm text-static-inverse-subtle"
+        >
+          Caption 3
+        </span>
+      </div>
+    </div>
+    <div
+      class="bg-static-border-base h-px min-w-[1rem] flex-1 grow"
+      role="none"
+    />
+  </li>
+  <li
+    class="w-full gap-9 rounded-control-md outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 pointer-events-none group flex items-center"
+  >
+    <div
+      class="flex shrink-0 items-center gap-7"
+    >
+      <div
+        class="flex-none shrink-0"
+      >
+        <button
+          class="flex shrink-0 items-center justify-center rounded-full outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 typography-body-md hover:bg-dynamic-background-secondary-opacity-hover active:bg-dynamic-background-secondary-opacity-pressed size-14 pointer-events-none text-dynamic-on-secondary-disabled border-dynamic-secondary-disabled border bg-transparent"
+          disabled=""
+          title="Step 4"
+          type="button"
+        >
+          4
+        </button>
+      </div>
+      <div
+        class="flex flex-col items-start"
+      >
+        <span
+          class="typography-label-strong-sm text-static-subtle"
+        >
+          Step 4
+        </span>
+        <span
+          class="typography-body-sm text-static-inverse-subtle"
+        >
+          Caption 4
+        </span>
+      </div>
+    </div>
+  </li>
+</ol>
+`;
+
+exports[`ProgressStepper Snapshots > matches snapshot for default ProgressStepper 1`] = `
+<ol
+  class="flex w-full items-center justify-between gap-12"
+>
+  <li
+    class="w-full gap-9 rounded-control-md outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 grow group flex items-center"
+  >
+    <div
+      class="flex shrink-0 items-center gap-7"
+    >
+      <div
+        class="flex-none shrink-0"
+      >
+        <button
+          class="flex shrink-0 items-center justify-center rounded-full outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 typography-body-md bg-dynamic-background-primary-opacity-default text-dynamic-text-primary-default hover:bg-dynamic-background-primary-opacity-hover active:bg-dynamic-background-primary-opacity-pressed size-14 cursor-pointer"
+          title="Step 1"
+          type="button"
+        >
+          1
+        </button>
+      </div>
+      <div
+        class="flex flex-col items-start"
+      >
+        <span
+          class="typography-label-strong-sm text-static-strong"
+        >
+          Step 1
+        </span>
+        <span
+          class="typography-body-sm text-static-subtle"
+        >
+          Caption 1
+        </span>
+      </div>
+    </div>
+    <div
+      class="bg-static-border-base h-px min-w-[1rem] flex-1 grow"
+      role="none"
+    />
+  </li>
+  <li
+    class="w-full gap-9 rounded-control-md outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 pointer-events-none grow group flex items-center"
+  >
+    <div
+      class="flex shrink-0 items-center gap-7"
+    >
+      <div
+        class="flex-none shrink-0"
+      >
+        <button
+          class="flex shrink-0 items-center justify-center rounded-full outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 typography-body-md hover:bg-dynamic-background-secondary-opacity-hover active:bg-dynamic-background-secondary-opacity-pressed size-14 pointer-events-none text-dynamic-on-secondary-disabled border-dynamic-secondary-disabled border bg-transparent"
+          disabled=""
+          title="Step 2"
+          type="button"
+        >
+          2
+        </button>
+      </div>
+      <div
+        class="flex flex-col items-start"
+      >
+        <span
+          class="typography-label-strong-sm text-static-subtle"
+        >
+          Step 2
+        </span>
+        <span
+          class="typography-body-sm text-static-inverse-subtle"
+        >
+          Caption 2
+        </span>
+      </div>
+    </div>
+    <div
+      class="bg-static-border-base h-px min-w-[1rem] flex-1 grow"
+      role="none"
+    />
+  </li>
+  <li
+    class="w-full gap-9 rounded-control-md outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 pointer-events-none grow group flex items-center"
+  >
+    <div
+      class="flex shrink-0 items-center gap-7"
+    >
+      <div
+        class="flex-none shrink-0"
+      >
+        <button
+          class="flex shrink-0 items-center justify-center rounded-full outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 typography-body-md hover:bg-dynamic-background-secondary-opacity-hover active:bg-dynamic-background-secondary-opacity-pressed size-14 pointer-events-none text-dynamic-on-secondary-disabled border-dynamic-secondary-disabled border bg-transparent"
+          disabled=""
+          title="Step 3"
+          type="button"
+        >
+          3
+        </button>
+      </div>
+      <div
+        class="flex flex-col items-start"
+      >
+        <span
+          class="typography-label-strong-sm text-static-subtle"
+        >
+          Step 3
+        </span>
+        <span
+          class="typography-body-sm text-static-inverse-subtle"
+        >
+          Caption 3
+        </span>
+      </div>
+    </div>
+    <div
+      class="bg-static-border-base h-px min-w-[1rem] flex-1 grow"
+      role="none"
+    />
+  </li>
+  <li
+    class="w-full gap-9 rounded-control-md outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 pointer-events-none group flex items-center"
+  >
+    <div
+      class="flex shrink-0 items-center gap-7"
+    >
+      <div
+        class="flex-none shrink-0"
+      >
+        <button
+          class="flex shrink-0 items-center justify-center rounded-full outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 typography-body-md hover:bg-dynamic-background-secondary-opacity-hover active:bg-dynamic-background-secondary-opacity-pressed size-14 pointer-events-none text-dynamic-on-secondary-disabled border-dynamic-secondary-disabled border bg-transparent"
+          disabled=""
+          title="Step 4"
+          type="button"
+        >
+          4
+        </button>
+      </div>
+      <div
+        class="flex flex-col items-start"
+      >
+        <span
+          class="typography-label-strong-sm text-static-subtle"
+        >
+          Step 4
+        </span>
+        <span
+          class="typography-body-sm text-static-inverse-subtle"
+        >
+          Caption 4
+        </span>
+      </div>
+    </div>
+  </li>
+</ol>
+`;
+
+exports[`ProgressStepper Snapshots > matches snapshot for error state > ProgressStepper with error steps 2 and 4 1`] = `
+<ol
+  class="flex w-full items-center justify-between gap-12"
+>
+  <li
+    class="w-full gap-9 rounded-control-md outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 grow group flex items-center"
+  >
+    <div
+      class="flex shrink-0 items-center gap-7"
+    >
+      <div
+        class="flex-none shrink-0"
+      >
+        <button
+          class="flex shrink-0 items-center justify-center rounded-full outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 typography-body-md bg-dynamic-background-primary-opacity-default text-dynamic-text-primary-default hover:bg-dynamic-background-primary-opacity-hover active:bg-dynamic-background-primary-opacity-pressed size-14 cursor-pointer"
+          title="Step 1"
+          type="button"
+        >
+          1
+        </button>
+      </div>
+      <div
+        class="flex flex-col items-start"
+      >
+        <span
+          class="typography-label-strong-sm text-static-strong"
+        >
+          Step 1
+        </span>
+        <span
+          class="typography-body-sm text-static-subtle"
+        >
+          Caption 1
+        </span>
+      </div>
+    </div>
+    <div
+      class="bg-static-border-base h-px min-w-[1rem] flex-1 grow"
+      role="none"
+    />
+  </li>
+  <li
+    class="w-full gap-9 rounded-control-md outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 pointer-events-none grow group flex items-center"
+  >
+    <div
+      class="flex shrink-0 items-center gap-7"
+    >
+      <div
+        class="flex-none shrink-0"
+      >
+        <button
+          class="flex shrink-0 items-center justify-center rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 typography-body-md bg-dynamic-background-danger-default hover:bg-dynamic-background-danger-hover active:bg-dynamic-background-danger-pressed text-static-text-inverse-strong outline-dynamic-background-danger-default size-14 pointer-events-none"
+          disabled=""
+          title="Step 2"
+          type="button"
+        >
+          <svg
+            class="size-11"
+            fill="none"
+            height="1em"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m1 15h-2v-2h2zm0-4h-2V7h2z"
+              fill="currentColor"
+            />
+          </svg>
+        </button>
+      </div>
+      <div
+        class="flex flex-col items-start"
+      >
+        <span
+          class="typography-label-strong-sm text-static-subtle"
+        >
+          Step 2
+        </span>
+        <span
+          class="typography-body-sm text-static-inverse-subtle"
+        >
+          Caption 2
+        </span>
+      </div>
+    </div>
+    <div
+      class="bg-static-border-base h-px min-w-[1rem] flex-1 grow"
+      role="none"
+    />
+  </li>
+  <li
+    class="w-full gap-9 rounded-control-md outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 pointer-events-none grow group flex items-center"
+  >
+    <div
+      class="flex shrink-0 items-center gap-7"
+    >
+      <div
+        class="flex-none shrink-0"
+      >
+        <button
+          class="flex shrink-0 items-center justify-center rounded-full outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 typography-body-md hover:bg-dynamic-background-secondary-opacity-hover active:bg-dynamic-background-secondary-opacity-pressed size-14 pointer-events-none text-dynamic-on-secondary-disabled border-dynamic-secondary-disabled border bg-transparent"
+          disabled=""
+          title="Step 3"
+          type="button"
+        >
+          3
+        </button>
+      </div>
+      <div
+        class="flex flex-col items-start"
+      >
+        <span
+          class="typography-label-strong-sm text-static-subtle"
+        >
+          Step 3
+        </span>
+        <span
+          class="typography-body-sm text-static-inverse-subtle"
+        >
+          Caption 3
+        </span>
+      </div>
+    </div>
+    <div
+      class="bg-static-border-base h-px min-w-[1rem] flex-1 grow"
+      role="none"
+    />
+  </li>
+  <li
+    class="w-full gap-9 rounded-control-md outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 pointer-events-none group flex items-center"
+  >
+    <div
+      class="flex shrink-0 items-center gap-7"
+    >
+      <div
+        class="flex-none shrink-0"
+      >
+        <button
+          class="flex shrink-0 items-center justify-center rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 typography-body-md bg-dynamic-background-danger-default hover:bg-dynamic-background-danger-hover active:bg-dynamic-background-danger-pressed text-static-text-inverse-strong outline-dynamic-background-danger-default size-14 pointer-events-none"
+          disabled=""
+          title="Step 4"
+          type="button"
+        >
+          <svg
+            class="size-11"
+            fill="none"
+            height="1em"
+            viewBox="0 0 24 24"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m1 15h-2v-2h2zm0-4h-2V7h2z"
+              fill="currentColor"
+            />
+          </svg>
+        </button>
+      </div>
+      <div
+        class="flex flex-col items-start"
+      >
+        <span
+          class="typography-label-strong-sm text-static-subtle"
+        >
+          Step 4
+        </span>
+        <span
+          class="typography-body-sm text-static-inverse-subtle"
+        >
+          Caption 4
+        </span>
+      </div>
+    </div>
+  </li>
+</ol>
+`;
+
+exports[`ProgressStepper Snapshots > matches snapshot for vertical composed steps (interactive buttons) > ProgressStepper vertical with composed Steps 1`] = `
+<ol
+  class="flex w-full flex-col gap-3"
+>
+  <li>
+    <button
+      class="w-full gap-9 rounded-control-md outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 grow cursor-pointer focus-visible:outline-dynamic-fill-primary-default group flex items-center"
+      type="button"
+    >
+      <div
+        class="flex shrink-0 items-center gap-7 px-7 py-5"
+      >
+        <div
+          class="flex-none shrink-0"
+        >
+          <div
+            class="flex shrink-0 items-center justify-center rounded-full outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 typography-body-md bg-dynamic-success-default text-static-text-inverse-strong hover:bg-dynamic-success-hover active:bg-dynamic-success-pressed size-12 cursor-pointer"
+            title="V1"
+          >
+            <svg
+              class="size-9"
+              fill="none"
+              height="1em"
+              viewBox="0 0 24 24"
+              width="1em"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="m10 15.17 9.192-9.191 1.414 1.414L10 17.999l-6.364-6.364 1.414-1.414z"
+                fill="currentColor"
+              />
+            </svg>
+          </div>
+        </div>
+        <div
+          class="flex flex-col items-start"
+        >
+          <span
+            class="typography-label-strong-sm text-static-strong"
+          >
+            V1
+          </span>
+          <span
+            class="typography-body-sm text-static-subtle"
+          >
+            VC1
+          </span>
+        </div>
+      </div>
+    </button>
+  </li>
+  <li>
+    <button
+      class="w-full gap-9 rounded-control-md outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 grow cursor-pointer bg-dynamic-background-secondary-opacity-default hover:bg-dynamic-background-secondary-opacity-hover active:bg-dynamic-background-secondary-opacity-pressed group flex items-center"
+      type="button"
+    >
+      <div
+        class="flex shrink-0 items-center gap-7 px-7 py-5"
+      >
+        <div
+          class="flex-none shrink-0"
+        >
+          <div
+            class="flex shrink-0 items-center justify-center rounded-full outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 typography-body-md bg-dynamic-background-primary-opacity-default text-dynamic-text-primary-default hover:bg-dynamic-background-primary-opacity-hover active:bg-dynamic-background-primary-opacity-pressed size-12 cursor-pointer"
+            title="V2"
+          >
+            <div
+              class="bg-dynamic-background-primary-default size-5 rounded-full"
+            />
+          </div>
+        </div>
+        <div
+          class="flex flex-col items-start"
+        >
+          <span
+            class="typography-label-strong-sm text-static-strong"
+          >
+            V2
+          </span>
+          <span
+            class="typography-body-sm text-static-subtle"
+          >
+            VC2
+          </span>
+        </div>
+      </div>
+    </button>
+  </li>
+  <li>
+    <button
+      class="w-full gap-9 rounded-control-md outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 cursor-pointer hover:bg-dynamic-background-secondary-opacity-default active:bg-dynamic-background-secondary-opacity-hover group flex items-center"
+      type="button"
+    >
+      <div
+        class="flex shrink-0 items-center gap-7 px-7 py-5"
+      >
+        <div
+          class="flex-none shrink-0"
+        >
+          <div
+            class="flex shrink-0 items-center justify-center rounded-full outline-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-2 typography-body-md bg-dynamic-background-secondary-opacity-default text-dynamic-on-secondary-default hover:bg-dynamic-background-secondary-opacity-hover active:bg-dynamic-background-secondary-opacity-pressed size-12 cursor-pointer"
+            title="V3"
+          />
+        </div>
+        <div
+          class="flex flex-col items-start"
+        >
+          <span
+            class="typography-label-strong-sm text-static-strong"
+          >
+            V3
+          </span>
+          <span
+            class="typography-body-sm text-static-subtle"
+          >
+            VC3
+          </span>
+        </div>
+      </div>
+    </button>
+  </li>
+</ol>
+`;

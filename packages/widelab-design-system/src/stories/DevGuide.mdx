@@ -1,0 +1,60 @@
+import { Canvas, Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="Dev Guide" />
+
+# Dev Guide
+
+## 1. How we write components using radix and tailwind\*
+
+To build DS components we use 3 core libraries:
+
+- [radix primitives](https://www.radix-ui.com/primitives)
+- [tailwindcss](https://tailwindcss.com/)
+- [tailwindcss-radix](https://tailwindcss-radix.vercel.app/)
+
+### radix primitives
+
+radix primitives are building blocks for components not related to any particular UI experience.
+
+### tailwindcss
+
+tailwindcss provides classes to add visual layer to our components
+
+### tailwindcss-radix
+
+tailwindcss-radix are helpers to combine radix states and tailwind classes
+
+## 2. How to use Figma tokens with Tailwind
+
+To migrate Figma tokens to WDS, see `src/styles/README.md`
+
+### CSS classes and variables
+
+Use generated semantic classes whenever possible, e.g. bg-dynamic-secondary-default or rounded-container-lg
+See [Theme variable namespaces](https://tailwindcss.com/docs/theme#theme-variable-namespaces)
+
+If you want to use plain variables, use Tailwind's `property-(--var)` directive, e.g.: `px-(--size-11)` or `bg-(--color-dark-blue-500)`.
+This should be used sparingly. e.g. with calculations, or if a `fill` color used for background is for some reason used for text (e.g. indeterminate icon for Checkbox, being a fixed rectangle).
+You also have to use variables for non-semantic colors, e.g. `--colors-dark-pink-100`. These are not converted to semantinc `color-x` classes to not bloat the final css.
+
+### Utilities
+
+You can define custom classes in the `src/styles/utilities` folder, using `@utility` directive. Then use it as a className, and Tailwind will replace it with classes defined in the utility.
+
+### Support of old components
+
+The `deprecated` folder exists to support the components which already existed before migrating to Tailwind v4. With time, they should be refactored and the `deprecated` folder should be completely removed.
+
+## 3. How to support states inside components
+
+Native component with disabled state eg. Button supports pure tailwindcss solution.
+
+```
+    disabled:pointer-events-none
+```
+
+To make it works with non-native components eg. Select's list item we can combine tailwindcss-radix for prefix **(radix-disabled)** and tailwindcss for particular css property **(pointer-events-none)**.
+
+```
+    radix-disabled:pointer-events-none
+```

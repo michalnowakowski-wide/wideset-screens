@@ -1,0 +1,1199 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color blue with border preset and icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-blue-on-subtle bg-static-highlight-subtle whitespace-nowrap px-5 rounded-control-md border-non-semantic-blue-default"
+>
+  <div>
+    <svg
+      class="h-8 w-8 text-non-semantic-blue-on-subtle"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"
+        fill="currentColor"
+      />
+    </svg>
+  </div>
+  blue
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color blue with border preset and without icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-blue-on-subtle bg-static-highlight-subtle whitespace-nowrap px-5 rounded-control-md border-non-semantic-blue-default"
+>
+  blue
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color blue with filled preset and icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-blue-on-subtle border-transparent whitespace-nowrap px-5 rounded-control-md bg-non-semantic-blue-subtle"
+>
+  <div>
+    <svg
+      class="h-8 w-8 text-non-semantic-blue-on-subtle"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"
+        fill="currentColor"
+      />
+    </svg>
+  </div>
+  blue
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color blue with filled preset and without icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-blue-on-subtle border-transparent whitespace-nowrap px-5 rounded-control-md bg-non-semantic-blue-subtle"
+>
+  blue
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color brand with border preset and icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-brand-on-subtle bg-static-highlight-subtle whitespace-nowrap px-5 rounded-control-md border-non-semantic-brand-default"
+>
+  <div>
+    <svg
+      class="h-8 w-8 text-non-semantic-brand-on-subtle"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"
+        fill="currentColor"
+      />
+    </svg>
+  </div>
+  brand
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color brand with border preset and without icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-brand-on-subtle bg-static-highlight-subtle whitespace-nowrap px-5 rounded-control-md border-non-semantic-brand-default"
+>
+  brand
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color brand with filled preset and icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-brand-on-subtle border-transparent whitespace-nowrap px-5 rounded-control-md bg-non-semantic-brand-subtle"
+>
+  <div>
+    <svg
+      class="h-8 w-8 text-non-semantic-brand-on-subtle"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"
+        fill="currentColor"
+      />
+    </svg>
+  </div>
+  brand
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color brand with filled preset and without icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-brand-on-subtle border-transparent whitespace-nowrap px-5 rounded-control-md bg-non-semantic-brand-subtle"
+>
+  brand
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color cyan with border preset and icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-cyan-on-subtle bg-static-highlight-subtle whitespace-nowrap px-5 rounded-control-md border-non-semantic-cyan-default"
+>
+  <div>
+    <svg
+      class="h-8 w-8 text-non-semantic-cyan-on-subtle"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"
+        fill="currentColor"
+      />
+    </svg>
+  </div>
+  cyan
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color cyan with border preset and without icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-cyan-on-subtle bg-static-highlight-subtle whitespace-nowrap px-5 rounded-control-md border-non-semantic-cyan-default"
+>
+  cyan
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color cyan with filled preset and icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-cyan-on-subtle border-transparent whitespace-nowrap px-5 rounded-control-md bg-non-semantic-cyan-subtle"
+>
+  <div>
+    <svg
+      class="h-8 w-8 text-non-semantic-cyan-on-subtle"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"
+        fill="currentColor"
+      />
+    </svg>
+  </div>
+  cyan
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color cyan with filled preset and without icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-cyan-on-subtle border-transparent whitespace-nowrap px-5 rounded-control-md bg-non-semantic-cyan-subtle"
+>
+  cyan
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color green with border preset and icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-green-on-subtle bg-static-highlight-subtle whitespace-nowrap px-5 rounded-control-md border-non-semantic-green-default"
+>
+  <div>
+    <svg
+      class="h-8 w-8 text-non-semantic-green-on-subtle"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"
+        fill="currentColor"
+      />
+    </svg>
+  </div>
+  green
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color green with border preset and without icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-green-on-subtle bg-static-highlight-subtle whitespace-nowrap px-5 rounded-control-md border-non-semantic-green-default"
+>
+  green
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color green with filled preset and icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-green-on-subtle border-transparent whitespace-nowrap px-5 rounded-control-md bg-non-semantic-green-subtle"
+>
+  <div>
+    <svg
+      class="h-8 w-8 text-non-semantic-green-on-subtle"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"
+        fill="currentColor"
+      />
+    </svg>
+  </div>
+  green
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color green with filled preset and without icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-green-on-subtle border-transparent whitespace-nowrap px-5 rounded-control-md bg-non-semantic-green-subtle"
+>
+  green
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color indigo with border preset and icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-indigo-on-subtle bg-static-highlight-subtle whitespace-nowrap px-5 rounded-control-md border-non-semantic-indigo-default"
+>
+  <div>
+    <svg
+      class="h-8 w-8 text-non-semantic-indigo-on-subtle"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"
+        fill="currentColor"
+      />
+    </svg>
+  </div>
+  indigo
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color indigo with border preset and without icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-indigo-on-subtle bg-static-highlight-subtle whitespace-nowrap px-5 rounded-control-md border-non-semantic-indigo-default"
+>
+  indigo
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color indigo with filled preset and icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-indigo-on-subtle border-transparent whitespace-nowrap px-5 rounded-control-md bg-non-semantic-indigo-subtle"
+>
+  <div>
+    <svg
+      class="h-8 w-8 text-non-semantic-indigo-on-subtle"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"
+        fill="currentColor"
+      />
+    </svg>
+  </div>
+  indigo
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color indigo with filled preset and without icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-indigo-on-subtle border-transparent whitespace-nowrap px-5 rounded-control-md bg-non-semantic-indigo-subtle"
+>
+  indigo
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color lime with border preset and icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-lime-on-subtle bg-static-highlight-subtle whitespace-nowrap px-5 rounded-control-md border-non-semantic-lime-default"
+>
+  <div>
+    <svg
+      class="h-8 w-8 text-non-semantic-lime-on-subtle"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"
+        fill="currentColor"
+      />
+    </svg>
+  </div>
+  lime
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color lime with border preset and without icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-lime-on-subtle bg-static-highlight-subtle whitespace-nowrap px-5 rounded-control-md border-non-semantic-lime-default"
+>
+  lime
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color lime with filled preset and icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-lime-on-subtle border-transparent whitespace-nowrap px-5 rounded-control-md bg-non-semantic-lime-subtle"
+>
+  <div>
+    <svg
+      class="h-8 w-8 text-non-semantic-lime-on-subtle"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"
+        fill="currentColor"
+      />
+    </svg>
+  </div>
+  lime
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color lime with filled preset and without icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-lime-on-subtle border-transparent whitespace-nowrap px-5 rounded-control-md bg-non-semantic-lime-subtle"
+>
+  lime
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color orange with border preset and icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-orange-on-subtle bg-static-highlight-subtle whitespace-nowrap px-5 rounded-control-md border-non-semantic-orange-default"
+>
+  <div>
+    <svg
+      class="h-8 w-8 text-non-semantic-orange-on-subtle"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"
+        fill="currentColor"
+      />
+    </svg>
+  </div>
+  orange
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color orange with border preset and without icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-orange-on-subtle bg-static-highlight-subtle whitespace-nowrap px-5 rounded-control-md border-non-semantic-orange-default"
+>
+  orange
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color orange with filled preset and icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-orange-on-subtle border-transparent whitespace-nowrap px-5 rounded-control-md bg-non-semantic-orange-subtle"
+>
+  <div>
+    <svg
+      class="h-8 w-8 text-non-semantic-orange-on-subtle"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"
+        fill="currentColor"
+      />
+    </svg>
+  </div>
+  orange
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color orange with filled preset and without icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-orange-on-subtle border-transparent whitespace-nowrap px-5 rounded-control-md bg-non-semantic-orange-subtle"
+>
+  orange
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color pink with border preset and icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-pink-on-subtle bg-static-highlight-subtle whitespace-nowrap px-5 rounded-control-md border-non-semantic-pink-default"
+>
+  <div>
+    <svg
+      class="h-8 w-8 text-non-semantic-pink-on-subtle"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"
+        fill="currentColor"
+      />
+    </svg>
+  </div>
+  pink
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color pink with border preset and without icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-pink-on-subtle bg-static-highlight-subtle whitespace-nowrap px-5 rounded-control-md border-non-semantic-pink-default"
+>
+  pink
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color pink with filled preset and icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-pink-on-subtle border-transparent whitespace-nowrap px-5 rounded-control-md bg-non-semantic-pink-subtle"
+>
+  <div>
+    <svg
+      class="h-8 w-8 text-non-semantic-pink-on-subtle"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"
+        fill="currentColor"
+      />
+    </svg>
+  </div>
+  pink
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color pink with filled preset and without icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-pink-on-subtle border-transparent whitespace-nowrap px-5 rounded-control-md bg-non-semantic-pink-subtle"
+>
+  pink
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color purple with border preset and icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-purple-on-subtle bg-static-highlight-subtle whitespace-nowrap px-5 rounded-control-md border-non-semantic-purple-default"
+>
+  <div>
+    <svg
+      class="h-8 w-8 text-non-semantic-purple-on-subtle"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"
+        fill="currentColor"
+      />
+    </svg>
+  </div>
+  purple
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color purple with border preset and without icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-purple-on-subtle bg-static-highlight-subtle whitespace-nowrap px-5 rounded-control-md border-non-semantic-purple-default"
+>
+  purple
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color purple with filled preset and icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-purple-on-subtle border-transparent whitespace-nowrap px-5 rounded-control-md bg-non-semantic-purple-subtle"
+>
+  <div>
+    <svg
+      class="h-8 w-8 text-non-semantic-purple-on-subtle"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"
+        fill="currentColor"
+      />
+    </svg>
+  </div>
+  purple
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color purple with filled preset and without icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-purple-on-subtle border-transparent whitespace-nowrap px-5 rounded-control-md bg-non-semantic-purple-subtle"
+>
+  purple
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color red with border preset and icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-red-on-subtle bg-static-highlight-subtle whitespace-nowrap px-5 rounded-control-md border-non-semantic-red-default"
+>
+  <div>
+    <svg
+      class="h-8 w-8 text-non-semantic-red-on-subtle"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"
+        fill="currentColor"
+      />
+    </svg>
+  </div>
+  red
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color red with border preset and without icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-red-on-subtle bg-static-highlight-subtle whitespace-nowrap px-5 rounded-control-md border-non-semantic-red-default"
+>
+  red
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color red with filled preset and icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-red-on-subtle border-transparent whitespace-nowrap px-5 rounded-control-md bg-non-semantic-red-subtle"
+>
+  <div>
+    <svg
+      class="h-8 w-8 text-non-semantic-red-on-subtle"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"
+        fill="currentColor"
+      />
+    </svg>
+  </div>
+  red
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color red with filled preset and without icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-red-on-subtle border-transparent whitespace-nowrap px-5 rounded-control-md bg-non-semantic-red-subtle"
+>
+  red
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color teal with border preset and icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-teal-on-subtle bg-static-highlight-subtle whitespace-nowrap px-5 rounded-control-md border-non-semantic-teal-default"
+>
+  <div>
+    <svg
+      class="h-8 w-8 text-non-semantic-teal-on-subtle"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"
+        fill="currentColor"
+      />
+    </svg>
+  </div>
+  teal
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color teal with border preset and without icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-teal-on-subtle bg-static-highlight-subtle whitespace-nowrap px-5 rounded-control-md border-non-semantic-teal-default"
+>
+  teal
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color teal with filled preset and icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-teal-on-subtle border-transparent whitespace-nowrap px-5 rounded-control-md bg-non-semantic-teal-subtle"
+>
+  <div>
+    <svg
+      class="h-8 w-8 text-non-semantic-teal-on-subtle"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"
+        fill="currentColor"
+      />
+    </svg>
+  </div>
+  teal
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color teal with filled preset and without icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-teal-on-subtle border-transparent whitespace-nowrap px-5 rounded-control-md bg-non-semantic-teal-subtle"
+>
+  teal
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color violet with border preset and icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-violet-on-subtle bg-static-highlight-subtle whitespace-nowrap px-5 rounded-control-md border-non-semantic-violet-default"
+>
+  <div>
+    <svg
+      class="h-8 w-8 text-non-semantic-violet-on-subtle"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"
+        fill="currentColor"
+      />
+    </svg>
+  </div>
+  violet
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color violet with border preset and without icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-violet-on-subtle bg-static-highlight-subtle whitespace-nowrap px-5 rounded-control-md border-non-semantic-violet-default"
+>
+  violet
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color violet with filled preset and icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-violet-on-subtle border-transparent whitespace-nowrap px-5 rounded-control-md bg-non-semantic-violet-subtle"
+>
+  <div>
+    <svg
+      class="h-8 w-8 text-non-semantic-violet-on-subtle"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"
+        fill="currentColor"
+      />
+    </svg>
+  </div>
+  violet
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color violet with filled preset and without icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-violet-on-subtle border-transparent whitespace-nowrap px-5 rounded-control-md bg-non-semantic-violet-subtle"
+>
+  violet
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color yellow with border preset and icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-yellow-on-subtle bg-static-highlight-subtle whitespace-nowrap px-5 rounded-control-md border-non-semantic-yellow-default"
+>
+  <div>
+    <svg
+      class="h-8 w-8 text-non-semantic-yellow-on-subtle"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"
+        fill="currentColor"
+      />
+    </svg>
+  </div>
+  yellow
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color yellow with border preset and without icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-yellow-on-subtle bg-static-highlight-subtle whitespace-nowrap px-5 rounded-control-md border-non-semantic-yellow-default"
+>
+  yellow
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color yellow with filled preset and icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-yellow-on-subtle border-transparent whitespace-nowrap px-5 rounded-control-md bg-non-semantic-yellow-subtle"
+>
+  <div>
+    <svg
+      class="h-8 w-8 text-non-semantic-yellow-on-subtle"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"
+        fill="currentColor"
+      />
+    </svg>
+  </div>
+  yellow
+</div>
+`;
+
+exports[`Tag Snapshots > Color variants > matches snapshot for color yellow with filled preset and without icon 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-yellow-on-subtle border-transparent whitespace-nowrap px-5 rounded-control-md bg-non-semantic-yellow-subtle"
+>
+  yellow
+</div>
+`;
+
+exports[`Tag Snapshots > IconOnly variants > matches snapshot for iconOnly preset border 1`] = `
+<div
+  class="inline-flex items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-brand-on-subtle bg-static-highlight-subtle whitespace-nowrap justify-center w-12 px-0 rounded-control-md border-non-semantic-brand-default"
+>
+  <div>
+    <svg
+      class="h-8 w-8 text-non-semantic-brand-on-subtle"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"
+        fill="currentColor"
+      />
+    </svg>
+  </div>
+</div>
+`;
+
+exports[`Tag Snapshots > IconOnly variants > matches snapshot for iconOnly preset filled 1`] = `
+<div
+  class="inline-flex items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-brand-on-subtle border-transparent whitespace-nowrap justify-center w-12 px-0 rounded-control-md bg-non-semantic-brand-subtle"
+>
+  <div>
+    <svg
+      class="h-8 w-8 text-non-semantic-brand-on-subtle"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"
+        fill="currentColor"
+      />
+    </svg>
+  </div>
+</div>
+`;
+
+exports[`Tag Snapshots > IconOnly variants > matches snapshot for iconOnly size lg 1`] = `
+<div
+  class="inline-flex items-center border typography-label-strong-sm h-13 gap-3 text-non-semantic-brand-on-subtle border-transparent whitespace-nowrap justify-center w-13 px-0 rounded-control-md bg-non-semantic-brand-subtle"
+>
+  <div>
+    <svg
+      class="h-9 w-9 text-non-semantic-brand-on-subtle"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"
+        fill="currentColor"
+      />
+    </svg>
+  </div>
+</div>
+`;
+
+exports[`Tag Snapshots > IconOnly variants > matches snapshot for iconOnly size md 1`] = `
+<div
+  class="inline-flex items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-brand-on-subtle border-transparent whitespace-nowrap justify-center w-12 px-0 rounded-control-md bg-non-semantic-brand-subtle"
+>
+  <div>
+    <svg
+      class="h-8 w-8 text-non-semantic-brand-on-subtle"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"
+        fill="currentColor"
+      />
+    </svg>
+  </div>
+</div>
+`;
+
+exports[`Tag Snapshots > IconOnly variants > matches snapshot for iconOnly size sm 1`] = `
+<div
+  class="inline-flex items-center border typography-caption-strong-md h-11 gap-2 text-non-semantic-brand-on-subtle border-transparent whitespace-nowrap justify-center w-11 px-0 rounded-control-sm bg-non-semantic-brand-subtle"
+>
+  <div>
+    <svg
+      class="h-7 w-7 text-non-semantic-brand-on-subtle"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"
+        fill="currentColor"
+      />
+    </svg>
+  </div>
+</div>
+`;
+
+exports[`Tag Snapshots > Size, Preset, and Rounded combinations > matches snapshot for size lg, preset border, rounded false 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-13 gap-3 text-non-semantic-brand-on-subtle bg-static-highlight-subtle whitespace-nowrap px-6 rounded-control-md border-non-semantic-brand-default"
+>
+  Label
+</div>
+`;
+
+exports[`Tag Snapshots > Size, Preset, and Rounded combinations > matches snapshot for size lg, preset border, rounded true 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-13 gap-3 text-non-semantic-brand-on-subtle bg-static-highlight-subtle rounded-control-full whitespace-nowrap px-6 border-non-semantic-brand-default"
+>
+  Label
+</div>
+`;
+
+exports[`Tag Snapshots > Size, Preset, and Rounded combinations > matches snapshot for size lg, preset filled, rounded false 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-13 gap-3 text-non-semantic-brand-on-subtle border-transparent whitespace-nowrap px-6 rounded-control-md bg-non-semantic-brand-subtle"
+>
+  Label
+</div>
+`;
+
+exports[`Tag Snapshots > Size, Preset, and Rounded combinations > matches snapshot for size lg, preset filled, rounded true 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-13 gap-3 text-non-semantic-brand-on-subtle border-transparent rounded-control-full whitespace-nowrap px-6 bg-non-semantic-brand-subtle"
+>
+  Label
+</div>
+`;
+
+exports[`Tag Snapshots > Size, Preset, and Rounded combinations > matches snapshot for size md, preset border, rounded false 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-brand-on-subtle bg-static-highlight-subtle whitespace-nowrap px-5 rounded-control-md border-non-semantic-brand-default"
+>
+  Label
+</div>
+`;
+
+exports[`Tag Snapshots > Size, Preset, and Rounded combinations > matches snapshot for size md, preset border, rounded true 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-brand-on-subtle bg-static-highlight-subtle rounded-control-full whitespace-nowrap px-5 border-non-semantic-brand-default"
+>
+  Label
+</div>
+`;
+
+exports[`Tag Snapshots > Size, Preset, and Rounded combinations > matches snapshot for size md, preset filled, rounded false 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-brand-on-subtle border-transparent whitespace-nowrap px-5 rounded-control-md bg-non-semantic-brand-subtle"
+>
+  Label
+</div>
+`;
+
+exports[`Tag Snapshots > Size, Preset, and Rounded combinations > matches snapshot for size md, preset filled, rounded true 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-brand-on-subtle border-transparent rounded-control-full whitespace-nowrap px-5 bg-non-semantic-brand-subtle"
+>
+  Label
+</div>
+`;
+
+exports[`Tag Snapshots > Size, Preset, and Rounded combinations > matches snapshot for size sm, preset border, rounded false 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-caption-strong-md h-11 gap-2 text-non-semantic-brand-on-subtle bg-static-highlight-subtle whitespace-nowrap px-4 rounded-control-sm border-non-semantic-brand-default"
+>
+  Label
+</div>
+`;
+
+exports[`Tag Snapshots > Size, Preset, and Rounded combinations > matches snapshot for size sm, preset border, rounded true 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-caption-strong-md h-11 gap-2 text-non-semantic-brand-on-subtle bg-static-highlight-subtle rounded-control-full whitespace-nowrap px-4 border-non-semantic-brand-default"
+>
+  Label
+</div>
+`;
+
+exports[`Tag Snapshots > Size, Preset, and Rounded combinations > matches snapshot for size sm, preset filled, rounded false 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-caption-strong-md h-11 gap-2 text-non-semantic-brand-on-subtle border-transparent whitespace-nowrap px-4 rounded-control-sm bg-non-semantic-brand-subtle"
+>
+  Label
+</div>
+`;
+
+exports[`Tag Snapshots > Size, Preset, and Rounded combinations > matches snapshot for size sm, preset filled, rounded true 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-caption-strong-md h-11 gap-2 text-non-semantic-brand-on-subtle border-transparent rounded-control-full whitespace-nowrap px-4 bg-non-semantic-brand-subtle"
+>
+  Label
+</div>
+`;
+
+exports[`Tag Snapshots > Truncate > matches snapshot for truncated tag 1`] = `
+<div
+  class="inline-flex items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-brand-on-subtle border-transparent max-w-full min-w-0 px-5 rounded-control-md bg-non-semantic-brand-subtle w-32"
+>
+  <span
+    class="min-w-0 flex-1 truncate"
+  >
+    Very long text that should be truncated
+  </span>
+</div>
+`;
+
+exports[`Tag Snapshots > Truncate > matches snapshot for truncated tag with icon 1`] = `
+<div
+  class="inline-flex items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-brand-on-subtle border-transparent max-w-full min-w-0 px-5 rounded-control-md bg-non-semantic-brand-subtle w-32"
+>
+  <span
+    class="min-w-0 flex-1 truncate"
+  >
+    <div>
+      <svg
+        class="h-8 w-8 text-non-semantic-brand-on-subtle"
+        fill="none"
+        height="1em"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"
+          fill="currentColor"
+        />
+      </svg>
+    </div>
+    Very long text that should be truncated
+  </span>
+</div>
+`;
+
+exports[`Tag Snapshots > With Icon > matches snapshot for tag with icon size lg 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-13 gap-3 text-non-semantic-brand-on-subtle border-transparent whitespace-nowrap px-6 rounded-control-md bg-non-semantic-brand-subtle"
+>
+  <div>
+    <svg
+      class="h-9 w-9 text-non-semantic-brand-on-subtle"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"
+        fill="currentColor"
+      />
+    </svg>
+  </div>
+  Label
+</div>
+`;
+
+exports[`Tag Snapshots > With Icon > matches snapshot for tag with icon size md 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-brand-on-subtle border-transparent whitespace-nowrap px-5 rounded-control-md bg-non-semantic-brand-subtle"
+>
+  <div>
+    <svg
+      class="h-8 w-8 text-non-semantic-brand-on-subtle"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"
+        fill="currentColor"
+      />
+    </svg>
+  </div>
+  Label
+</div>
+`;
+
+exports[`Tag Snapshots > With Icon > matches snapshot for tag with icon size sm 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-caption-strong-md h-11 gap-2 text-non-semantic-brand-on-subtle border-transparent whitespace-nowrap px-4 rounded-control-sm bg-non-semantic-brand-subtle"
+>
+  <div>
+    <svg
+      class="h-7 w-7 text-non-semantic-brand-on-subtle"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"
+        fill="currentColor"
+      />
+    </svg>
+  </div>
+  Label
+</div>
+`;
+
+exports[`Tag Snapshots > With IconButton > matches snapshot for tag with icon button size lg 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-13 gap-3 text-non-semantic-brand-on-subtle border-transparent whitespace-nowrap px-6 rounded-control-md bg-non-semantic-brand-subtle"
+>
+  Label
+  <button
+    class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-7 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none rounded-full p-0 size-12"
+    type="button"
+  >
+    <svg
+      class="shrink-0 p-0 size-9 text-non-semantic-brand-on-subtle"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+        fill="currentColor"
+      />
+    </svg>
+  </button>
+</div>
+`;
+
+exports[`Tag Snapshots > With IconButton > matches snapshot for tag with icon button size md 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-label-strong-sm h-12 gap-3 text-non-semantic-brand-on-subtle border-transparent whitespace-nowrap px-5 rounded-control-md bg-non-semantic-brand-subtle"
+>
+  Label
+  <button
+    class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-7 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none rounded-full p-0 size-10"
+    type="button"
+  >
+    <svg
+      class="shrink-0 p-0 size-7 text-non-semantic-brand-on-subtle"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+        fill="currentColor"
+      />
+    </svg>
+  </button>
+</div>
+`;
+
+exports[`Tag Snapshots > With IconButton > matches snapshot for tag with icon button size sm 1`] = `
+<div
+  class="inline-flex w-fit items-center border typography-caption-strong-md h-11 gap-2 text-non-semantic-brand-on-subtle border-transparent whitespace-nowrap px-4 rounded-control-sm bg-non-semantic-brand-subtle"
+>
+  Label
+  <button
+    class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-7 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none rounded-full p-0 size-9"
+    type="button"
+  >
+    <svg
+      class="shrink-0 p-0 size-6 text-non-semantic-brand-on-subtle"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+        fill="currentColor"
+      />
+    </svg>
+  </button>
+</div>
+`;

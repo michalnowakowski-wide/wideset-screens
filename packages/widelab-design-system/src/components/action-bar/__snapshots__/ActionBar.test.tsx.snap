@@ -1,0 +1,21 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`ActionBar Snapshots > matches snapshot for default render 1`] = `
+<div
+  class="rounded-container-lg bg-static-overlay shadow-elevation-md sticky top-6 z-[600] mx-auto flex w-fit items-center justify-between gap-19 border px-11 py-9"
+>
+  <span>
+    Default
+  </span>
+</div>
+`;
+
+exports[`ActionBar Snapshots > matches snapshot with custom class 1`] = `
+<div
+  class="rounded-container-lg bg-static-overlay shadow-elevation-md sticky top-6 z-[600] mx-auto flex w-fit items-center justify-between gap-19 border py-9 extra px-6"
+>
+  <span>
+    With class
+  </span>
+</div>
+`;

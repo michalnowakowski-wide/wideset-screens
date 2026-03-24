@@ -1,0 +1,181 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`ListItem Snapshots > Disabled state > matches snapshot for disabled item 1`] = `
+<div
+  class="rounded-control-medium typography-label-strong-sm flex cursor-pointer flex-row items-center justify-between gap-5 px-5 py-3 focus:outline-none aria-disabled:cursor-default aria-disabled:bg-none aria-disabled:select-none bg-dynamic-secondary-alpha-default text-dynamic-secondary-default hover:not-aria-disabled:bg-dynamic-secondary-alpha-hover hover:not-aria-disabled:text-dynamic-secondary-hover active:not-aria-disabled:bg-dynamic-secondary-alpha-pressed active:not-aria-disabled:text-dynamic-secondary-pressed focus:not-aria-disabled:bg-dynamic-secondary-alpha-hover focus:not-aria-disabled:text-dynamic-secondary-default data-[state=checked]:not-aria-disabled:bg-dynamic-primary-alpha-strong-default aria-disabled:text-dynamic-secondary-disabled"
+  data-disabled="true"
+>
+  <div
+    class="typography-label-sm min-w-0 flex-1 truncate"
+  >
+    Disabled Item
+  </div>
+</div>
+`;
+
+exports[`ListItem Snapshots > Selected state > matches snapshot for selected danger item 1`] = `
+<div
+  class="rounded-control-medium typography-label-strong-sm flex cursor-pointer flex-row items-center justify-between gap-5 px-5 py-3 focus:outline-none aria-disabled:cursor-default aria-disabled:bg-none aria-disabled:select-none bg-dynamic-danger-alpha-default text-dynamic-danger-default hover:not-aria-disabled:bg-dynamic-danger-alpha-hover hover:not-aria-disabled:text-dynamic-danger-hover active:not-aria-disabled:bg-dynamic-danger-alpha-pressed active:not-aria-disabled:text-dynamic-danger-pressed focus:not-aria-disabled:bg-dynamic-background-danger-alpha-default focus:not-aria-disabled:text-dynamic-danger-default data-[state=checked]:not-aria-disabled:bg-dynamic-danger-alpha-strong-default data-[state=checked]:not-aria-disabled:text-dynamic-danger-default aria-disabled:text-dynamic-danger-disabled"
+  data-state="checked"
+>
+  <div
+    class="mr-auto flex flex-col truncate"
+  >
+    <div
+      class="typography-label-sm min-w-0 flex-1 truncate"
+    >
+      Selected Danger Item
+    </div>
+    <div
+      class="typography-body-sm truncate text-dynamic-danger-default"
+    >
+      Description
+    </div>
+  </div>
+  <svg
+    class="size-10 shrink-0"
+    fill="none"
+    height="1em"
+    viewBox="0 0 24 24"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="m10 15.17 9.192-9.191 1.414 1.414L10 17.999l-6.364-6.364 1.414-1.414z"
+      fill="currentColor"
+    />
+  </svg>
+</div>
+`;
+
+exports[`ListItem Snapshots > Selected state > matches snapshot for selected primary item 1`] = `
+<div
+  class="rounded-control-medium typography-label-strong-sm flex cursor-pointer flex-row items-center justify-between gap-5 px-5 py-3 focus:outline-none aria-disabled:cursor-default aria-disabled:bg-none aria-disabled:select-none bg-dynamic-secondary-alpha-default text-dynamic-secondary-default hover:not-aria-disabled:bg-dynamic-secondary-alpha-hover hover:not-aria-disabled:text-dynamic-secondary-hover active:not-aria-disabled:bg-dynamic-secondary-alpha-pressed active:not-aria-disabled:text-dynamic-secondary-pressed focus:not-aria-disabled:bg-dynamic-secondary-alpha-hover focus:not-aria-disabled:text-dynamic-secondary-default data-[state=checked]:not-aria-disabled:bg-dynamic-primary-alpha-strong-default aria-disabled:text-dynamic-secondary-disabled"
+  data-state="checked"
+>
+  <div
+    class="mr-auto flex flex-col truncate"
+  >
+    <div
+      class="typography-label-sm min-w-0 flex-1 truncate"
+    >
+      Selected Primary Item
+    </div>
+    <div
+      class="typography-body-sm truncate text-static-subtle"
+    >
+      Description
+    </div>
+  </div>
+  <svg
+    class="size-10 shrink-0"
+    fill="none"
+    height="1em"
+    viewBox="0 0 24 24"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="m10 15.17 9.192-9.191 1.414 1.414L10 17.999l-6.364-6.364 1.414-1.414z"
+      fill="currentColor"
+    />
+  </svg>
+</div>
+`;
+
+exports[`ListItem Snapshots > Sub-components > matches snapshot with content (label and description) 1`] = `
+<div
+  class="rounded-control-medium typography-label-strong-sm flex cursor-pointer flex-row items-center justify-between gap-5 px-5 py-3 focus:outline-none aria-disabled:cursor-default aria-disabled:bg-none aria-disabled:select-none bg-dynamic-secondary-alpha-default text-dynamic-secondary-default hover:not-aria-disabled:bg-dynamic-secondary-alpha-hover hover:not-aria-disabled:text-dynamic-secondary-hover active:not-aria-disabled:bg-dynamic-secondary-alpha-pressed active:not-aria-disabled:text-dynamic-secondary-pressed focus:not-aria-disabled:bg-dynamic-secondary-alpha-hover focus:not-aria-disabled:text-dynamic-secondary-default data-[state=checked]:not-aria-disabled:bg-dynamic-primary-alpha-strong-default aria-disabled:text-dynamic-secondary-disabled"
+>
+  <div
+    class="mr-auto flex flex-col truncate"
+  >
+    <div
+      class="typography-label-sm min-w-0 flex-1 truncate"
+    >
+      Label
+    </div>
+    <div
+      class="typography-body-sm truncate text-static-subtle"
+    >
+      Description
+    </div>
+  </div>
+</div>
+`;
+
+exports[`ListItem Snapshots > Sub-components > matches snapshot with prefix and suffix 1`] = `
+<div
+  class="rounded-control-medium typography-label-strong-sm flex cursor-pointer flex-row items-center justify-between gap-5 px-5 py-3 focus:outline-none aria-disabled:cursor-default aria-disabled:bg-none aria-disabled:select-none bg-dynamic-secondary-alpha-default text-dynamic-secondary-default hover:not-aria-disabled:bg-dynamic-secondary-alpha-hover hover:not-aria-disabled:text-dynamic-secondary-hover active:not-aria-disabled:bg-dynamic-secondary-alpha-pressed active:not-aria-disabled:text-dynamic-secondary-pressed focus:not-aria-disabled:bg-dynamic-secondary-alpha-hover focus:not-aria-disabled:text-dynamic-secondary-default data-[state=checked]:not-aria-disabled:bg-dynamic-primary-alpha-strong-default aria-disabled:text-dynamic-secondary-disabled"
+>
+  <div
+    class="flex shrink-0 items-center gap-5"
+  >
+    <svg
+      class="size-9"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <mask
+        height="24"
+        id="download_svg__a"
+        maskUnits="userSpaceOnUse"
+        style="mask-type: alpha;"
+        width="24"
+        x="0"
+        y="0"
+      >
+        <path
+          d="M0 0h24v24H0z"
+          fill="currentColor"
+        />
+      </mask>
+      <g
+        mask="url(#download_svg__a)"
+      >
+        <path
+          d="M12 15.575q-.2 0-.375-.062a.9.9 0 0 1-.325-.213l-3.6-3.6a.95.95 0 0 1-.275-.7q0-.425.275-.7.274-.275.712-.288t.713.263L11 12.15V5q0-.424.287-.713A.97.97 0 0 1 12 4q.424 0 .713.287Q13 4.576 13 5v7.15l1.875-1.875q.274-.274.713-.263.437.014.712.288a.95.95 0 0 1 .275.7.95.95 0 0 1-.275.7l-3.6 3.6q-.15.15-.325.212a1.1 1.1 0 0 1-.375.063M6 20q-.824 0-1.412-.587A1.93 1.93 0 0 1 4 18v-2q0-.424.287-.713A.97.97 0 0 1 5 15q.424 0 .713.287Q6 15.576 6 16v2h12v-2q0-.424.288-.713A.97.97 0 0 1 19 15q.424 0 .712.287.288.288.288.713v2q0 .824-.587 1.413A1.93 1.93 0 0 1 18 20z"
+          fill="currentColor"
+        />
+      </g>
+    </svg>
+  </div>
+  <div
+    class="typography-label-sm min-w-0 flex-1 truncate"
+  >
+    Label with Prefix
+  </div>
+  <div
+    class="flex shrink-0 items-center gap-5"
+  >
+    Suffix
+  </div>
+</div>
+`;
+
+exports[`ListItem Snapshots > Variants > matches snapshot for danger variant 1`] = `
+<div
+  class="rounded-control-medium typography-label-strong-sm flex cursor-pointer flex-row items-center justify-between gap-5 px-5 py-3 focus:outline-none aria-disabled:cursor-default aria-disabled:bg-none aria-disabled:select-none bg-dynamic-danger-alpha-default text-dynamic-danger-default hover:not-aria-disabled:bg-dynamic-danger-alpha-hover hover:not-aria-disabled:text-dynamic-danger-hover active:not-aria-disabled:bg-dynamic-danger-alpha-pressed active:not-aria-disabled:text-dynamic-danger-pressed focus:not-aria-disabled:bg-dynamic-background-danger-alpha-default focus:not-aria-disabled:text-dynamic-danger-default data-[state=checked]:not-aria-disabled:bg-dynamic-danger-alpha-strong-default data-[state=checked]:not-aria-disabled:text-dynamic-danger-default aria-disabled:text-dynamic-danger-disabled"
+>
+  <div
+    class="typography-label-sm min-w-0 flex-1 truncate"
+  >
+    Danger Item
+  </div>
+</div>
+`;
+
+exports[`ListItem Snapshots > Variants > matches snapshot for primary variant 1`] = `
+<div
+  class="rounded-control-medium typography-label-strong-sm flex cursor-pointer flex-row items-center justify-between gap-5 px-5 py-3 focus:outline-none aria-disabled:cursor-default aria-disabled:bg-none aria-disabled:select-none bg-dynamic-secondary-alpha-default text-dynamic-secondary-default hover:not-aria-disabled:bg-dynamic-secondary-alpha-hover hover:not-aria-disabled:text-dynamic-secondary-hover active:not-aria-disabled:bg-dynamic-secondary-alpha-pressed active:not-aria-disabled:text-dynamic-secondary-pressed focus:not-aria-disabled:bg-dynamic-secondary-alpha-hover focus:not-aria-disabled:text-dynamic-secondary-default data-[state=checked]:not-aria-disabled:bg-dynamic-primary-alpha-strong-default aria-disabled:text-dynamic-secondary-disabled"
+>
+  <div
+    class="typography-label-sm min-w-0 flex-1 truncate"
+  >
+    Primary Item
+  </div>
+</div>
+`;

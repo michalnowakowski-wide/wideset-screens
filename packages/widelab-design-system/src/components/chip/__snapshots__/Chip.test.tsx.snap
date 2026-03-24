@@ -1,0 +1,349 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Chip Snapshots > Disabled state > matches snapshot for disabled chip 1`] = `
+<div
+  aria-disabled="true"
+  class="group inline-flex cursor-pointer items-center border border-transparent data-disabled:pointer-events-none data-disabled:cursor-default focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default rounded-control-md typography-label-strong-sm h-14 gap-3 px-4 py-2 bg-dynamic-primary-default hover:bg-dynamic-primary-hover active:bg-dynamic-primary-pressed data-disabled:bg-dynamic-primary-disabled text-dynamic-on-primary-default data-disabled:text-dynamic-on-primary-disabled"
+  data-disabled="true"
+  role="button"
+  tabindex="-1"
+>
+  Disabled Chip
+</div>
+`;
+
+exports[`Chip Snapshots > Disabled state > matches snapshot for disabled primary variant 1`] = `
+<div
+  aria-disabled="true"
+  class="group inline-flex cursor-pointer items-center border border-transparent data-disabled:pointer-events-none data-disabled:cursor-default focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default rounded-control-md typography-label-strong-sm h-14 gap-3 px-4 py-2 bg-dynamic-primary-default hover:bg-dynamic-primary-hover active:bg-dynamic-primary-pressed data-disabled:bg-dynamic-primary-disabled text-dynamic-on-primary-default data-disabled:text-dynamic-on-primary-disabled"
+  data-disabled="true"
+  role="button"
+  tabindex="-1"
+>
+  Disabled 
+  primary
+</div>
+`;
+
+exports[`Chip Snapshots > Disabled state > matches snapshot for disabled secondary variant 1`] = `
+<div
+  aria-disabled="true"
+  class="group inline-flex cursor-pointer items-center border border-transparent data-disabled:pointer-events-none data-disabled:cursor-default focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default rounded-control-md typography-label-strong-sm h-14 gap-3 px-4 py-2 bg-dynamic-secondary-alpha-strong-default hover:bg-dynamic-secondary-alpha-strong-hover active:bg-dynamic-secondary-alpha-strong-pressed data-disabled:bg-dynamic-secondary-alpha-strong-disabled text-dynamic-on-secondary-default data-disabled:text-dynamic-on-secondary-disabled"
+  data-disabled="true"
+  role="button"
+  tabindex="-1"
+>
+  Disabled 
+  secondary
+</div>
+`;
+
+exports[`Chip Snapshots > Sizes > matches snapshot for lg size 1`] = `
+<div
+  class="group inline-flex cursor-pointer items-center border border-transparent data-disabled:pointer-events-none data-disabled:cursor-default focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default rounded-control-lg typography-label-strong-sm h-16 gap-3 px-6 py-4 bg-dynamic-primary-default hover:bg-dynamic-primary-hover active:bg-dynamic-primary-pressed data-disabled:bg-dynamic-primary-disabled text-dynamic-on-primary-default data-disabled:text-dynamic-on-primary-disabled"
+  role="button"
+  tabindex="0"
+>
+  lg
+   Chip
+</div>
+`;
+
+exports[`Chip Snapshots > Sizes > matches snapshot for md size 1`] = `
+<div
+  class="group inline-flex cursor-pointer items-center border border-transparent data-disabled:pointer-events-none data-disabled:cursor-default focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default rounded-control-md typography-label-strong-sm h-14 gap-3 px-4 py-2 bg-dynamic-primary-default hover:bg-dynamic-primary-hover active:bg-dynamic-primary-pressed data-disabled:bg-dynamic-primary-disabled text-dynamic-on-primary-default data-disabled:text-dynamic-on-primary-disabled"
+  role="button"
+  tabindex="0"
+>
+  md
+   Chip
+</div>
+`;
+
+exports[`Chip Snapshots > Sizes > matches snapshot for sm size 1`] = `
+<div
+  class="group inline-flex cursor-pointer items-center border border-transparent data-disabled:pointer-events-none data-disabled:cursor-default focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default rounded-control-md typography-caption-strong-md h-12 gap-2 px-3 py-2 bg-dynamic-primary-default hover:bg-dynamic-primary-hover active:bg-dynamic-primary-pressed data-disabled:bg-dynamic-primary-disabled text-dynamic-on-primary-default data-disabled:text-dynamic-on-primary-disabled"
+  role="button"
+  tabindex="0"
+>
+  sm
+   Chip
+</div>
+`;
+
+exports[`Chip Snapshots > Variant and size combinations > matches snapshot for primary variant with lg size 1`] = `
+<div
+  class="group inline-flex cursor-pointer items-center border border-transparent data-disabled:pointer-events-none data-disabled:cursor-default focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default rounded-control-lg typography-label-strong-sm h-16 gap-3 px-6 py-4 bg-dynamic-primary-default hover:bg-dynamic-primary-hover active:bg-dynamic-primary-pressed data-disabled:bg-dynamic-primary-disabled text-dynamic-on-primary-default data-disabled:text-dynamic-on-primary-disabled"
+  role="button"
+  tabindex="0"
+>
+  primary
+   
+  lg
+</div>
+`;
+
+exports[`Chip Snapshots > Variant and size combinations > matches snapshot for primary variant with md size 1`] = `
+<div
+  class="group inline-flex cursor-pointer items-center border border-transparent data-disabled:pointer-events-none data-disabled:cursor-default focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default rounded-control-md typography-label-strong-sm h-14 gap-3 px-4 py-2 bg-dynamic-primary-default hover:bg-dynamic-primary-hover active:bg-dynamic-primary-pressed data-disabled:bg-dynamic-primary-disabled text-dynamic-on-primary-default data-disabled:text-dynamic-on-primary-disabled"
+  role="button"
+  tabindex="0"
+>
+  primary
+   
+  md
+</div>
+`;
+
+exports[`Chip Snapshots > Variant and size combinations > matches snapshot for primary variant with sm size 1`] = `
+<div
+  class="group inline-flex cursor-pointer items-center border border-transparent data-disabled:pointer-events-none data-disabled:cursor-default focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default rounded-control-md typography-caption-strong-md h-12 gap-2 px-3 py-2 bg-dynamic-primary-default hover:bg-dynamic-primary-hover active:bg-dynamic-primary-pressed data-disabled:bg-dynamic-primary-disabled text-dynamic-on-primary-default data-disabled:text-dynamic-on-primary-disabled"
+  role="button"
+  tabindex="0"
+>
+  primary
+   
+  sm
+</div>
+`;
+
+exports[`Chip Snapshots > Variant and size combinations > matches snapshot for secondary variant with lg size 1`] = `
+<div
+  class="group inline-flex cursor-pointer items-center border border-transparent data-disabled:pointer-events-none data-disabled:cursor-default focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default rounded-control-lg typography-label-strong-sm h-16 gap-3 px-6 py-4 bg-dynamic-secondary-alpha-strong-default hover:bg-dynamic-secondary-alpha-strong-hover active:bg-dynamic-secondary-alpha-strong-pressed data-disabled:bg-dynamic-secondary-alpha-strong-disabled text-dynamic-on-secondary-default data-disabled:text-dynamic-on-secondary-disabled"
+  role="button"
+  tabindex="0"
+>
+  secondary
+   
+  lg
+</div>
+`;
+
+exports[`Chip Snapshots > Variant and size combinations > matches snapshot for secondary variant with md size 1`] = `
+<div
+  class="group inline-flex cursor-pointer items-center border border-transparent data-disabled:pointer-events-none data-disabled:cursor-default focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default rounded-control-md typography-label-strong-sm h-14 gap-3 px-4 py-2 bg-dynamic-secondary-alpha-strong-default hover:bg-dynamic-secondary-alpha-strong-hover active:bg-dynamic-secondary-alpha-strong-pressed data-disabled:bg-dynamic-secondary-alpha-strong-disabled text-dynamic-on-secondary-default data-disabled:text-dynamic-on-secondary-disabled"
+  role="button"
+  tabindex="0"
+>
+  secondary
+   
+  md
+</div>
+`;
+
+exports[`Chip Snapshots > Variant and size combinations > matches snapshot for secondary variant with sm size 1`] = `
+<div
+  class="group inline-flex cursor-pointer items-center border border-transparent data-disabled:pointer-events-none data-disabled:cursor-default focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default rounded-control-md typography-caption-strong-md h-12 gap-2 px-3 py-2 bg-dynamic-secondary-alpha-strong-default hover:bg-dynamic-secondary-alpha-strong-hover active:bg-dynamic-secondary-alpha-strong-pressed data-disabled:bg-dynamic-secondary-alpha-strong-disabled text-dynamic-on-secondary-default data-disabled:text-dynamic-on-secondary-disabled"
+  role="button"
+  tabindex="0"
+>
+  secondary
+   
+  sm
+</div>
+`;
+
+exports[`Chip Snapshots > Variants > matches snapshot for primary variant 1`] = `
+<div
+  class="group inline-flex cursor-pointer items-center border border-transparent data-disabled:pointer-events-none data-disabled:cursor-default focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default rounded-control-md typography-label-strong-sm h-14 gap-3 px-4 py-2 bg-dynamic-primary-default hover:bg-dynamic-primary-hover active:bg-dynamic-primary-pressed data-disabled:bg-dynamic-primary-disabled text-dynamic-on-primary-default data-disabled:text-dynamic-on-primary-disabled"
+  role="button"
+  tabindex="0"
+>
+  primary
+   Chip
+</div>
+`;
+
+exports[`Chip Snapshots > Variants > matches snapshot for secondary variant 1`] = `
+<div
+  class="group inline-flex cursor-pointer items-center border border-transparent data-disabled:pointer-events-none data-disabled:cursor-default focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default rounded-control-md typography-label-strong-sm h-14 gap-3 px-4 py-2 bg-dynamic-secondary-alpha-strong-default hover:bg-dynamic-secondary-alpha-strong-hover active:bg-dynamic-secondary-alpha-strong-pressed data-disabled:bg-dynamic-secondary-alpha-strong-disabled text-dynamic-on-secondary-default data-disabled:text-dynamic-on-secondary-disabled"
+  role="button"
+  tabindex="0"
+>
+  secondary
+   Chip
+</div>
+`;
+
+exports[`Chip Snapshots > With icon > matches snapshot for chip with icon 1`] = `
+<div
+  class="group inline-flex cursor-pointer items-center border border-transparent data-disabled:pointer-events-none data-disabled:cursor-default focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default rounded-control-md typography-label-strong-sm h-14 gap-3 px-4 py-2 bg-dynamic-primary-default hover:bg-dynamic-primary-hover active:bg-dynamic-primary-pressed data-disabled:bg-dynamic-primary-disabled text-dynamic-on-primary-default data-disabled:text-dynamic-on-primary-disabled"
+  role="button"
+  tabindex="0"
+>
+  <svg
+    class="size-8 text-dynamic-on-primary-default group-data-disabled:text-dynamic-on-primary-disabled"
+    fill="none"
+    height="1em"
+    viewBox="0 0 24 24"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+      fill="currentColor"
+    />
+  </svg>
+  Chip with Icon
+</div>
+`;
+
+exports[`Chip Snapshots > With icon > matches snapshot for primary lg with icon 1`] = `
+<div
+  class="group inline-flex cursor-pointer items-center border border-transparent data-disabled:pointer-events-none data-disabled:cursor-default focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default rounded-control-lg typography-label-strong-sm h-16 gap-3 px-6 py-4 bg-dynamic-primary-default hover:bg-dynamic-primary-hover active:bg-dynamic-primary-pressed data-disabled:bg-dynamic-primary-disabled text-dynamic-on-primary-default data-disabled:text-dynamic-on-primary-disabled"
+  role="button"
+  tabindex="0"
+>
+  <svg
+    class="size-9 text-dynamic-on-primary-default group-data-disabled:text-dynamic-on-primary-disabled"
+    fill="none"
+    height="1em"
+    viewBox="0 0 24 24"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+      fill="currentColor"
+    />
+  </svg>
+  primary
+   
+  lg
+</div>
+`;
+
+exports[`Chip Snapshots > With icon > matches snapshot for primary md with icon 1`] = `
+<div
+  class="group inline-flex cursor-pointer items-center border border-transparent data-disabled:pointer-events-none data-disabled:cursor-default focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default rounded-control-md typography-label-strong-sm h-14 gap-3 px-4 py-2 bg-dynamic-primary-default hover:bg-dynamic-primary-hover active:bg-dynamic-primary-pressed data-disabled:bg-dynamic-primary-disabled text-dynamic-on-primary-default data-disabled:text-dynamic-on-primary-disabled"
+  role="button"
+  tabindex="0"
+>
+  <svg
+    class="size-8 text-dynamic-on-primary-default group-data-disabled:text-dynamic-on-primary-disabled"
+    fill="none"
+    height="1em"
+    viewBox="0 0 24 24"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+      fill="currentColor"
+    />
+  </svg>
+  primary
+   
+  md
+</div>
+`;
+
+exports[`Chip Snapshots > With icon > matches snapshot for primary sm with icon 1`] = `
+<div
+  class="group inline-flex cursor-pointer items-center border border-transparent data-disabled:pointer-events-none data-disabled:cursor-default focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default rounded-control-md typography-caption-strong-md h-12 gap-2 px-3 py-2 bg-dynamic-primary-default hover:bg-dynamic-primary-hover active:bg-dynamic-primary-pressed data-disabled:bg-dynamic-primary-disabled text-dynamic-on-primary-default data-disabled:text-dynamic-on-primary-disabled"
+  role="button"
+  tabindex="0"
+>
+  <svg
+    class="size-7 text-dynamic-on-primary-default group-data-disabled:text-dynamic-on-primary-disabled"
+    fill="none"
+    height="1em"
+    viewBox="0 0 24 24"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+      fill="currentColor"
+    />
+  </svg>
+  primary
+   
+  sm
+</div>
+`;
+
+exports[`Chip Snapshots > With icon > matches snapshot for secondary lg with icon 1`] = `
+<div
+  class="group inline-flex cursor-pointer items-center border border-transparent data-disabled:pointer-events-none data-disabled:cursor-default focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default rounded-control-lg typography-label-strong-sm h-16 gap-3 px-6 py-4 bg-dynamic-secondary-alpha-strong-default hover:bg-dynamic-secondary-alpha-strong-hover active:bg-dynamic-secondary-alpha-strong-pressed data-disabled:bg-dynamic-secondary-alpha-strong-disabled text-dynamic-on-secondary-default data-disabled:text-dynamic-on-secondary-disabled"
+  role="button"
+  tabindex="0"
+>
+  <svg
+    class="size-9 text-dynamic-on-secondary-default group-data-disabled:text-dynamic-on-secondary-disabled"
+    fill="none"
+    height="1em"
+    viewBox="0 0 24 24"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+      fill="currentColor"
+    />
+  </svg>
+  secondary
+   
+  lg
+</div>
+`;
+
+exports[`Chip Snapshots > With icon > matches snapshot for secondary md with icon 1`] = `
+<div
+  class="group inline-flex cursor-pointer items-center border border-transparent data-disabled:pointer-events-none data-disabled:cursor-default focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default rounded-control-md typography-label-strong-sm h-14 gap-3 px-4 py-2 bg-dynamic-secondary-alpha-strong-default hover:bg-dynamic-secondary-alpha-strong-hover active:bg-dynamic-secondary-alpha-strong-pressed data-disabled:bg-dynamic-secondary-alpha-strong-disabled text-dynamic-on-secondary-default data-disabled:text-dynamic-on-secondary-disabled"
+  role="button"
+  tabindex="0"
+>
+  <svg
+    class="size-8 text-dynamic-on-secondary-default group-data-disabled:text-dynamic-on-secondary-disabled"
+    fill="none"
+    height="1em"
+    viewBox="0 0 24 24"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+      fill="currentColor"
+    />
+  </svg>
+  secondary
+   
+  md
+</div>
+`;
+
+exports[`Chip Snapshots > With icon > matches snapshot for secondary sm with icon 1`] = `
+<div
+  class="group inline-flex cursor-pointer items-center border border-transparent data-disabled:pointer-events-none data-disabled:cursor-default focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default rounded-control-md typography-caption-strong-md h-12 gap-2 px-3 py-2 bg-dynamic-secondary-alpha-strong-default hover:bg-dynamic-secondary-alpha-strong-hover active:bg-dynamic-secondary-alpha-strong-pressed data-disabled:bg-dynamic-secondary-alpha-strong-disabled text-dynamic-on-secondary-default data-disabled:text-dynamic-on-secondary-disabled"
+  role="button"
+  tabindex="0"
+>
+  <svg
+    class="size-7 text-dynamic-on-secondary-default group-data-disabled:text-dynamic-on-secondary-disabled"
+    fill="none"
+    height="1em"
+    viewBox="0 0 24 24"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+      fill="currentColor"
+    />
+  </svg>
+  secondary
+   
+  sm
+</div>
+`;
+
+exports[`Chip Snapshots > matches snapshot for default chip 1`] = `
+<div
+  class="group inline-flex cursor-pointer items-center border border-transparent data-disabled:pointer-events-none data-disabled:cursor-default focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default rounded-control-md typography-label-strong-sm h-14 gap-3 px-4 py-2 bg-dynamic-primary-default hover:bg-dynamic-primary-hover active:bg-dynamic-primary-pressed data-disabled:bg-dynamic-primary-disabled text-dynamic-on-primary-default data-disabled:text-dynamic-on-primary-disabled"
+  role="button"
+  tabindex="0"
+>
+  Default Chip
+</div>
+`;

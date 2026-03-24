@@ -1,0 +1,237 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`ProgressBar Snapshots > matches snapshot for all variants > ProgressBar with default variant 1`] = `
+<div
+  class="flex w-full flex-col gap-5"
+>
+  <div
+    aria-label="50%-progress"
+    aria-valuemax="100"
+    aria-valuemin="0"
+    class="bg-dynamic-border-secondary-default relative h-3 w-full overflow-hidden rounded-full"
+    data-max="100"
+    data-state="indeterminate"
+    role="progressbar"
+  >
+    <div
+      class="size-full flex-1 rounded-full transition-all bg-dynamic-primary-default"
+      data-max="100"
+      data-state="indeterminate"
+      style="transform: translateX(-50%);"
+    />
+  </div>
+</div>
+`;
+
+exports[`ProgressBar Snapshots > matches snapshot for all variants > ProgressBar with error variant 1`] = `
+<div
+  class="flex w-full flex-col gap-5"
+>
+  <div
+    aria-label="50%-progress"
+    aria-valuemax="100"
+    aria-valuemin="0"
+    class="bg-dynamic-border-secondary-default relative h-3 w-full overflow-hidden rounded-full"
+    data-max="100"
+    data-state="indeterminate"
+    role="progressbar"
+  >
+    <div
+      class="size-full flex-1 rounded-full transition-all bg-sentiment-border-negative"
+      data-max="100"
+      data-state="indeterminate"
+      style="transform: translateX(-50%);"
+    />
+  </div>
+</div>
+`;
+
+exports[`ProgressBar Snapshots > matches snapshot for all variants > ProgressBar with success variant 1`] = `
+<div
+  class="flex w-full flex-col gap-5"
+>
+  <div
+    aria-label="50%-progress"
+    aria-valuemax="100"
+    aria-valuemin="0"
+    class="bg-dynamic-border-secondary-default relative h-3 w-full overflow-hidden rounded-full"
+    data-max="100"
+    data-state="indeterminate"
+    role="progressbar"
+  >
+    <div
+      class="size-full flex-1 rounded-full transition-all bg-sentiment-border-positive"
+      data-max="100"
+      data-state="indeterminate"
+      style="transform: translateX(-50%);"
+    />
+  </div>
+</div>
+`;
+
+exports[`ProgressBar Snapshots > matches snapshot for complete progress bar 1`] = `
+<div
+  class="flex w-full flex-col gap-5"
+>
+  <div
+    class="flex items-center justify-between gap-3"
+  >
+    <div
+      class="flex flex-wrap items-start gap-3 w-fit"
+    >
+      <div
+        class="flex min-w-0 flex-1 items-center gap-3"
+      >
+        <label
+          class="text-static-strong typography-label-strong-sm flex min-w-0 flex-wrap items-center gap-3"
+        >
+          <span
+            class="min-w-0 break-words"
+          >
+            File Upload
+          </span>
+        </label>
+      </div>
+    </div>
+    <span
+      class="typography-body-sm flex items-center gap-3 text-static-subtle"
+    >
+      90%
+    </span>
+  </div>
+  <div
+    aria-label="90%-progress"
+    aria-valuemax="100"
+    aria-valuemin="0"
+    class="bg-dynamic-border-secondary-default relative h-3 w-full overflow-hidden rounded-full mb-1 custom-class"
+    data-max="100"
+    data-state="indeterminate"
+    role="progressbar"
+  >
+    <div
+      class="size-full flex-1 rounded-full transition-all bg-sentiment-border-positive"
+      data-max="100"
+      data-state="indeterminate"
+      style="transform: translateX(-10%);"
+    />
+  </div>
+  <span
+    class="typography-body-sm flex items-center gap-3 text-semantic-positive"
+  >
+    <svg
+      class="h-control-sm w-control-sm text-semantic-positive"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"
+        fill="currentColor"
+      />
+    </svg>
+    Uploading files to server...
+  </span>
+</div>
+`;
+
+exports[`ProgressBar Snapshots > matches snapshot for default progress bar 1`] = `
+<div
+  class="flex w-full flex-col gap-5"
+>
+  <div
+    aria-label="50%-progress"
+    aria-valuemax="100"
+    aria-valuemin="0"
+    class="bg-dynamic-border-secondary-default relative h-3 w-full overflow-hidden rounded-full"
+    data-max="100"
+    data-state="indeterminate"
+    role="progressbar"
+  >
+    <div
+      class="size-full flex-1 rounded-full transition-all bg-dynamic-primary-default"
+      data-max="100"
+      data-state="indeterminate"
+      style="transform: translateX(-50%);"
+    />
+  </div>
+</div>
+`;
+
+exports[`ProgressBar Snapshots > matches snapshot for progress bar with description 1`] = `
+<div
+  class="flex w-full flex-col gap-5"
+>
+  <div
+    aria-label="30%-progress"
+    aria-valuemax="100"
+    aria-valuemin="0"
+    class="bg-dynamic-border-secondary-default relative h-3 w-full overflow-hidden rounded-full mb-1"
+    data-max="100"
+    data-state="indeterminate"
+    role="progressbar"
+  >
+    <div
+      class="size-full flex-1 rounded-full transition-all bg-dynamic-primary-default"
+      data-max="100"
+      data-state="indeterminate"
+      style="transform: translateX(-70%);"
+    />
+  </div>
+  <span
+    class="typography-body-sm flex items-center gap-3 text-static-subtle"
+  >
+    Loading data...
+  </span>
+</div>
+`;
+
+exports[`ProgressBar Snapshots > matches snapshot for progress bar with label 1`] = `
+<div
+  class="flex w-full flex-col gap-5"
+>
+  <div
+    class="flex items-center justify-between gap-3"
+  >
+    <div
+      class="flex flex-wrap items-start gap-3 w-fit"
+    >
+      <div
+        class="flex min-w-0 flex-1 items-center gap-3"
+      >
+        <label
+          class="text-static-strong typography-label-strong-sm flex min-w-0 flex-wrap items-center gap-3"
+        >
+          <span
+            class="min-w-0 break-words"
+          >
+            Progress
+          </span>
+        </label>
+      </div>
+    </div>
+    <span
+      class="typography-body-sm flex items-center gap-3 text-static-subtle"
+    >
+      75%
+    </span>
+  </div>
+  <div
+    aria-label="75%-progress"
+    aria-valuemax="100"
+    aria-valuemin="0"
+    class="bg-dynamic-border-secondary-default relative h-3 w-full overflow-hidden rounded-full"
+    data-max="100"
+    data-state="indeterminate"
+    role="progressbar"
+  >
+    <div
+      class="size-full flex-1 rounded-full transition-all bg-dynamic-primary-default"
+      data-max="100"
+      data-state="indeterminate"
+      style="transform: translateX(-25%);"
+    />
+  </div>
+</div>
+`;

@@ -1,0 +1,305 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`InlineAlert Snapshots > matches snapshot for each variant > InlineAlert error 1`] = `
+<div
+  class="rounded-container-md flex gap-7 p-9 bg-semantic-negative text-semantic-on-subtle-negative flex-row items-center"
+  role="alert"
+>
+  <svg
+    class="size-11 shrink-0 text-semantic-negative"
+    fill="none"
+    height="1em"
+    viewBox="0 0 24 24"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m1 15h-2v-2h2zm0-4h-2V7h2z"
+      fill="currentColor"
+    />
+  </svg>
+  <div
+    class="flex flex-1 items-center justify-between gap-7"
+  >
+    <div
+      class="flex flex-1 flex-col"
+    >
+      <span
+        class="typography-body-md"
+      >
+        error
+         message
+      </span>
+    </div>
+    <div
+      class="flex shrink-0 items-center gap-7"
+    >
+      <button
+        aria-label="Dismiss"
+        class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default px-0 typography-label-strong-sm gap-6 rounded-control-lg h-forms-sm w-forms-sm bg-dynamic-secondary-alpha-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none text-semantic-on-subtle-negative"
+        type="button"
+      >
+        <svg
+          class="shrink-0 h-9 w-9"
+          fill="none"
+          height="1em"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+            fill="currentColor"
+          />
+        </svg>
+      </button>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`InlineAlert Snapshots > matches snapshot for each variant > InlineAlert info 1`] = `
+<div
+  class="rounded-container-md flex gap-7 p-9 bg-semantic-info text-semantic-on-subtle-info flex-row items-center"
+  role="status"
+>
+  <svg
+    class="size-11 shrink-0 text-semantic-info"
+    fill="none"
+    height="1em"
+    viewBox="0 0 24 24"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m1 15h-2v-6h2zm0-8h-2V7h2z"
+      fill="currentColor"
+    />
+  </svg>
+  <div
+    class="flex flex-1 items-center justify-between gap-7"
+  >
+    <div
+      class="flex flex-1 flex-col"
+    >
+      <span
+        class="typography-body-md"
+      >
+        info
+         message
+      </span>
+    </div>
+    <div
+      class="flex shrink-0 items-center gap-7"
+    >
+      <button
+        aria-label="Dismiss"
+        class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default px-0 typography-label-strong-sm gap-6 rounded-control-lg h-forms-sm w-forms-sm bg-dynamic-secondary-alpha-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none text-semantic-on-subtle-info"
+        type="button"
+      >
+        <svg
+          class="shrink-0 h-9 w-9"
+          fill="none"
+          height="1em"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+            fill="currentColor"
+          />
+        </svg>
+      </button>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`InlineAlert Snapshots > matches snapshot for each variant > InlineAlert success 1`] = `
+<div
+  class="rounded-container-md flex gap-7 p-9 bg-semantic-positive text-semantic-on-subtle-positive flex-row items-center"
+  role="status"
+>
+  <svg
+    class="size-11 shrink-0 text-semantic-positive"
+    fill="none"
+    height="1em"
+    viewBox="0 0 20 20"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M10 18.333a8.333 8.333 0 1 0 0-16.666 8.333 8.333 0 0 0 0 16.666m4.547-10.452-5.38 5.38L5.66 9.757l1.178-1.178 2.328 2.327 4.202-4.203z"
+      fill="currentColor"
+    />
+  </svg>
+  <div
+    class="flex flex-1 items-center justify-between gap-7"
+  >
+    <div
+      class="flex flex-1 flex-col"
+    >
+      <span
+        class="typography-body-md"
+      >
+        success
+         message
+      </span>
+    </div>
+    <div
+      class="flex shrink-0 items-center gap-7"
+    >
+      <button
+        aria-label="Dismiss"
+        class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default px-0 typography-label-strong-sm gap-6 rounded-control-lg h-forms-sm w-forms-sm bg-dynamic-secondary-alpha-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none text-semantic-on-subtle-positive"
+        type="button"
+      >
+        <svg
+          class="shrink-0 h-9 w-9"
+          fill="none"
+          height="1em"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+            fill="currentColor"
+          />
+        </svg>
+      </button>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`InlineAlert Snapshots > matches snapshot for each variant > InlineAlert warning 1`] = `
+<div
+  class="rounded-container-md flex gap-7 p-9 bg-semantic-notice text-semantic-on-subtle-notice flex-row items-center"
+  role="status"
+>
+  <svg
+    class="size-11 shrink-0 text-semantic-notice"
+    fill="none"
+    height="1em"
+    viewBox="0 0 24 24"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m1 15h-2v-2h2zm0-4h-2V7h2z"
+      fill="currentColor"
+    />
+  </svg>
+  <div
+    class="flex flex-1 items-center justify-between gap-7"
+  >
+    <div
+      class="flex flex-1 flex-col"
+    >
+      <span
+        class="typography-body-md"
+      >
+        warning
+         message
+      </span>
+    </div>
+    <div
+      class="flex shrink-0 items-center gap-7"
+    >
+      <button
+        aria-label="Dismiss"
+        class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default px-0 typography-label-strong-sm gap-6 rounded-control-lg h-forms-sm w-forms-sm bg-dynamic-secondary-alpha-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none text-semantic-on-subtle-notice"
+        type="button"
+      >
+        <svg
+          class="shrink-0 h-9 w-9"
+          fill="none"
+          height="1em"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+            fill="currentColor"
+          />
+        </svg>
+      </button>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`InlineAlert Snapshots > matches snapshot for vertical alert with title and action > InlineAlert vertical full 1`] = `
+<div
+  class="rounded-container-md flex gap-7 p-9 bg-semantic-notice text-semantic-on-subtle-notice flex-col items-start extra"
+  role="status"
+>
+  <div
+    class="flex w-full gap-7 items-start"
+  >
+    <svg
+      class="size-11 shrink-0 text-semantic-notice"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m1 15h-2v-2h2zm0-4h-2V7h2z"
+        fill="currentColor"
+      />
+    </svg>
+    <div
+      class="flex flex-1 flex-col gap-7"
+    >
+      <div
+        class="flex flex-1 flex-col"
+      >
+        <span
+          class="typography-label-strong-sm"
+        >
+          Title
+        </span>
+        <span
+          class="typography-body-md"
+        >
+          Vertical content
+        </span>
+      </div>
+      <div
+        class="flex items-center gap-7"
+      >
+        <button
+          class="w-fit transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default border typography-label-strong-sm gap-7 rounded-control-lg px-7 border-dynamic-secondary-default bg-static-highlight-subtle text-dynamic-secondary-default outline-dynamic-primary-default hover:border-dynamic-secondary-hover hover:text-dynamic-secondary-hover active:border-dynamic-secondary-pressed active:text-dynamic-secondary-pressed disabled:border-dynamic-secondary-disabled disabled:text-dynamic-secondary-disabled h-14 py-0"
+          type="button"
+        >
+          Retry
+        </button>
+      </div>
+    </div>
+    <button
+      aria-label="Dismiss"
+      class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default px-0 typography-label-strong-sm gap-6 rounded-control-lg h-forms-sm w-forms-sm bg-dynamic-secondary-alpha-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none text-semantic-on-subtle-notice"
+      type="button"
+    >
+      <svg
+        class="shrink-0 h-9 w-9"
+        fill="none"
+        height="1em"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+          fill="currentColor"
+        />
+      </svg>
+    </button>
+  </div>
+</div>
+`;

@@ -1,0 +1,373 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Tooltip > Tooltip Snapshots > matches snapshot for default tooltip 1`] = `
+<div
+  class="rounded-control-medium z-50 flex flex-col gap-2 px-5 py-4 animate-in fade-in-0 zoom-in-95 data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=closed]:zoom-out-95 bg-static-overlay drop-shadow-elevation-md"
+  data-align="center"
+  data-side="top"
+  data-state="instant-open"
+  data-testid="tooltip-content"
+  style="--radix-tooltip-content-transform-origin: var(--radix-popper-transform-origin); --radix-tooltip-content-available-width: var(--radix-popper-available-width); --radix-tooltip-content-available-height: var(--radix-popper-available-height); --radix-tooltip-trigger-width: var(--radix-popper-anchor-width); --radix-tooltip-trigger-height: var(--radix-popper-anchor-height); animation: none;"
+>
+  <span
+    class="typography-body-strong-md text-static-strong"
+  >
+    Tooltip Label
+  </span>
+  <div
+    class="absolute h-4 w-4 rotate-45 bg-static-overlay -bottom-[3px] left-1/2 -translate-x-1/2"
+    data-testid="tooltip-arrow"
+  />
+  <span
+    id="radix-_r_6_"
+    role="tooltip"
+    style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+  >
+    <span
+      class="typography-body-strong-md text-static-strong"
+    >
+      Tooltip Label
+    </span>
+    <div
+      class="absolute h-4 w-4 rotate-45 bg-static-overlay -bottom-[3px] left-1/2 -translate-x-1/2"
+      data-testid="tooltip-arrow"
+    />
+  </span>
+</div>
+`;
+
+exports[`Tooltip > Tooltip Snapshots > matches snapshot for inverse variant 1`] = `
+<div
+  class="rounded-control-medium z-50 flex flex-col gap-2 px-5 py-4 animate-in fade-in-0 zoom-in-95 data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=closed]:zoom-out-95 bg-static-inverse-background drop-shadow-tooltip"
+  data-align="center"
+  data-side="top"
+  data-state="instant-open"
+  data-testid="tooltip-content"
+  style="--radix-tooltip-content-transform-origin: var(--radix-popper-transform-origin); --radix-tooltip-content-available-width: var(--radix-popper-available-width); --radix-tooltip-content-available-height: var(--radix-popper-available-height); --radix-tooltip-trigger-width: var(--radix-popper-anchor-width); --radix-tooltip-trigger-height: var(--radix-popper-anchor-height); animation: none;"
+>
+  <span
+    class="typography-body-strong-md text-static-inverse-strong"
+  >
+    Tooltip Label
+  </span>
+  <div
+    class="absolute h-4 w-4 rotate-45 bg-static-inverse-background -bottom-[3px] left-1/2 -translate-x-1/2"
+    data-testid="tooltip-arrow"
+  />
+  <span
+    id="radix-_r_7_"
+    role="tooltip"
+    style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+  >
+    <span
+      class="typography-body-strong-md text-static-inverse-strong"
+    >
+      Tooltip Label
+    </span>
+    <div
+      class="absolute h-4 w-4 rotate-45 bg-static-inverse-background -bottom-[3px] left-1/2 -translate-x-1/2"
+      data-testid="tooltip-arrow"
+    />
+  </span>
+</div>
+`;
+
+exports[`Tooltip > Tooltip Snapshots > matches snapshot with Portal 1`] = `
+<div
+  class="rounded-control-medium z-50 flex flex-col gap-2 px-5 py-4 animate-in fade-in-0 zoom-in-95 data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=closed]:zoom-out-95 bg-static-overlay drop-shadow-elevation-md"
+  data-align="center"
+  data-side="top"
+  data-state="instant-open"
+  data-testid="tooltip-content"
+  style="--radix-tooltip-content-transform-origin: var(--radix-popper-transform-origin); --radix-tooltip-content-available-width: var(--radix-popper-available-width); --radix-tooltip-content-available-height: var(--radix-popper-available-height); --radix-tooltip-trigger-width: var(--radix-popper-anchor-width); --radix-tooltip-trigger-height: var(--radix-popper-anchor-height); animation: none;"
+>
+  <span
+    class="typography-body-strong-md text-static-strong"
+  >
+    Tooltip Label
+  </span>
+  <div
+    class="absolute h-4 w-4 rotate-45 bg-static-overlay -bottom-[3px] left-1/2 -translate-x-1/2"
+    data-testid="tooltip-arrow"
+  />
+  <span
+    id="radix-_r_f_"
+    role="tooltip"
+    style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+  >
+    <span
+      class="typography-body-strong-md text-static-strong"
+    >
+      Tooltip Label
+    </span>
+    <div
+      class="absolute h-4 w-4 rotate-45 bg-static-overlay -bottom-[3px] left-1/2 -translate-x-1/2"
+      data-testid="tooltip-arrow"
+    />
+  </span>
+</div>
+`;
+
+exports[`Tooltip > Tooltip Snapshots > matches snapshot with custom className 1`] = `
+<div
+  class="rounded-control-medium z-50 flex flex-col gap-2 px-5 py-4 animate-in fade-in-0 zoom-in-95 data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=closed]:zoom-out-95 bg-static-overlay drop-shadow-elevation-md max-w-48"
+  data-align="center"
+  data-side="top"
+  data-state="instant-open"
+  data-testid="tooltip-content"
+  style="--radix-tooltip-content-transform-origin: var(--radix-popper-transform-origin); --radix-tooltip-content-available-width: var(--radix-popper-available-width); --radix-tooltip-content-available-height: var(--radix-popper-available-height); --radix-tooltip-trigger-width: var(--radix-popper-anchor-width); --radix-tooltip-trigger-height: var(--radix-popper-anchor-height); animation: none;"
+>
+  <span
+    class="typography-body-strong-md text-static-strong"
+  >
+    Tooltip Label
+  </span>
+  <p
+    class="typography-body-md text-static-subtle"
+  >
+    Long description text
+  </p>
+  <div
+    class="absolute h-4 w-4 rotate-45 bg-static-overlay -bottom-[3px] left-1/2 -translate-x-1/2"
+    data-testid="tooltip-arrow"
+  />
+  <span
+    id="radix-_r_e_"
+    role="tooltip"
+    style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+  >
+    <span
+      class="typography-body-strong-md text-static-strong"
+    >
+      Tooltip Label
+    </span>
+    <p
+      class="typography-body-md text-static-subtle"
+    >
+      Long description text
+    </p>
+    <div
+      class="absolute h-4 w-4 rotate-45 bg-static-overlay -bottom-[3px] left-1/2 -translate-x-1/2"
+      data-testid="tooltip-arrow"
+    />
+  </span>
+</div>
+`;
+
+exports[`Tooltip > Tooltip Snapshots > matches snapshot with different sides 1`] = `
+<div
+  class="rounded-control-medium z-50 flex flex-col gap-2 px-5 py-4 animate-in fade-in-0 zoom-in-95 data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=closed]:zoom-out-95 bg-static-overlay drop-shadow-elevation-md"
+  data-align="center"
+  data-side="top"
+  data-state="instant-open"
+  data-testid="tooltip-content"
+  style="--radix-tooltip-content-transform-origin: var(--radix-popper-transform-origin); --radix-tooltip-content-available-width: var(--radix-popper-available-width); --radix-tooltip-content-available-height: var(--radix-popper-available-height); --radix-tooltip-trigger-width: var(--radix-popper-anchor-width); --radix-tooltip-trigger-height: var(--radix-popper-anchor-height); animation: none;"
+>
+  <span
+    class="typography-body-strong-md text-static-strong"
+  >
+    Tooltip Label
+  </span>
+  <div
+    class="absolute h-4 w-4 rotate-45 bg-static-overlay -bottom-[3px] left-1/2 -translate-x-1/2"
+    data-testid="tooltip-arrow"
+  />
+  <span
+    id="radix-_r_a_"
+    role="tooltip"
+    style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+  >
+    <span
+      class="typography-body-strong-md text-static-strong"
+    >
+      Tooltip Label
+    </span>
+    <div
+      class="absolute h-4 w-4 rotate-45 bg-static-overlay -bottom-[3px] left-1/2 -translate-x-1/2"
+      data-testid="tooltip-arrow"
+    />
+  </span>
+</div>
+`;
+
+exports[`Tooltip > Tooltip Snapshots > matches snapshot with different sides 2`] = `
+<div
+  class="rounded-control-medium z-50 flex flex-col gap-2 px-5 py-4 animate-in fade-in-0 zoom-in-95 data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=closed]:zoom-out-95 bg-static-overlay drop-shadow-elevation-md"
+  data-align="center"
+  data-side="right"
+  data-state="instant-open"
+  data-testid="tooltip-content"
+  style="--radix-tooltip-content-transform-origin: var(--radix-popper-transform-origin); --radix-tooltip-content-available-width: var(--radix-popper-available-width); --radix-tooltip-content-available-height: var(--radix-popper-available-height); --radix-tooltip-trigger-width: var(--radix-popper-anchor-width); --radix-tooltip-trigger-height: var(--radix-popper-anchor-height); animation: none;"
+>
+  <span
+    class="typography-body-strong-md text-static-strong"
+  >
+    Tooltip Label
+  </span>
+  <div
+    class="absolute h-4 w-4 rotate-45 bg-static-overlay top-1/2 -left-[3px] -translate-y-1/2"
+    data-testid="tooltip-arrow"
+  />
+  <span
+    id="radix-_r_b_"
+    role="tooltip"
+    style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+  >
+    <span
+      class="typography-body-strong-md text-static-strong"
+    >
+      Tooltip Label
+    </span>
+    <div
+      class="absolute h-4 w-4 rotate-45 bg-static-overlay top-1/2 -left-[3px] -translate-y-1/2"
+      data-testid="tooltip-arrow"
+    />
+  </span>
+</div>
+`;
+
+exports[`Tooltip > Tooltip Snapshots > matches snapshot with different sides 3`] = `
+<div
+  class="rounded-control-medium z-50 flex flex-col gap-2 px-5 py-4 animate-in fade-in-0 zoom-in-95 data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=closed]:zoom-out-95 bg-static-overlay drop-shadow-elevation-md"
+  data-align="center"
+  data-side="bottom"
+  data-state="instant-open"
+  data-testid="tooltip-content"
+  style="--radix-tooltip-content-transform-origin: var(--radix-popper-transform-origin); --radix-tooltip-content-available-width: var(--radix-popper-available-width); --radix-tooltip-content-available-height: var(--radix-popper-available-height); --radix-tooltip-trigger-width: var(--radix-popper-anchor-width); --radix-tooltip-trigger-height: var(--radix-popper-anchor-height); animation: none;"
+>
+  <span
+    class="typography-body-strong-md text-static-strong"
+  >
+    Tooltip Label
+  </span>
+  <div
+    class="absolute h-4 w-4 rotate-45 bg-static-overlay -top-[3px] left-1/2 -translate-x-1/2"
+    data-testid="tooltip-arrow"
+  />
+  <span
+    id="radix-_r_c_"
+    role="tooltip"
+    style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+  >
+    <span
+      class="typography-body-strong-md text-static-strong"
+    >
+      Tooltip Label
+    </span>
+    <div
+      class="absolute h-4 w-4 rotate-45 bg-static-overlay -top-[3px] left-1/2 -translate-x-1/2"
+      data-testid="tooltip-arrow"
+    />
+  </span>
+</div>
+`;
+
+exports[`Tooltip > Tooltip Snapshots > matches snapshot with different sides 4`] = `
+<div
+  class="rounded-control-medium z-50 flex flex-col gap-2 px-5 py-4 animate-in fade-in-0 zoom-in-95 data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=closed]:zoom-out-95 bg-static-overlay drop-shadow-elevation-md"
+  data-align="center"
+  data-side="left"
+  data-state="instant-open"
+  data-testid="tooltip-content"
+  style="--radix-tooltip-content-transform-origin: var(--radix-popper-transform-origin); --radix-tooltip-content-available-width: var(--radix-popper-available-width); --radix-tooltip-content-available-height: var(--radix-popper-available-height); --radix-tooltip-trigger-width: var(--radix-popper-anchor-width); --radix-tooltip-trigger-height: var(--radix-popper-anchor-height); animation: none;"
+>
+  <span
+    class="typography-body-strong-md text-static-strong"
+  >
+    Tooltip Label
+  </span>
+  <div
+    class="absolute h-4 w-4 rotate-45 bg-static-overlay top-1/2 -right-[3px] -translate-y-1/2"
+    data-testid="tooltip-arrow"
+  />
+  <span
+    id="radix-_r_d_"
+    role="tooltip"
+    style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+  >
+    <span
+      class="typography-body-strong-md text-static-strong"
+    >
+      Tooltip Label
+    </span>
+    <div
+      class="absolute h-4 w-4 rotate-45 bg-static-overlay top-1/2 -right-[3px] -translate-y-1/2"
+      data-testid="tooltip-arrow"
+    />
+  </span>
+</div>
+`;
+
+exports[`Tooltip > Tooltip Snapshots > matches snapshot with label and description 1`] = `
+<div
+  class="rounded-control-medium z-50 flex flex-col gap-2 px-5 py-4 animate-in fade-in-0 zoom-in-95 data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=closed]:zoom-out-95 bg-static-overlay drop-shadow-elevation-md"
+  data-align="center"
+  data-side="top"
+  data-state="instant-open"
+  data-testid="tooltip-content"
+  style="--radix-tooltip-content-transform-origin: var(--radix-popper-transform-origin); --radix-tooltip-content-available-width: var(--radix-popper-available-width); --radix-tooltip-content-available-height: var(--radix-popper-available-height); --radix-tooltip-trigger-width: var(--radix-popper-anchor-width); --radix-tooltip-trigger-height: var(--radix-popper-anchor-height); animation: none;"
+>
+  <span
+    class="typography-body-strong-md text-static-strong"
+  >
+    Tooltip Label
+  </span>
+  <p
+    class="typography-body-md text-static-subtle"
+  >
+    Tooltip Description
+  </p>
+  <div
+    class="absolute h-4 w-4 rotate-45 bg-static-overlay -bottom-[3px] left-1/2 -translate-x-1/2"
+    data-testid="tooltip-arrow"
+  />
+  <span
+    id="radix-_r_9_"
+    role="tooltip"
+    style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+  >
+    <span
+      class="typography-body-strong-md text-static-strong"
+    >
+      Tooltip Label
+    </span>
+    <p
+      class="typography-body-md text-static-subtle"
+    >
+      Tooltip Description
+    </p>
+    <div
+      class="absolute h-4 w-4 rotate-45 bg-static-overlay -bottom-[3px] left-1/2 -translate-x-1/2"
+      data-testid="tooltip-arrow"
+    />
+  </span>
+</div>
+`;
+
+exports[`Tooltip > Tooltip Snapshots > matches snapshot without arrow 1`] = `
+<div
+  class="rounded-control-medium z-50 flex flex-col gap-2 px-5 py-4 animate-in fade-in-0 zoom-in-95 data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=closed]:zoom-out-95 bg-static-overlay drop-shadow-elevation-md"
+  data-align="center"
+  data-side="top"
+  data-state="instant-open"
+  data-testid="tooltip-content"
+  style="--radix-tooltip-content-transform-origin: var(--radix-popper-transform-origin); --radix-tooltip-content-available-width: var(--radix-popper-available-width); --radix-tooltip-content-available-height: var(--radix-popper-available-height); --radix-tooltip-trigger-width: var(--radix-popper-anchor-width); --radix-tooltip-trigger-height: var(--radix-popper-anchor-height); animation: none;"
+>
+  <span
+    class="typography-body-strong-md text-static-strong"
+  >
+    Tooltip Label
+  </span>
+  <span
+    id="radix-_r_8_"
+    role="tooltip"
+    style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+  >
+    <span
+      class="typography-body-strong-md text-static-strong"
+    >
+      Tooltip Label
+    </span>
+  </span>
+</div>
+`;

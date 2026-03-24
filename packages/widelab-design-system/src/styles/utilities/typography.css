@@ -1,0 +1,112 @@
+/* HEADING */
+@utility typography-heading-lg {
+  @apply text-1800 tracking-tight-300 font-sans leading-1800 font-medium;
+}
+@utility typography-heading-md {
+  @apply text-1400 tracking-tight-200 font-sans leading-1400 font-medium;
+}
+@utility typography-heading-sm {
+  @apply text-1200 tracking-tight-200 font-sans leading-1200 font-medium;
+}
+
+/* TITLE */
+@utility typography-title-lg {
+  @apply text-800 tracking-tight-50 font-sans leading-1000 font-medium;
+}
+@utility typography-title-md {
+  @apply text-600 tracking-tight-25 font-sans leading-800 font-medium;
+}
+@utility typography-title-sm {
+  @apply text-500 tracking-tight-25 font-sans leading-700 font-medium;
+}
+@utility typography-title-xs {
+  @apply text-450 tracking-tight-25 font-sans leading-600 font-medium;
+}
+
+/* LABEL */
+@utility typography-label-lg {
+  @apply text-450 tracking-tight-25 font-sans leading-600 font-normal;
+}
+@utility typography-label-md {
+  @apply text-400 tracking-tight-25 font-sans leading-600 font-normal;
+}
+@utility typography-label-sm {
+  @apply text-350 font-sans leading-500 font-normal tracking-normal;
+}
+
+/* LABEL STRONG */
+@utility typography-label-strong-lg {
+  @apply text-450 tracking-tight-25 font-sans leading-600 font-medium;
+}
+@utility typography-label-strong-md {
+  @apply text-400 tracking-tight-25 font-sans leading-600 font-medium;
+}
+@utility typography-label-strong-sm {
+  @apply text-350 font-sans leading-500 font-medium tracking-normal;
+}
+
+/* BODY */
+@utility typography-body-lg {
+  @apply text-400 font-sans leading-600 font-normal tracking-normal;
+}
+@utility typography-body-md {
+  @apply text-350 font-sans leading-500 font-normal tracking-normal;
+}
+@utility typography-body-sm {
+  @apply text-300 font-sans leading-400 font-normal tracking-normal;
+}
+
+/* BODY STRONG */
+@utility typography-body-strong-lg {
+  @apply text-400 font-sans leading-600 font-medium tracking-normal;
+}
+@utility typography-body-strong-md {
+  @apply text-350 font-sans leading-500 font-medium tracking-normal;
+}
+@utility typography-body-strong-sm {
+  @apply text-300 font-sans leading-400 font-medium tracking-normal;
+}
+
+/* NUMBERS */
+@utility typography-number-lg {
+  @apply text-450 font-sans leading-600 font-normal tracking-normal;
+}
+@utility typography-number-md {
+  @apply text-400 font-sans leading-600 font-normal tracking-normal;
+}
+@utility typography-number-sm {
+  @apply text-350 font-sans leading-500 font-normal tracking-normal;
+}
+@utility typography-number-xs {
+  @apply text-300 font-sans leading-400 font-normal tracking-normal;
+}
+
+/* NUMBERS STRONG */
+@utility typography-number-strong-lg {
+  @apply text-450 font-sans leading-600 font-medium tracking-normal;
+}
+@utility typography-number-strong-md {
+  @apply text-400 font-sans leading-600 font-medium tracking-normal;
+}
+@utility typography-number-strong-sm {
+  @apply text-350 font-sans leading-500 font-medium tracking-normal;
+}
+@utility typography-number-strong-xs {
+  @apply text-300 font-sans leading-400 font-medium tracking-normal;
+}
+
+/* CAPTION */
+@utility typography-caption-md {
+  @apply text-300 tracking-wide-50 font-sans leading-400 font-normal;
+}
+@utility typography-caption-sm {
+  @apply text-250 tracking-wide-50 font-sans leading-400 font-normal;
+}
+
+/* CAPTION STRONG */
+@utility typography-caption-strong-md {
+  @apply text-300 tracking-wide-50 font-sans leading-400 font-medium;
+}
+@utility typography-caption-strong-sm {
+  @apply text-250 tracking-wide-50 font-sans leading-400 font-medium;
+}

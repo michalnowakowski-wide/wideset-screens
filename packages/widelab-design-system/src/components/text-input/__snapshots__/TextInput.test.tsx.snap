@@ -1,0 +1,1102 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`TextInput Snapshots > Variant: danger > Preset: border > matches snapshot for border lg 1`] = `
+<div
+  class="text-static-text-primary shadow-forms-base relative flex w-full max-w-full items-center overflow-hidden data-[disabled=true]:text-static-subtle bg-static-highlight-base border data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-within:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-within:not-active:border-dynamic-secondary-disabled hover:not-focus-within:not-data-[disabled=true]:border-dynamic-danger-strong-hover active:not-data-[disabled=true]:border-dynamic-danger-strong-pressed focus-within:not-active:border-dynamic-danger-strong-default focus-within:not-active:shadow-forms-active-danger typography-label-md h-forms-lg rounded-control-xl border-dynamic-danger-strong-default"
+  data-danger="true"
+  data-disabled="false"
+>
+  <input
+    class="placeholder:text-static-subtle h-full w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 px-9"
+    data-disabled="false"
+    placeholder="Input"
+    type="text"
+  />
+</div>
+`;
+
+exports[`TextInput Snapshots > Variant: danger > Preset: border > matches snapshot for border lg disabled 1`] = `
+<div
+  class="text-static-text-primary shadow-forms-base relative flex w-full max-w-full items-center overflow-hidden data-[disabled=true]:text-static-subtle bg-static-highlight-base border data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-within:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-within:not-active:border-dynamic-secondary-disabled hover:not-focus-within:not-data-[disabled=true]:border-dynamic-danger-strong-hover active:not-data-[disabled=true]:border-dynamic-danger-strong-pressed focus-within:not-active:border-dynamic-danger-strong-default focus-within:not-active:shadow-forms-active-danger typography-label-md h-forms-lg rounded-control-xl border-dynamic-danger-strong-default"
+  data-danger="true"
+  data-disabled="true"
+>
+  <input
+    class="placeholder:text-static-subtle h-full w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 px-9"
+    data-disabled="true"
+    disabled=""
+    placeholder="Input"
+    type="text"
+  />
+</div>
+`;
+
+exports[`TextInput Snapshots > Variant: danger > Preset: border > matches snapshot for border lg with clearable 1`] = `
+<div
+  class="text-static-text-primary shadow-forms-base flex w-full max-w-full items-center overflow-hidden data-[disabled=true]:text-static-subtle bg-static-highlight-base border data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-within:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-within:not-active:border-dynamic-secondary-disabled hover:not-focus-within:not-data-[disabled=true]:border-dynamic-danger-strong-hover active:not-data-[disabled=true]:border-dynamic-danger-strong-pressed focus-within:not-active:border-dynamic-danger-strong-default focus-within:not-active:shadow-forms-active-danger typography-label-md h-forms-lg rounded-control-xl border-dynamic-danger-strong-default relative"
+  data-danger="true"
+  data-disabled="false"
+>
+  <input
+    class="placeholder:text-static-subtle h-full w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 px-9 pr-14"
+    data-disabled="false"
+    placeholder="Input"
+    type="text"
+    value="some text"
+  />
+  <button
+    aria-label="Clear"
+    class="transition-colors transition-border duration-75 box-content inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-7 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none absolute top-1/2 -translate-y-1/2 rounded-full p-0 right-7 size-14"
+    type="button"
+  >
+    <svg
+      class="shrink-0 p-0 size-11"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+        fill="currentColor"
+      />
+    </svg>
+  </button>
+</div>
+`;
+
+exports[`TextInput Snapshots > Variant: danger > Preset: border > matches snapshot for border md 1`] = `
+<div
+  class="text-static-text-primary shadow-forms-base relative flex w-full max-w-full items-center overflow-hidden data-[disabled=true]:text-static-subtle bg-static-highlight-base border data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-within:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-within:not-active:border-dynamic-secondary-disabled hover:not-focus-within:not-data-[disabled=true]:border-dynamic-danger-strong-hover active:not-data-[disabled=true]:border-dynamic-danger-strong-pressed focus-within:not-active:border-dynamic-danger-strong-default focus-within:not-active:shadow-forms-active-danger typography-label-sm h-forms-md rounded-control-lg border-dynamic-danger-strong-default"
+  data-danger="true"
+  data-disabled="false"
+>
+  <input
+    class="placeholder:text-static-subtle h-full w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 px-9"
+    data-disabled="false"
+    placeholder="Input"
+    type="text"
+  />
+</div>
+`;
+
+exports[`TextInput Snapshots > Variant: danger > Preset: border > matches snapshot for border md disabled 1`] = `
+<div
+  class="text-static-text-primary shadow-forms-base relative flex w-full max-w-full items-center overflow-hidden data-[disabled=true]:text-static-subtle bg-static-highlight-base border data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-within:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-within:not-active:border-dynamic-secondary-disabled hover:not-focus-within:not-data-[disabled=true]:border-dynamic-danger-strong-hover active:not-data-[disabled=true]:border-dynamic-danger-strong-pressed focus-within:not-active:border-dynamic-danger-strong-default focus-within:not-active:shadow-forms-active-danger typography-label-sm h-forms-md rounded-control-lg border-dynamic-danger-strong-default"
+  data-danger="true"
+  data-disabled="true"
+>
+  <input
+    class="placeholder:text-static-subtle h-full w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 px-9"
+    data-disabled="true"
+    disabled=""
+    placeholder="Input"
+    type="text"
+  />
+</div>
+`;
+
+exports[`TextInput Snapshots > Variant: danger > Preset: border > matches snapshot for border md with clearable 1`] = `
+<div
+  class="text-static-text-primary shadow-forms-base flex w-full max-w-full items-center overflow-hidden data-[disabled=true]:text-static-subtle bg-static-highlight-base border data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-within:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-within:not-active:border-dynamic-secondary-disabled hover:not-focus-within:not-data-[disabled=true]:border-dynamic-danger-strong-hover active:not-data-[disabled=true]:border-dynamic-danger-strong-pressed focus-within:not-active:border-dynamic-danger-strong-default focus-within:not-active:shadow-forms-active-danger typography-label-sm h-forms-md rounded-control-lg border-dynamic-danger-strong-default relative"
+  data-danger="true"
+  data-disabled="false"
+>
+  <input
+    class="placeholder:text-static-subtle h-full w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 px-9 pr-13"
+    data-disabled="false"
+    placeholder="Input"
+    type="text"
+    value="some text"
+  />
+  <button
+    aria-label="Clear"
+    class="transition-colors transition-border duration-75 box-content inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-7 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none absolute top-1/2 -translate-y-1/2 rounded-full p-0 right-7 size-13"
+    type="button"
+  >
+    <svg
+      class="shrink-0 p-0 size-9"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+        fill="currentColor"
+      />
+    </svg>
+  </button>
+</div>
+`;
+
+exports[`TextInput Snapshots > Variant: danger > Preset: border > matches snapshot for border sm 1`] = `
+<div
+  class="text-static-text-primary shadow-forms-base relative flex w-full max-w-full items-center overflow-hidden data-[disabled=true]:text-static-subtle bg-static-highlight-base border data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-within:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-within:not-active:border-dynamic-secondary-disabled hover:not-focus-within:not-data-[disabled=true]:border-dynamic-danger-strong-hover active:not-data-[disabled=true]:border-dynamic-danger-strong-pressed focus-within:not-active:border-dynamic-danger-strong-default focus-within:not-active:shadow-forms-active-danger typography-label-sm h-forms-sm rounded-control-lg border-dynamic-danger-strong-default"
+  data-danger="true"
+  data-disabled="false"
+>
+  <input
+    class="placeholder:text-static-subtle h-full w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 px-7"
+    data-disabled="false"
+    placeholder="Input"
+    type="text"
+  />
+</div>
+`;
+
+exports[`TextInput Snapshots > Variant: danger > Preset: border > matches snapshot for border sm disabled 1`] = `
+<div
+  class="text-static-text-primary shadow-forms-base relative flex w-full max-w-full items-center overflow-hidden data-[disabled=true]:text-static-subtle bg-static-highlight-base border data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-within:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-within:not-active:border-dynamic-secondary-disabled hover:not-focus-within:not-data-[disabled=true]:border-dynamic-danger-strong-hover active:not-data-[disabled=true]:border-dynamic-danger-strong-pressed focus-within:not-active:border-dynamic-danger-strong-default focus-within:not-active:shadow-forms-active-danger typography-label-sm h-forms-sm rounded-control-lg border-dynamic-danger-strong-default"
+  data-danger="true"
+  data-disabled="true"
+>
+  <input
+    class="placeholder:text-static-subtle h-full w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 px-7"
+    data-disabled="true"
+    disabled=""
+    placeholder="Input"
+    type="text"
+  />
+</div>
+`;
+
+exports[`TextInput Snapshots > Variant: danger > Preset: border > matches snapshot for border sm with clearable 1`] = `
+<div
+  class="text-static-text-primary shadow-forms-base flex w-full max-w-full items-center overflow-hidden data-[disabled=true]:text-static-subtle bg-static-highlight-base border data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-within:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-within:not-active:border-dynamic-secondary-disabled hover:not-focus-within:not-data-[disabled=true]:border-dynamic-danger-strong-hover active:not-data-[disabled=true]:border-dynamic-danger-strong-pressed focus-within:not-active:border-dynamic-danger-strong-default focus-within:not-active:shadow-forms-active-danger typography-label-sm h-forms-sm rounded-control-lg border-dynamic-danger-strong-default relative"
+  data-danger="true"
+  data-disabled="false"
+>
+  <input
+    class="placeholder:text-static-subtle h-full w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 px-7 pr-11"
+    data-disabled="false"
+    placeholder="Input"
+    type="text"
+    value="some text"
+  />
+  <button
+    aria-label="Clear"
+    class="transition-colors transition-border duration-75 box-content inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-7 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none absolute top-1/2 -translate-y-1/2 rounded-full p-0 right-5 size-11"
+    type="button"
+  >
+    <svg
+      class="shrink-0 p-0 size-9"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+        fill="currentColor"
+      />
+    </svg>
+  </button>
+</div>
+`;
+
+exports[`TextInput Snapshots > Variant: danger > Preset: ghost > matches snapshot for ghost lg 1`] = `
+<div
+  class="text-static-text-primary shadow-forms-base relative flex w-full max-w-full items-center overflow-hidden data-[disabled=true]:text-static-subtle border border-transparent bg-transparent hover:not-focus-within:not-data-[disabled=true]:border-dynamic-danger-strong-hover active:not-data-[disabled=true]:border-dynamic-danger-strong-pressed focus-within:not-active:border-dynamic-danger-strong-default focus-within:not-active:shadow-forms-active-danger typography-label-md h-forms-lg rounded-control-xl not-data-[disabled=true]:border-dynamic-danger-strong-default"
+  data-danger="true"
+  data-disabled="false"
+>
+  <input
+    class="placeholder:text-static-subtle h-full w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 px-9"
+    data-disabled="false"
+    placeholder="Input"
+    type="text"
+  />
+</div>
+`;
+
+exports[`TextInput Snapshots > Variant: danger > Preset: ghost > matches snapshot for ghost lg disabled 1`] = `
+<div
+  class="text-static-text-primary shadow-forms-base relative flex w-full max-w-full items-center overflow-hidden data-[disabled=true]:text-static-subtle border border-transparent bg-transparent hover:not-focus-within:not-data-[disabled=true]:border-dynamic-danger-strong-hover active:not-data-[disabled=true]:border-dynamic-danger-strong-pressed focus-within:not-active:border-dynamic-danger-strong-default focus-within:not-active:shadow-forms-active-danger typography-label-md h-forms-lg rounded-control-xl not-data-[disabled=true]:border-dynamic-danger-strong-default"
+  data-danger="true"
+  data-disabled="true"
+>
+  <input
+    class="placeholder:text-static-subtle h-full w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 px-9"
+    data-disabled="true"
+    disabled=""
+    placeholder="Input"
+    type="text"
+  />
+</div>
+`;
+
+exports[`TextInput Snapshots > Variant: danger > Preset: ghost > matches snapshot for ghost lg with clearable 1`] = `
+<div
+  class="text-static-text-primary shadow-forms-base flex w-full max-w-full items-center overflow-hidden data-[disabled=true]:text-static-subtle border border-transparent bg-transparent hover:not-focus-within:not-data-[disabled=true]:border-dynamic-danger-strong-hover active:not-data-[disabled=true]:border-dynamic-danger-strong-pressed focus-within:not-active:border-dynamic-danger-strong-default focus-within:not-active:shadow-forms-active-danger typography-label-md h-forms-lg rounded-control-xl not-data-[disabled=true]:border-dynamic-danger-strong-default relative"
+  data-danger="true"
+  data-disabled="false"
+>
+  <input
+    class="placeholder:text-static-subtle h-full w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 px-9 pr-14"
+    data-disabled="false"
+    placeholder="Input"
+    type="text"
+    value="some text"
+  />
+  <button
+    aria-label="Clear"
+    class="transition-colors transition-border duration-75 box-content inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-7 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none absolute top-1/2 -translate-y-1/2 rounded-full p-0 right-7 size-14"
+    type="button"
+  >
+    <svg
+      class="shrink-0 p-0 size-11"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+        fill="currentColor"
+      />
+    </svg>
+  </button>
+</div>
+`;
+
+exports[`TextInput Snapshots > Variant: danger > Preset: ghost > matches snapshot for ghost md 1`] = `
+<div
+  class="text-static-text-primary shadow-forms-base relative flex w-full max-w-full items-center overflow-hidden data-[disabled=true]:text-static-subtle border border-transparent bg-transparent hover:not-focus-within:not-data-[disabled=true]:border-dynamic-danger-strong-hover active:not-data-[disabled=true]:border-dynamic-danger-strong-pressed focus-within:not-active:border-dynamic-danger-strong-default focus-within:not-active:shadow-forms-active-danger typography-label-sm h-forms-md rounded-control-lg not-data-[disabled=true]:border-dynamic-danger-strong-default"
+  data-danger="true"
+  data-disabled="false"
+>
+  <input
+    class="placeholder:text-static-subtle h-full w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 px-9"
+    data-disabled="false"
+    placeholder="Input"
+    type="text"
+  />
+</div>
+`;
+
+exports[`TextInput Snapshots > Variant: danger > Preset: ghost > matches snapshot for ghost md disabled 1`] = `
+<div
+  class="text-static-text-primary shadow-forms-base relative flex w-full max-w-full items-center overflow-hidden data-[disabled=true]:text-static-subtle border border-transparent bg-transparent hover:not-focus-within:not-data-[disabled=true]:border-dynamic-danger-strong-hover active:not-data-[disabled=true]:border-dynamic-danger-strong-pressed focus-within:not-active:border-dynamic-danger-strong-default focus-within:not-active:shadow-forms-active-danger typography-label-sm h-forms-md rounded-control-lg not-data-[disabled=true]:border-dynamic-danger-strong-default"
+  data-danger="true"
+  data-disabled="true"
+>
+  <input
+    class="placeholder:text-static-subtle h-full w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 px-9"
+    data-disabled="true"
+    disabled=""
+    placeholder="Input"
+    type="text"
+  />
+</div>
+`;
+
+exports[`TextInput Snapshots > Variant: danger > Preset: ghost > matches snapshot for ghost md with clearable 1`] = `
+<div
+  class="text-static-text-primary shadow-forms-base flex w-full max-w-full items-center overflow-hidden data-[disabled=true]:text-static-subtle border border-transparent bg-transparent hover:not-focus-within:not-data-[disabled=true]:border-dynamic-danger-strong-hover active:not-data-[disabled=true]:border-dynamic-danger-strong-pressed focus-within:not-active:border-dynamic-danger-strong-default focus-within:not-active:shadow-forms-active-danger typography-label-sm h-forms-md rounded-control-lg not-data-[disabled=true]:border-dynamic-danger-strong-default relative"
+  data-danger="true"
+  data-disabled="false"
+>
+  <input
+    class="placeholder:text-static-subtle h-full w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 px-9 pr-13"
+    data-disabled="false"
+    placeholder="Input"
+    type="text"
+    value="some text"
+  />
+  <button
+    aria-label="Clear"
+    class="transition-colors transition-border duration-75 box-content inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-7 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none absolute top-1/2 -translate-y-1/2 rounded-full p-0 right-7 size-13"
+    type="button"
+  >
+    <svg
+      class="shrink-0 p-0 size-9"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+        fill="currentColor"
+      />
+    </svg>
+  </button>
+</div>
+`;
+
+exports[`TextInput Snapshots > Variant: danger > Preset: ghost > matches snapshot for ghost sm 1`] = `
+<div
+  class="text-static-text-primary shadow-forms-base relative flex w-full max-w-full items-center overflow-hidden data-[disabled=true]:text-static-subtle border border-transparent bg-transparent hover:not-focus-within:not-data-[disabled=true]:border-dynamic-danger-strong-hover active:not-data-[disabled=true]:border-dynamic-danger-strong-pressed focus-within:not-active:border-dynamic-danger-strong-default focus-within:not-active:shadow-forms-active-danger typography-label-sm h-forms-sm rounded-control-lg not-data-[disabled=true]:border-dynamic-danger-strong-default"
+  data-danger="true"
+  data-disabled="false"
+>
+  <input
+    class="placeholder:text-static-subtle h-full w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 px-7"
+    data-disabled="false"
+    placeholder="Input"
+    type="text"
+  />
+</div>
+`;
+
+exports[`TextInput Snapshots > Variant: danger > Preset: ghost > matches snapshot for ghost sm disabled 1`] = `
+<div
+  class="text-static-text-primary shadow-forms-base relative flex w-full max-w-full items-center overflow-hidden data-[disabled=true]:text-static-subtle border border-transparent bg-transparent hover:not-focus-within:not-data-[disabled=true]:border-dynamic-danger-strong-hover active:not-data-[disabled=true]:border-dynamic-danger-strong-pressed focus-within:not-active:border-dynamic-danger-strong-default focus-within:not-active:shadow-forms-active-danger typography-label-sm h-forms-sm rounded-control-lg not-data-[disabled=true]:border-dynamic-danger-strong-default"
+  data-danger="true"
+  data-disabled="true"
+>
+  <input
+    class="placeholder:text-static-subtle h-full w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 px-7"
+    data-disabled="true"
+    disabled=""
+    placeholder="Input"
+    type="text"
+  />
+</div>
+`;
+
+exports[`TextInput Snapshots > Variant: danger > Preset: ghost > matches snapshot for ghost sm with clearable 1`] = `
+<div
+  class="text-static-text-primary shadow-forms-base flex w-full max-w-full items-center overflow-hidden data-[disabled=true]:text-static-subtle border border-transparent bg-transparent hover:not-focus-within:not-data-[disabled=true]:border-dynamic-danger-strong-hover active:not-data-[disabled=true]:border-dynamic-danger-strong-pressed focus-within:not-active:border-dynamic-danger-strong-default focus-within:not-active:shadow-forms-active-danger typography-label-sm h-forms-sm rounded-control-lg not-data-[disabled=true]:border-dynamic-danger-strong-default relative"
+  data-danger="true"
+  data-disabled="false"
+>
+  <input
+    class="placeholder:text-static-subtle h-full w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 px-7 pr-11"
+    data-disabled="false"
+    placeholder="Input"
+    type="text"
+    value="some text"
+  />
+  <button
+    aria-label="Clear"
+    class="transition-colors transition-border duration-75 box-content inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-7 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none absolute top-1/2 -translate-y-1/2 rounded-full p-0 right-5 size-11"
+    type="button"
+  >
+    <svg
+      class="shrink-0 p-0 size-9"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+        fill="currentColor"
+      />
+    </svg>
+  </button>
+</div>
+`;
+
+exports[`TextInput Snapshots > Variant: primary > Preset: border > matches snapshot for border lg 1`] = `
+<div
+  class="text-static-text-primary shadow-forms-base relative flex w-full max-w-full items-center overflow-hidden data-[disabled=true]:text-static-subtle bg-static-highlight-base border-dynamic-secondary-default border data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-within:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-within:not-active:border-dynamic-secondary-disabled hover:not-focus-within:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-within:not-active:border-dynamic-primary-strong-default focus-within:not-active:shadow-forms-active typography-label-md h-forms-lg rounded-control-xl"
+  data-danger="false"
+  data-disabled="false"
+>
+  <input
+    class="placeholder:text-static-subtle h-full w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 px-9"
+    data-disabled="false"
+    placeholder="Input"
+    type="text"
+  />
+</div>
+`;
+
+exports[`TextInput Snapshots > Variant: primary > Preset: border > matches snapshot for border lg disabled 1`] = `
+<div
+  class="text-static-text-primary shadow-forms-base relative flex w-full max-w-full items-center overflow-hidden data-[disabled=true]:text-static-subtle bg-static-highlight-base border-dynamic-secondary-default border data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-within:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-within:not-active:border-dynamic-secondary-disabled hover:not-focus-within:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-within:not-active:border-dynamic-primary-strong-default focus-within:not-active:shadow-forms-active typography-label-md h-forms-lg rounded-control-xl"
+  data-danger="false"
+  data-disabled="true"
+>
+  <input
+    class="placeholder:text-static-subtle h-full w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 px-9"
+    data-disabled="true"
+    disabled=""
+    placeholder="Input"
+    type="text"
+  />
+</div>
+`;
+
+exports[`TextInput Snapshots > Variant: primary > Preset: border > matches snapshot for border lg with clearable 1`] = `
+<div
+  class="text-static-text-primary shadow-forms-base flex w-full max-w-full items-center overflow-hidden data-[disabled=true]:text-static-subtle bg-static-highlight-base border-dynamic-secondary-default border data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-within:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-within:not-active:border-dynamic-secondary-disabled hover:not-focus-within:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-within:not-active:border-dynamic-primary-strong-default focus-within:not-active:shadow-forms-active typography-label-md h-forms-lg rounded-control-xl relative"
+  data-danger="false"
+  data-disabled="false"
+>
+  <input
+    class="placeholder:text-static-subtle h-full w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 px-9 pr-14"
+    data-disabled="false"
+    placeholder="Input"
+    type="text"
+    value="some text"
+  />
+  <button
+    aria-label="Clear"
+    class="transition-colors transition-border duration-75 box-content inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-7 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none absolute top-1/2 -translate-y-1/2 rounded-full p-0 right-7 size-14"
+    type="button"
+  >
+    <svg
+      class="shrink-0 p-0 size-11"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+        fill="currentColor"
+      />
+    </svg>
+  </button>
+</div>
+`;
+
+exports[`TextInput Snapshots > Variant: primary > Preset: border > matches snapshot for border md 1`] = `
+<div
+  class="text-static-text-primary shadow-forms-base relative flex w-full max-w-full items-center overflow-hidden data-[disabled=true]:text-static-subtle bg-static-highlight-base border-dynamic-secondary-default border data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-within:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-within:not-active:border-dynamic-secondary-disabled hover:not-focus-within:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-within:not-active:border-dynamic-primary-strong-default focus-within:not-active:shadow-forms-active typography-label-sm h-forms-md rounded-control-lg"
+  data-danger="false"
+  data-disabled="false"
+>
+  <input
+    class="placeholder:text-static-subtle h-full w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 px-9"
+    data-disabled="false"
+    placeholder="Input"
+    type="text"
+  />
+</div>
+`;
+
+exports[`TextInput Snapshots > Variant: primary > Preset: border > matches snapshot for border md disabled 1`] = `
+<div
+  class="text-static-text-primary shadow-forms-base relative flex w-full max-w-full items-center overflow-hidden data-[disabled=true]:text-static-subtle bg-static-highlight-base border-dynamic-secondary-default border data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-within:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-within:not-active:border-dynamic-secondary-disabled hover:not-focus-within:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-within:not-active:border-dynamic-primary-strong-default focus-within:not-active:shadow-forms-active typography-label-sm h-forms-md rounded-control-lg"
+  data-danger="false"
+  data-disabled="true"
+>
+  <input
+    class="placeholder:text-static-subtle h-full w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 px-9"
+    data-disabled="true"
+    disabled=""
+    placeholder="Input"
+    type="text"
+  />
+</div>
+`;
+
+exports[`TextInput Snapshots > Variant: primary > Preset: border > matches snapshot for border md with clearable 1`] = `
+<div
+  class="text-static-text-primary shadow-forms-base flex w-full max-w-full items-center overflow-hidden data-[disabled=true]:text-static-subtle bg-static-highlight-base border-dynamic-secondary-default border data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-within:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-within:not-active:border-dynamic-secondary-disabled hover:not-focus-within:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-within:not-active:border-dynamic-primary-strong-default focus-within:not-active:shadow-forms-active typography-label-sm h-forms-md rounded-control-lg relative"
+  data-danger="false"
+  data-disabled="false"
+>
+  <input
+    class="placeholder:text-static-subtle h-full w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 px-9 pr-13"
+    data-disabled="false"
+    placeholder="Input"
+    type="text"
+    value="some text"
+  />
+  <button
+    aria-label="Clear"
+    class="transition-colors transition-border duration-75 box-content inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-7 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none absolute top-1/2 -translate-y-1/2 rounded-full p-0 right-7 size-13"
+    type="button"
+  >
+    <svg
+      class="shrink-0 p-0 size-9"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+        fill="currentColor"
+      />
+    </svg>
+  </button>
+</div>
+`;
+
+exports[`TextInput Snapshots > Variant: primary > Preset: border > matches snapshot for border sm 1`] = `
+<div
+  class="text-static-text-primary shadow-forms-base relative flex w-full max-w-full items-center overflow-hidden data-[disabled=true]:text-static-subtle bg-static-highlight-base border-dynamic-secondary-default border data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-within:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-within:not-active:border-dynamic-secondary-disabled hover:not-focus-within:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-within:not-active:border-dynamic-primary-strong-default focus-within:not-active:shadow-forms-active typography-label-sm h-forms-sm rounded-control-lg"
+  data-danger="false"
+  data-disabled="false"
+>
+  <input
+    class="placeholder:text-static-subtle h-full w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 px-7"
+    data-disabled="false"
+    placeholder="Input"
+    type="text"
+  />
+</div>
+`;
+
+exports[`TextInput Snapshots > Variant: primary > Preset: border > matches snapshot for border sm disabled 1`] = `
+<div
+  class="text-static-text-primary shadow-forms-base relative flex w-full max-w-full items-center overflow-hidden data-[disabled=true]:text-static-subtle bg-static-highlight-base border-dynamic-secondary-default border data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-within:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-within:not-active:border-dynamic-secondary-disabled hover:not-focus-within:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-within:not-active:border-dynamic-primary-strong-default focus-within:not-active:shadow-forms-active typography-label-sm h-forms-sm rounded-control-lg"
+  data-danger="false"
+  data-disabled="true"
+>
+  <input
+    class="placeholder:text-static-subtle h-full w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 px-7"
+    data-disabled="true"
+    disabled=""
+    placeholder="Input"
+    type="text"
+  />
+</div>
+`;
+
+exports[`TextInput Snapshots > Variant: primary > Preset: border > matches snapshot for border sm with clearable 1`] = `
+<div
+  class="text-static-text-primary shadow-forms-base flex w-full max-w-full items-center overflow-hidden data-[disabled=true]:text-static-subtle bg-static-highlight-base border-dynamic-secondary-default border data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-within:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-within:not-active:border-dynamic-secondary-disabled hover:not-focus-within:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-within:not-active:border-dynamic-primary-strong-default focus-within:not-active:shadow-forms-active typography-label-sm h-forms-sm rounded-control-lg relative"
+  data-danger="false"
+  data-disabled="false"
+>
+  <input
+    class="placeholder:text-static-subtle h-full w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 px-7 pr-11"
+    data-disabled="false"
+    placeholder="Input"
+    type="text"
+    value="some text"
+  />
+  <button
+    aria-label="Clear"
+    class="transition-colors transition-border duration-75 box-content inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-7 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none absolute top-1/2 -translate-y-1/2 rounded-full p-0 right-5 size-11"
+    type="button"
+  >
+    <svg
+      class="shrink-0 p-0 size-9"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+        fill="currentColor"
+      />
+    </svg>
+  </button>
+</div>
+`;
+
+exports[`TextInput Snapshots > Variant: primary > Preset: ghost > matches snapshot for ghost lg 1`] = `
+<div
+  class="text-static-text-primary shadow-forms-base relative flex w-full max-w-full items-center overflow-hidden data-[disabled=true]:text-static-subtle border border-transparent bg-transparent hover:not-focus-within:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-within:not-active:border-dynamic-primary-strong-default focus-within:not-active:shadow-forms-active typography-label-md h-forms-lg rounded-control-xl"
+  data-danger="false"
+  data-disabled="false"
+>
+  <input
+    class="placeholder:text-static-subtle h-full w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 px-9"
+    data-disabled="false"
+    placeholder="Input"
+    type="text"
+  />
+</div>
+`;
+
+exports[`TextInput Snapshots > Variant: primary > Preset: ghost > matches snapshot for ghost lg disabled 1`] = `
+<div
+  class="text-static-text-primary shadow-forms-base relative flex w-full max-w-full items-center overflow-hidden data-[disabled=true]:text-static-subtle border border-transparent bg-transparent hover:not-focus-within:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-within:not-active:border-dynamic-primary-strong-default focus-within:not-active:shadow-forms-active typography-label-md h-forms-lg rounded-control-xl"
+  data-danger="false"
+  data-disabled="true"
+>
+  <input
+    class="placeholder:text-static-subtle h-full w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 px-9"
+    data-disabled="true"
+    disabled=""
+    placeholder="Input"
+    type="text"
+  />
+</div>
+`;
+
+exports[`TextInput Snapshots > Variant: primary > Preset: ghost > matches snapshot for ghost lg with clearable 1`] = `
+<div
+  class="text-static-text-primary shadow-forms-base flex w-full max-w-full items-center overflow-hidden data-[disabled=true]:text-static-subtle border border-transparent bg-transparent hover:not-focus-within:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-within:not-active:border-dynamic-primary-strong-default focus-within:not-active:shadow-forms-active typography-label-md h-forms-lg rounded-control-xl relative"
+  data-danger="false"
+  data-disabled="false"
+>
+  <input
+    class="placeholder:text-static-subtle h-full w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 px-9 pr-14"
+    data-disabled="false"
+    placeholder="Input"
+    type="text"
+    value="some text"
+  />
+  <button
+    aria-label="Clear"
+    class="transition-colors transition-border duration-75 box-content inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-7 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none absolute top-1/2 -translate-y-1/2 rounded-full p-0 right-7 size-14"
+    type="button"
+  >
+    <svg
+      class="shrink-0 p-0 size-11"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+        fill="currentColor"
+      />
+    </svg>
+  </button>
+</div>
+`;
+
+exports[`TextInput Snapshots > Variant: primary > Preset: ghost > matches snapshot for ghost md 1`] = `
+<div
+  class="text-static-text-primary shadow-forms-base relative flex w-full max-w-full items-center overflow-hidden data-[disabled=true]:text-static-subtle border border-transparent bg-transparent hover:not-focus-within:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-within:not-active:border-dynamic-primary-strong-default focus-within:not-active:shadow-forms-active typography-label-sm h-forms-md rounded-control-lg"
+  data-danger="false"
+  data-disabled="false"
+>
+  <input
+    class="placeholder:text-static-subtle h-full w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 px-9"
+    data-disabled="false"
+    placeholder="Input"
+    type="text"
+  />
+</div>
+`;
+
+exports[`TextInput Snapshots > Variant: primary > Preset: ghost > matches snapshot for ghost md disabled 1`] = `
+<div
+  class="text-static-text-primary shadow-forms-base relative flex w-full max-w-full items-center overflow-hidden data-[disabled=true]:text-static-subtle border border-transparent bg-transparent hover:not-focus-within:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-within:not-active:border-dynamic-primary-strong-default focus-within:not-active:shadow-forms-active typography-label-sm h-forms-md rounded-control-lg"
+  data-danger="false"
+  data-disabled="true"
+>
+  <input
+    class="placeholder:text-static-subtle h-full w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 px-9"
+    data-disabled="true"
+    disabled=""
+    placeholder="Input"
+    type="text"
+  />
+</div>
+`;
+
+exports[`TextInput Snapshots > Variant: primary > Preset: ghost > matches snapshot for ghost md with clearable 1`] = `
+<div
+  class="text-static-text-primary shadow-forms-base flex w-full max-w-full items-center overflow-hidden data-[disabled=true]:text-static-subtle border border-transparent bg-transparent hover:not-focus-within:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-within:not-active:border-dynamic-primary-strong-default focus-within:not-active:shadow-forms-active typography-label-sm h-forms-md rounded-control-lg relative"
+  data-danger="false"
+  data-disabled="false"
+>
+  <input
+    class="placeholder:text-static-subtle h-full w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 px-9 pr-13"
+    data-disabled="false"
+    placeholder="Input"
+    type="text"
+    value="some text"
+  />
+  <button
+    aria-label="Clear"
+    class="transition-colors transition-border duration-75 box-content inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-7 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none absolute top-1/2 -translate-y-1/2 rounded-full p-0 right-7 size-13"
+    type="button"
+  >
+    <svg
+      class="shrink-0 p-0 size-9"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+        fill="currentColor"
+      />
+    </svg>
+  </button>
+</div>
+`;
+
+exports[`TextInput Snapshots > Variant: primary > Preset: ghost > matches snapshot for ghost sm 1`] = `
+<div
+  class="text-static-text-primary shadow-forms-base relative flex w-full max-w-full items-center overflow-hidden data-[disabled=true]:text-static-subtle border border-transparent bg-transparent hover:not-focus-within:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-within:not-active:border-dynamic-primary-strong-default focus-within:not-active:shadow-forms-active typography-label-sm h-forms-sm rounded-control-lg"
+  data-danger="false"
+  data-disabled="false"
+>
+  <input
+    class="placeholder:text-static-subtle h-full w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 px-7"
+    data-disabled="false"
+    placeholder="Input"
+    type="text"
+  />
+</div>
+`;
+
+exports[`TextInput Snapshots > Variant: primary > Preset: ghost > matches snapshot for ghost sm disabled 1`] = `
+<div
+  class="text-static-text-primary shadow-forms-base relative flex w-full max-w-full items-center overflow-hidden data-[disabled=true]:text-static-subtle border border-transparent bg-transparent hover:not-focus-within:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-within:not-active:border-dynamic-primary-strong-default focus-within:not-active:shadow-forms-active typography-label-sm h-forms-sm rounded-control-lg"
+  data-danger="false"
+  data-disabled="true"
+>
+  <input
+    class="placeholder:text-static-subtle h-full w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 px-7"
+    data-disabled="true"
+    disabled=""
+    placeholder="Input"
+    type="text"
+  />
+</div>
+`;
+
+exports[`TextInput Snapshots > Variant: primary > Preset: ghost > matches snapshot for ghost sm with clearable 1`] = `
+<div
+  class="text-static-text-primary shadow-forms-base flex w-full max-w-full items-center overflow-hidden data-[disabled=true]:text-static-subtle border border-transparent bg-transparent hover:not-focus-within:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-within:not-active:border-dynamic-primary-strong-default focus-within:not-active:shadow-forms-active typography-label-sm h-forms-sm rounded-control-lg relative"
+  data-danger="false"
+  data-disabled="false"
+>
+  <input
+    class="placeholder:text-static-subtle h-full w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 px-7 pr-11"
+    data-disabled="false"
+    placeholder="Input"
+    type="text"
+    value="some text"
+  />
+  <button
+    aria-label="Clear"
+    class="transition-colors transition-border duration-75 box-content inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-7 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none absolute top-1/2 -translate-y-1/2 rounded-full p-0 right-5 size-11"
+    type="button"
+  >
+    <svg
+      class="shrink-0 p-0 size-9"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+        fill="currentColor"
+      />
+    </svg>
+  </button>
+</div>
+`;
+
+exports[`TextInput Snapshots > With sub-components > matches snapshot with button 1`] = `
+<div
+  class="text-static-text-primary shadow-forms-base relative flex w-full max-w-full items-center overflow-hidden data-[disabled=true]:text-static-subtle bg-static-highlight-base border-dynamic-secondary-default border data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-within:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-within:not-active:border-dynamic-secondary-disabled hover:not-focus-within:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-within:not-active:border-dynamic-primary-strong-default focus-within:not-active:shadow-forms-active typography-label-sm h-forms-md rounded-control-lg"
+  data-danger="false"
+  data-disabled="false"
+>
+  <div
+    class="text-static-subtle border-static-base flex h-full shrink-0 items-center justify-center data-[disabled=true]:border-static-base data-[disabled=true]:opacity-50 border-r px-7"
+    data-disabled="false"
+    role="none"
+  >
+    <button
+      class="w-fit transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm py-6 gap-7 rounded-control-lg px-7 bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none -mx-6"
+      type="button"
+    >
+      Action
+    </button>
+  </div>
+  <input
+    class="placeholder:text-static-subtle h-full w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 px-9"
+    data-disabled="false"
+    placeholder="Input"
+    type="text"
+  />
+</div>
+`;
+
+exports[`TextInput Snapshots > With sub-components > matches snapshot with icon button 1`] = `
+<div
+  class="text-static-text-primary shadow-forms-base relative flex w-full max-w-full items-center overflow-hidden data-[disabled=true]:text-static-subtle bg-static-highlight-base border-dynamic-secondary-default border data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-within:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-within:not-active:border-dynamic-secondary-disabled hover:not-focus-within:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-within:not-active:border-dynamic-primary-strong-default focus-within:not-active:shadow-forms-active typography-label-sm h-forms-md rounded-control-lg"
+  data-danger="false"
+  data-disabled="false"
+>
+  <input
+    class="placeholder:text-static-subtle h-full w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 px-9"
+    data-disabled="false"
+    placeholder="Input"
+    type="text"
+  />
+  <div
+    class="text-static-subtle border-static-base flex h-full shrink-0 items-center justify-center data-[disabled=true]:border-static-base data-[disabled=true]:opacity-50 border-l px-7"
+    data-disabled="false"
+    role="none"
+  >
+    <button
+      class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default px-0 typography-label-strong-sm gap-7 rounded-control-lg h-forms-md w-forms-md bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none -mx-6"
+      type="button"
+    >
+      <svg
+        class="shrink-0 h-11 w-11"
+        fill="none"
+        height="1em"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M6.5 15.25a1.75 1.75 0 0 1-1.75-1.75V6.75a2 2 0 0 1 2-2h6.75c.966 0 1.75.784 1.75 1.75m-4.5 12.75h6.5a2 2 0 0 0 2-2v-6.5a2 2 0 0 0-2-2h-6.5a2 2 0 0 0-2 2v6.5a2 2 0 0 0 2 2"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.5"
+        />
+      </svg>
+    </button>
+  </div>
+</div>
+`;
+
+exports[`TextInput Snapshots > With sub-components > matches snapshot with inner prefix 1`] = `
+<div
+  class="text-static-text-primary shadow-forms-base relative flex w-full max-w-full items-center overflow-hidden data-[disabled=true]:text-static-subtle bg-static-highlight-base border-dynamic-secondary-default border data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-within:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-within:not-active:border-dynamic-secondary-disabled hover:not-focus-within:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-within:not-active:border-dynamic-primary-strong-default focus-within:not-active:shadow-forms-active typography-label-sm h-forms-md rounded-control-lg"
+  data-danger="false"
+  data-disabled="false"
+>
+  <div
+    class="text-static-subtle border-static-base flex h-full shrink-0 items-center justify-center data-[disabled=true]:border-static-base data-[disabled=true]:opacity-50 pl-7"
+    data-disabled="false"
+    role="none"
+  >
+    <svg
+      class="size-9"
+      fill="none"
+      height="1em"
+      viewBox="0 0 16 16"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="m12.02 11.078 2.856 2.855-.943.943-2.855-2.855a5.97 5.97 0 0 1-3.744 1.312c-3.312 0-6-2.688-6-6s2.687-6 6-6c3.312 0 6 2.688 6 6a5.97 5.97 0 0 1-1.313 3.745m-1.337-.495a4.665 4.665 0 0 0-3.35-7.917 4.665 4.665 0 0 0-4.666 4.667 4.665 4.665 0 0 0 7.916 3.35z"
+        fill="currentColor"
+      />
+    </svg>
+  </div>
+  <input
+    class="placeholder:text-static-subtle h-full w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 px-9"
+    data-disabled="false"
+    placeholder="Search"
+    type="text"
+  />
+</div>
+`;
+
+exports[`TextInput Snapshots > With sub-components > matches snapshot with inner suffix 1`] = `
+<div
+  class="text-static-text-primary shadow-forms-base relative flex w-full max-w-full items-center overflow-hidden data-[disabled=true]:text-static-subtle bg-static-highlight-base border-dynamic-secondary-default border data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-within:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-within:not-active:border-dynamic-secondary-disabled hover:not-focus-within:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-within:not-active:border-dynamic-primary-strong-default focus-within:not-active:shadow-forms-active typography-label-sm h-forms-md rounded-control-lg"
+  data-danger="false"
+  data-disabled="false"
+>
+  <input
+    class="placeholder:text-static-subtle h-full w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 px-9"
+    data-disabled="false"
+    placeholder="Date"
+    type="text"
+  />
+  <div
+    class="text-static-subtle border-static-base flex h-full shrink-0 items-center justify-center data-[disabled=true]:border-static-base data-[disabled=true]:opacity-50 pr-7"
+    data-disabled="false"
+    role="none"
+  >
+    <svg
+      class="size-9"
+      fill="none"
+      height="1em"
+      viewBox="0 0 14 14"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <g
+        clip-path="url(#calendar_svg__a)"
+      >
+        <path
+          d="M11.667 1.75h-.584v-.583A.585.585 0 0 0 10.5.583a.585.585 0 0 0-.583.584v.583H4.083v-.583A.585.585 0 0 0 3.5.583a.585.585 0 0 0-.583.584v.583h-.584a1.17 1.17 0 0 0-1.166 1.167v9.333a1.17 1.17 0 0 0 1.166 1.167h9.334a1.17 1.17 0 0 0 1.166-1.167V2.917a1.17 1.17 0 0 0-1.166-1.167m-.584 10.5H2.917a.585.585 0 0 1-.584-.583v-7h9.334v7c0 .32-.263.583-.584.583"
+          fill="currentColor"
+        />
+      </g>
+      <defs>
+        <clippath
+          id="calendar_svg__a"
+        >
+          <path
+            d="M0 0h14v14H0z"
+            fill="#fff"
+          />
+        </clippath>
+      </defs>
+    </svg>
+  </div>
+</div>
+`;
+
+exports[`TextInput Snapshots > With sub-components > matches snapshot with prefix 1`] = `
+<div
+  class="text-static-text-primary shadow-forms-base relative flex w-full max-w-full items-center overflow-hidden data-[disabled=true]:text-static-subtle bg-static-highlight-base border-dynamic-secondary-default border data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-within:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-within:not-active:border-dynamic-secondary-disabled hover:not-focus-within:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-within:not-active:border-dynamic-primary-strong-default focus-within:not-active:shadow-forms-active typography-label-sm h-forms-md rounded-control-lg"
+  data-danger="false"
+  data-disabled="false"
+>
+  <div
+    class="text-static-subtle border-static-base flex h-full shrink-0 items-center justify-center data-[disabled=true]:border-static-base data-[disabled=true]:opacity-50 border-r px-7"
+    data-disabled="false"
+    role="none"
+  >
+    $
+  </div>
+  <input
+    class="placeholder:text-static-subtle h-full w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 px-9"
+    data-disabled="false"
+    placeholder="Amount"
+    type="text"
+  />
+</div>
+`;
+
+exports[`TextInput Snapshots > With sub-components > matches snapshot with prefix and inner prefix 1`] = `
+<div
+  class="text-static-text-primary shadow-forms-base relative flex w-full max-w-full items-center overflow-hidden data-[disabled=true]:text-static-subtle bg-static-highlight-base border-dynamic-secondary-default border data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-within:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-within:not-active:border-dynamic-secondary-disabled hover:not-focus-within:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-within:not-active:border-dynamic-primary-strong-default focus-within:not-active:shadow-forms-active typography-label-sm h-forms-md rounded-control-lg"
+  data-danger="false"
+  data-disabled="false"
+>
+  <div
+    class="text-static-subtle border-static-base flex h-full shrink-0 items-center justify-center data-[disabled=true]:border-static-base data-[disabled=true]:opacity-50 border-r px-7"
+    data-disabled="false"
+    role="none"
+  >
+    https://
+  </div>
+  <div
+    class="text-static-subtle border-static-base flex h-full shrink-0 items-center justify-center data-[disabled=true]:border-static-base data-[disabled=true]:opacity-50 pl-7"
+    data-disabled="false"
+    role="none"
+  >
+    <svg
+      class="size-9"
+      fill="none"
+      height="1em"
+      viewBox="0 0 16 16"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="m12.02 11.078 2.856 2.855-.943.943-2.855-2.855a5.97 5.97 0 0 1-3.744 1.312c-3.312 0-6-2.688-6-6s2.687-6 6-6c3.312 0 6 2.688 6 6a5.97 5.97 0 0 1-1.313 3.745m-1.337-.495a4.665 4.665 0 0 0-3.35-7.917 4.665 4.665 0 0 0-4.666 4.667 4.665 4.665 0 0 0 7.916 3.35z"
+        fill="currentColor"
+      />
+    </svg>
+  </div>
+  <input
+    class="placeholder:text-static-subtle h-full w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 px-9"
+    data-disabled="false"
+    placeholder="Input"
+    type="text"
+  />
+</div>
+`;
+
+exports[`TextInput Snapshots > With sub-components > matches snapshot with prefix and suffix 1`] = `
+<div
+  class="text-static-text-primary shadow-forms-base relative flex w-full max-w-full items-center overflow-hidden data-[disabled=true]:text-static-subtle bg-static-highlight-base border-dynamic-secondary-default border data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-within:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-within:not-active:border-dynamic-secondary-disabled hover:not-focus-within:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-within:not-active:border-dynamic-primary-strong-default focus-within:not-active:shadow-forms-active typography-label-sm h-forms-md rounded-control-lg"
+  data-danger="false"
+  data-disabled="false"
+>
+  <div
+    class="text-static-subtle border-static-base flex h-full shrink-0 items-center justify-center data-[disabled=true]:border-static-base data-[disabled=true]:opacity-50 border-r px-7"
+    data-disabled="false"
+    role="none"
+  >
+    $
+  </div>
+  <input
+    class="placeholder:text-static-subtle h-full w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 px-9"
+    data-disabled="false"
+    placeholder="Amount"
+    type="text"
+  />
+  <div
+    class="text-static-subtle border-static-base flex h-full shrink-0 items-center justify-center data-[disabled=true]:border-static-base data-[disabled=true]:opacity-50 border-l px-7"
+    data-disabled="false"
+    role="none"
+  >
+    USD
+  </div>
+</div>
+`;
+
+exports[`TextInput Snapshots > With sub-components > matches snapshot with suffix 1`] = `
+<div
+  class="text-static-text-primary shadow-forms-base relative flex w-full max-w-full items-center overflow-hidden data-[disabled=true]:text-static-subtle bg-static-highlight-base border-dynamic-secondary-default border data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-within:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-within:not-active:border-dynamic-secondary-disabled hover:not-focus-within:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-within:not-active:border-dynamic-primary-strong-default focus-within:not-active:shadow-forms-active typography-label-sm h-forms-md rounded-control-lg"
+  data-danger="false"
+  data-disabled="false"
+>
+  <input
+    class="placeholder:text-static-subtle h-full w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 px-9"
+    data-disabled="false"
+    placeholder="Website"
+    type="text"
+  />
+  <div
+    class="text-static-subtle border-static-base flex h-full shrink-0 items-center justify-center data-[disabled=true]:border-static-base data-[disabled=true]:opacity-50 border-l px-7"
+    data-disabled="false"
+    role="none"
+  >
+    .com
+  </div>
+</div>
+`;
+
+exports[`TextInput Snapshots > With sub-components > matches snapshot with suffix and inner suffix 1`] = `
+<div
+  class="text-static-text-primary shadow-forms-base relative flex w-full max-w-full items-center overflow-hidden data-[disabled=true]:text-static-subtle bg-static-highlight-base border-dynamic-secondary-default border data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-within:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-within:not-active:border-dynamic-secondary-disabled hover:not-focus-within:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-within:not-active:border-dynamic-primary-strong-default focus-within:not-active:shadow-forms-active typography-label-sm h-forms-md rounded-control-lg"
+  data-danger="false"
+  data-disabled="false"
+>
+  <input
+    class="placeholder:text-static-subtle h-full w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 px-9"
+    data-disabled="false"
+    placeholder="Input"
+    type="text"
+  />
+  <div
+    class="text-static-subtle border-static-base flex h-full shrink-0 items-center justify-center data-[disabled=true]:border-static-base data-[disabled=true]:opacity-50 pr-7"
+    data-disabled="false"
+    role="none"
+  >
+    <svg
+      class="size-9"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M6.5 15.25a1.75 1.75 0 0 1-1.75-1.75V6.75a2 2 0 0 1 2-2h6.75c.966 0 1.75.784 1.75 1.75m-4.5 12.75h6.5a2 2 0 0 0 2-2v-6.5a2 2 0 0 0-2-2h-6.5a2 2 0 0 0-2 2v6.5a2 2 0 0 0 2 2"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="1.5"
+      />
+    </svg>
+  </div>
+  <div
+    class="text-static-subtle border-static-base flex h-full shrink-0 items-center justify-center data-[disabled=true]:border-static-base data-[disabled=true]:opacity-50 border-l px-7"
+    data-disabled="false"
+    role="none"
+  >
+    .com
+  </div>
+</div>
+`;

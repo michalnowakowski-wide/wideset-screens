@@ -1,0 +1,109 @@
+import { render, screen } from '@testing-library/react';
+import { describe, expect, it } from 'vitest';
+
+import { LinkButton } from './LinkButton';
+
+describe('LinkButton', () => {
+  describe('Basic rendering', () => {
+    it('should render an anchor element by default', () => {
+      render(<LinkButton href="/test">Click me</LinkButton>);
+      const link = screen.getByRole('link', { name: 'Click me' });
+      expect(link).toBeInTheDocument();
+      expect(link.tagName).toBe('A');
+    });
+
+    it('should render children correctly', () => {
+      render(<LinkButton href="/test">Test LinkButton</LinkButton>);
+      expect(screen.getByText('Test LinkButton')).toBeInTheDocument();
+    });
+
+    it('should apply default props', () => {
+      render(<LinkButton href="/test">LinkButton</LinkButton>);
+      const link = screen.getByRole('link');
+      expect(link).toHaveAttribute('href', '/test');
+    });
+  });
+
+  describe('href attribute', () => {
+    it('should render with href attribute', () => {
+      render(<LinkButton href="/test">Link</LinkButton>);
+      const link = screen.getByRole('link');
+      expect(link).toHaveAttribute('href', '/test');
+    });
+
+    it('should handle external links', () => {
+      render(
+        <LinkButton href="https://example.com" target="_blank" rel="noopener noreferrer">
+          External Link
+        </LinkButton>,
+      );
+      const link = screen.getByRole('link');
+      expect(link).toHaveAttribute('href', 'https://example.com');
+      expect(link).toHaveAttribute('target', '_blank');
+      expect(link).toHaveAttribute('rel', 'noopener noreferrer');
+    });
+  });
+
+  describe('asChild prop', () => {
+    it('should render as child element when asChild is true', () => {
+      render(
+        <LinkButton asChild>
+          <a href="/test">Link LinkButton</a>
+        </LinkButton>,
+      );
+      const link = screen.getByRole('link', { name: 'Link LinkButton' });
+      expect(link).toBeInTheDocument();
+      expect(link.tagName).toBe('A');
+      expect(link).toHaveAttribute('href', '/test');
+    });
+  });
+});
+
+// Snapshot Tests
+describe('LinkButton Snapshots', () => {
+  const variants: Array<'primary' | 'secondary' | 'danger' | 'success' | 'inverse'> = [
+    'primary',
+    'secondary',
+    'danger',
+    'success',
+    'inverse',
+  ];
+  const sizes: Array<'sm' | 'lg'> = ['sm', 'lg'];
+
+  variants.forEach((variant) => {
+    describe(`Variant: ${variant}`, () => {
+      sizes.forEach((size) => {
+        it(`matches snapshot for ${size}`, () => {
+          const { container } = render(
+            <LinkButton variant={variant} size={size} href="/test">
+              Link
+            </LinkButton>,
+          );
+          expect(container.firstChild).toMatchSnapshot();
+        });
+      });
+    });
+  });
+
+  describe('With sub-components', () => {
+    it('matches snapshot with truncated text', () => {
+      const { container } = render(
+        <LinkButton variant="primary" size="sm" href="/test">
+          <LinkButton.TruncatedText>Long text that should be truncated</LinkButton.TruncatedText>
+        </LinkButton>,
+      );
+      expect(container.firstChild).toMatchSnapshot();
+    });
+  });
+
+  describe('asChild prop', () => {
+    it('matches snapshot with asChild as anchor', () => {
+      const { container } = render(
+        <LinkButton asChild variant="primary" size="sm">
+          <a href="/test">Link</a>
+        </LinkButton>,
+      );
+      expect(container.firstChild).toMatchSnapshot();
+    });
+  });
+});

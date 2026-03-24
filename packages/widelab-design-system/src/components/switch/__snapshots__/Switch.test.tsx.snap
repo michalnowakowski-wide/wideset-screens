@@ -1,0 +1,486 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Switch Snapshots > Disabled state > matches snapshot for disabled checked 1`] = `
+<div
+  class="fit-content flex items-center gap-7"
+>
+  <button
+    aria-checked="true"
+    class="group focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default relative cursor-pointer focus-visible:select-none disabled:pointer-events-none disabled:cursor-default rounded-full bg-dynamic-secondary-alpha-strong-default hover:bg-dynamic-secondary-alpha-strong-hover focus-visible:bg-dynamic-secondary-alpha-strong-default active:bg-dynamic-secondary-alpha-strong-pressed disabled:bg-dynamic-secondary-disabled radix-state-checked:disabled:bg-dynamic-primary-disabled radix-state-checked:bg-dynamic-primary-default radix-state-checked:hover:bg-dynamic-primary-hover radix-state-checked:active:bg-dynamic-primary-pressed h-control-md w-control-xxl"
+    data-disabled=""
+    data-state="checked"
+    disabled=""
+    id="_r_q_"
+    role="switch"
+    type="button"
+    value="on"
+  >
+    <span
+      class="absolute top-1/2 left-0 shrink-0 -translate-y-1/2 transform rounded-full transition-transform shadow-static-interactive-elevation-md bg-(--dynamic-text-on-primary-default) group-disabled:bg-(--dynamic-text-on-primary-disabled) group-disabled:shadow-none h-control-sm w-control-sm translate-x-(--spacing-2) radix-state-checked:translate-x-[calc(100%-var(--spacing-2))]"
+      data-disabled=""
+      data-state="checked"
+    />
+  </button>
+  <label
+    class="typography-label-sm text-dynamic-secondary-disabled pointer-events-none"
+    for="_r_q_"
+  >
+    Switch
+  </label>
+</div>
+`;
+
+exports[`Switch Snapshots > Disabled state > matches snapshot for disabled unchecked 1`] = `
+<div
+  class="fit-content flex items-center gap-7"
+>
+  <button
+    aria-checked="false"
+    class="group focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default relative cursor-pointer focus-visible:select-none disabled:pointer-events-none disabled:cursor-default rounded-full bg-dynamic-secondary-alpha-strong-default hover:bg-dynamic-secondary-alpha-strong-hover focus-visible:bg-dynamic-secondary-alpha-strong-default active:bg-dynamic-secondary-alpha-strong-pressed disabled:bg-dynamic-secondary-disabled radix-state-checked:disabled:bg-dynamic-primary-disabled radix-state-checked:bg-dynamic-primary-default radix-state-checked:hover:bg-dynamic-primary-hover radix-state-checked:active:bg-dynamic-primary-pressed h-control-md w-control-xxl"
+    data-disabled=""
+    data-state="unchecked"
+    disabled=""
+    id="_r_p_"
+    role="switch"
+    type="button"
+    value="on"
+  >
+    <span
+      class="absolute top-1/2 left-0 shrink-0 -translate-y-1/2 transform rounded-full transition-transform shadow-static-interactive-elevation-md bg-(--dynamic-text-on-primary-default) group-disabled:bg-(--dynamic-text-on-primary-disabled) group-disabled:shadow-none h-control-sm w-control-sm translate-x-(--spacing-2) radix-state-checked:translate-x-[calc(100%-var(--spacing-2))]"
+      data-disabled=""
+      data-state="unchecked"
+    />
+  </button>
+  <label
+    class="typography-label-sm text-dynamic-secondary-disabled pointer-events-none"
+    for="_r_p_"
+  >
+    Switch
+  </label>
+</div>
+`;
+
+exports[`Switch Snapshots > Label positions > matches snapshot for labelPosition left 1`] = `
+<div
+  class="fit-content flex items-center gap-7 flex-row-reverse"
+>
+  <button
+    aria-checked="false"
+    class="group focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default relative cursor-pointer focus-visible:select-none disabled:pointer-events-none disabled:cursor-default rounded-full bg-dynamic-secondary-alpha-strong-default hover:bg-dynamic-secondary-alpha-strong-hover focus-visible:bg-dynamic-secondary-alpha-strong-default active:bg-dynamic-secondary-alpha-strong-pressed disabled:bg-dynamic-secondary-disabled radix-state-checked:disabled:bg-dynamic-primary-disabled radix-state-checked:bg-dynamic-primary-default radix-state-checked:hover:bg-dynamic-primary-hover radix-state-checked:active:bg-dynamic-primary-pressed h-control-md w-control-xxl"
+    data-state="unchecked"
+    id="_r_n_"
+    role="switch"
+    type="button"
+    value="on"
+  >
+    <span
+      class="absolute top-1/2 left-0 shrink-0 -translate-y-1/2 transform rounded-full transition-transform shadow-static-interactive-elevation-md bg-(--dynamic-text-on-primary-default) group-disabled:bg-(--dynamic-text-on-primary-disabled) group-disabled:shadow-none h-control-sm w-control-sm translate-x-(--spacing-2) radix-state-checked:translate-x-[calc(100%-var(--spacing-2))]"
+      data-state="unchecked"
+    />
+  </button>
+  <label
+    class="typography-label-sm text-dynamic-secondary-default"
+    for="_r_n_"
+  >
+    Switch Label
+  </label>
+</div>
+`;
+
+exports[`Switch Snapshots > Label positions > matches snapshot for labelPosition right 1`] = `
+<div
+  class="fit-content flex items-center gap-7"
+>
+  <button
+    aria-checked="false"
+    class="group focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default relative cursor-pointer focus-visible:select-none disabled:pointer-events-none disabled:cursor-default rounded-full bg-dynamic-secondary-alpha-strong-default hover:bg-dynamic-secondary-alpha-strong-hover focus-visible:bg-dynamic-secondary-alpha-strong-default active:bg-dynamic-secondary-alpha-strong-pressed disabled:bg-dynamic-secondary-disabled radix-state-checked:disabled:bg-dynamic-primary-disabled radix-state-checked:bg-dynamic-primary-default radix-state-checked:hover:bg-dynamic-primary-hover radix-state-checked:active:bg-dynamic-primary-pressed h-control-md w-control-xxl"
+    data-state="unchecked"
+    id="_r_o_"
+    role="switch"
+    type="button"
+    value="on"
+  >
+    <span
+      class="absolute top-1/2 left-0 shrink-0 -translate-y-1/2 transform rounded-full transition-transform shadow-static-interactive-elevation-md bg-(--dynamic-text-on-primary-default) group-disabled:bg-(--dynamic-text-on-primary-disabled) group-disabled:shadow-none h-control-sm w-control-sm translate-x-(--spacing-2) radix-state-checked:translate-x-[calc(100%-var(--spacing-2))]"
+      data-state="unchecked"
+    />
+  </button>
+  <label
+    class="typography-label-sm text-dynamic-secondary-default"
+    for="_r_o_"
+  >
+    Switch Label
+  </label>
+</div>
+`;
+
+exports[`Switch Snapshots > Sizes > matches snapshot for lg size checked 1`] = `
+<div
+  class="fit-content flex items-center gap-7"
+>
+  <button
+    aria-checked="true"
+    class="group focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default relative cursor-pointer focus-visible:select-none disabled:pointer-events-none disabled:cursor-default rounded-full bg-dynamic-secondary-alpha-strong-default hover:bg-dynamic-secondary-alpha-strong-hover focus-visible:bg-dynamic-secondary-alpha-strong-default active:bg-dynamic-secondary-alpha-strong-pressed disabled:bg-dynamic-secondary-disabled radix-state-checked:disabled:bg-dynamic-primary-disabled radix-state-checked:bg-dynamic-primary-default radix-state-checked:hover:bg-dynamic-primary-hover radix-state-checked:active:bg-dynamic-primary-pressed h-control-md w-control-xxl"
+    data-state="checked"
+    id="_r_12_"
+    role="switch"
+    type="button"
+    value="on"
+  >
+    <span
+      class="absolute top-1/2 left-0 shrink-0 -translate-y-1/2 transform rounded-full transition-transform shadow-static-interactive-elevation-md bg-(--dynamic-text-on-primary-default) group-disabled:bg-(--dynamic-text-on-primary-disabled) group-disabled:shadow-none h-control-sm w-control-sm translate-x-(--spacing-2) radix-state-checked:translate-x-[calc(100%-var(--spacing-2))]"
+      data-state="checked"
+    />
+  </button>
+  <label
+    class="typography-label-sm text-dynamic-secondary-default"
+    for="_r_12_"
+  >
+    Switch
+  </label>
+</div>
+`;
+
+exports[`Switch Snapshots > Sizes > matches snapshot for lg size unchecked 1`] = `
+<div
+  class="fit-content flex items-center gap-7"
+>
+  <button
+    aria-checked="false"
+    class="group focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default relative cursor-pointer focus-visible:select-none disabled:pointer-events-none disabled:cursor-default rounded-full bg-dynamic-secondary-alpha-strong-default hover:bg-dynamic-secondary-alpha-strong-hover focus-visible:bg-dynamic-secondary-alpha-strong-default active:bg-dynamic-secondary-alpha-strong-pressed disabled:bg-dynamic-secondary-disabled radix-state-checked:disabled:bg-dynamic-primary-disabled radix-state-checked:bg-dynamic-primary-default radix-state-checked:hover:bg-dynamic-primary-hover radix-state-checked:active:bg-dynamic-primary-pressed h-control-md w-control-xxl"
+    data-state="unchecked"
+    id="_r_11_"
+    role="switch"
+    type="button"
+    value="on"
+  >
+    <span
+      class="absolute top-1/2 left-0 shrink-0 -translate-y-1/2 transform rounded-full transition-transform shadow-static-interactive-elevation-md bg-(--dynamic-text-on-primary-default) group-disabled:bg-(--dynamic-text-on-primary-disabled) group-disabled:shadow-none h-control-sm w-control-sm translate-x-(--spacing-2) radix-state-checked:translate-x-[calc(100%-var(--spacing-2))]"
+      data-state="unchecked"
+    />
+  </button>
+  <label
+    class="typography-label-sm text-dynamic-secondary-default"
+    for="_r_11_"
+  >
+    Switch
+  </label>
+</div>
+`;
+
+exports[`Switch Snapshots > Sizes > matches snapshot for lg size with label 1`] = `
+<div
+  class="fit-content flex items-center gap-7"
+>
+  <button
+    aria-checked="false"
+    class="group focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default relative cursor-pointer focus-visible:select-none disabled:pointer-events-none disabled:cursor-default rounded-full bg-dynamic-secondary-alpha-strong-default hover:bg-dynamic-secondary-alpha-strong-hover focus-visible:bg-dynamic-secondary-alpha-strong-default active:bg-dynamic-secondary-alpha-strong-pressed disabled:bg-dynamic-secondary-disabled radix-state-checked:disabled:bg-dynamic-primary-disabled radix-state-checked:bg-dynamic-primary-default radix-state-checked:hover:bg-dynamic-primary-hover radix-state-checked:active:bg-dynamic-primary-pressed h-control-md w-control-xxl"
+    data-state="unchecked"
+    id="_r_10_"
+    role="switch"
+    type="button"
+    value="on"
+  >
+    <span
+      class="absolute top-1/2 left-0 shrink-0 -translate-y-1/2 transform rounded-full transition-transform shadow-static-interactive-elevation-md bg-(--dynamic-text-on-primary-default) group-disabled:bg-(--dynamic-text-on-primary-disabled) group-disabled:shadow-none h-control-sm w-control-sm translate-x-(--spacing-2) radix-state-checked:translate-x-[calc(100%-var(--spacing-2))]"
+      data-state="unchecked"
+    />
+  </button>
+  <label
+    class="typography-label-sm text-dynamic-secondary-default"
+    for="_r_10_"
+  >
+    Switch Label
+  </label>
+</div>
+`;
+
+exports[`Switch Snapshots > Sizes > matches snapshot for lg size without label 1`] = `
+<div
+  class="fit-content flex items-center gap-7"
+>
+  <button
+    aria-checked="false"
+    class="group focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default relative cursor-pointer focus-visible:select-none disabled:pointer-events-none disabled:cursor-default rounded-full bg-dynamic-secondary-alpha-strong-default hover:bg-dynamic-secondary-alpha-strong-hover focus-visible:bg-dynamic-secondary-alpha-strong-default active:bg-dynamic-secondary-alpha-strong-pressed disabled:bg-dynamic-secondary-disabled radix-state-checked:disabled:bg-dynamic-primary-disabled radix-state-checked:bg-dynamic-primary-default radix-state-checked:hover:bg-dynamic-primary-hover radix-state-checked:active:bg-dynamic-primary-pressed h-control-md w-control-xxl"
+    data-state="unchecked"
+    id="_r_v_"
+    role="switch"
+    type="button"
+    value="on"
+  >
+    <span
+      class="absolute top-1/2 left-0 shrink-0 -translate-y-1/2 transform rounded-full transition-transform shadow-static-interactive-elevation-md bg-(--dynamic-text-on-primary-default) group-disabled:bg-(--dynamic-text-on-primary-disabled) group-disabled:shadow-none h-control-sm w-control-sm translate-x-(--spacing-2) radix-state-checked:translate-x-[calc(100%-var(--spacing-2))]"
+      data-state="unchecked"
+    />
+  </button>
+</div>
+`;
+
+exports[`Switch Snapshots > Sizes > matches snapshot for sm size checked 1`] = `
+<div
+  class="fit-content flex items-center gap-7"
+>
+  <button
+    aria-checked="true"
+    class="group focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default relative cursor-pointer focus-visible:select-none disabled:pointer-events-none disabled:cursor-default rounded-full bg-dynamic-secondary-alpha-strong-default hover:bg-dynamic-secondary-alpha-strong-hover focus-visible:bg-dynamic-secondary-alpha-strong-default active:bg-dynamic-secondary-alpha-strong-pressed disabled:bg-dynamic-secondary-disabled radix-state-checked:disabled:bg-dynamic-primary-disabled radix-state-checked:bg-dynamic-primary-default radix-state-checked:hover:bg-dynamic-primary-hover radix-state-checked:active:bg-dynamic-primary-pressed h-control-sm w-control-xl"
+    data-state="checked"
+    id="_r_u_"
+    role="switch"
+    type="button"
+    value="on"
+  >
+    <span
+      class="absolute top-1/2 left-0 shrink-0 -translate-y-1/2 transform rounded-full transition-transform shadow-static-interactive-elevation-md bg-(--dynamic-text-on-primary-default) group-disabled:bg-(--dynamic-text-on-primary-disabled) group-disabled:shadow-none h-control-xs w-control-xs translate-x-(--spacing-2) radix-state-checked:translate-x-[calc(100%+var(--spacing-2))]"
+      data-state="checked"
+    />
+  </button>
+  <label
+    class="typography-label-sm text-dynamic-secondary-default"
+    for="_r_u_"
+  >
+    Switch
+  </label>
+</div>
+`;
+
+exports[`Switch Snapshots > Sizes > matches snapshot for sm size unchecked 1`] = `
+<div
+  class="fit-content flex items-center gap-7"
+>
+  <button
+    aria-checked="false"
+    class="group focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default relative cursor-pointer focus-visible:select-none disabled:pointer-events-none disabled:cursor-default rounded-full bg-dynamic-secondary-alpha-strong-default hover:bg-dynamic-secondary-alpha-strong-hover focus-visible:bg-dynamic-secondary-alpha-strong-default active:bg-dynamic-secondary-alpha-strong-pressed disabled:bg-dynamic-secondary-disabled radix-state-checked:disabled:bg-dynamic-primary-disabled radix-state-checked:bg-dynamic-primary-default radix-state-checked:hover:bg-dynamic-primary-hover radix-state-checked:active:bg-dynamic-primary-pressed h-control-sm w-control-xl"
+    data-state="unchecked"
+    id="_r_t_"
+    role="switch"
+    type="button"
+    value="on"
+  >
+    <span
+      class="absolute top-1/2 left-0 shrink-0 -translate-y-1/2 transform rounded-full transition-transform shadow-static-interactive-elevation-md bg-(--dynamic-text-on-primary-default) group-disabled:bg-(--dynamic-text-on-primary-disabled) group-disabled:shadow-none h-control-xs w-control-xs translate-x-(--spacing-2) radix-state-checked:translate-x-[calc(100%+var(--spacing-2))]"
+      data-state="unchecked"
+    />
+  </button>
+  <label
+    class="typography-label-sm text-dynamic-secondary-default"
+    for="_r_t_"
+  >
+    Switch
+  </label>
+</div>
+`;
+
+exports[`Switch Snapshots > Sizes > matches snapshot for sm size with label 1`] = `
+<div
+  class="fit-content flex items-center gap-7"
+>
+  <button
+    aria-checked="false"
+    class="group focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default relative cursor-pointer focus-visible:select-none disabled:pointer-events-none disabled:cursor-default rounded-full bg-dynamic-secondary-alpha-strong-default hover:bg-dynamic-secondary-alpha-strong-hover focus-visible:bg-dynamic-secondary-alpha-strong-default active:bg-dynamic-secondary-alpha-strong-pressed disabled:bg-dynamic-secondary-disabled radix-state-checked:disabled:bg-dynamic-primary-disabled radix-state-checked:bg-dynamic-primary-default radix-state-checked:hover:bg-dynamic-primary-hover radix-state-checked:active:bg-dynamic-primary-pressed h-control-sm w-control-xl"
+    data-state="unchecked"
+    id="_r_s_"
+    role="switch"
+    type="button"
+    value="on"
+  >
+    <span
+      class="absolute top-1/2 left-0 shrink-0 -translate-y-1/2 transform rounded-full transition-transform shadow-static-interactive-elevation-md bg-(--dynamic-text-on-primary-default) group-disabled:bg-(--dynamic-text-on-primary-disabled) group-disabled:shadow-none h-control-xs w-control-xs translate-x-(--spacing-2) radix-state-checked:translate-x-[calc(100%+var(--spacing-2))]"
+      data-state="unchecked"
+    />
+  </button>
+  <label
+    class="typography-label-sm text-dynamic-secondary-default"
+    for="_r_s_"
+  >
+    Switch Label
+  </label>
+</div>
+`;
+
+exports[`Switch Snapshots > Sizes > matches snapshot for sm size without label 1`] = `
+<div
+  class="fit-content flex items-center gap-7"
+>
+  <button
+    aria-checked="false"
+    class="group focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default relative cursor-pointer focus-visible:select-none disabled:pointer-events-none disabled:cursor-default rounded-full bg-dynamic-secondary-alpha-strong-default hover:bg-dynamic-secondary-alpha-strong-hover focus-visible:bg-dynamic-secondary-alpha-strong-default active:bg-dynamic-secondary-alpha-strong-pressed disabled:bg-dynamic-secondary-disabled radix-state-checked:disabled:bg-dynamic-primary-disabled radix-state-checked:bg-dynamic-primary-default radix-state-checked:hover:bg-dynamic-primary-hover radix-state-checked:active:bg-dynamic-primary-pressed h-control-sm w-control-xl"
+    data-state="unchecked"
+    id="_r_r_"
+    role="switch"
+    type="button"
+    value="on"
+  >
+    <span
+      class="absolute top-1/2 left-0 shrink-0 -translate-y-1/2 transform rounded-full transition-transform shadow-static-interactive-elevation-md bg-(--dynamic-text-on-primary-default) group-disabled:bg-(--dynamic-text-on-primary-disabled) group-disabled:shadow-none h-control-xs w-control-xs translate-x-(--spacing-2) radix-state-checked:translate-x-[calc(100%+var(--spacing-2))]"
+      data-state="unchecked"
+    />
+  </button>
+</div>
+`;
+
+exports[`Switch Snapshots > Switch Snapshots with Switch.Label > matches snapshot for disabled switch with Switch.Label 1`] = `
+<div
+  class="fit-content flex items-center gap-7"
+>
+  <button
+    aria-checked="false"
+    class="group focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default relative cursor-pointer focus-visible:select-none disabled:pointer-events-none disabled:cursor-default rounded-full bg-dynamic-secondary-alpha-strong-default hover:bg-dynamic-secondary-alpha-strong-hover focus-visible:bg-dynamic-secondary-alpha-strong-default active:bg-dynamic-secondary-alpha-strong-pressed disabled:bg-dynamic-secondary-disabled radix-state-checked:disabled:bg-dynamic-primary-disabled radix-state-checked:bg-dynamic-primary-default radix-state-checked:hover:bg-dynamic-primary-hover radix-state-checked:active:bg-dynamic-primary-pressed h-control-md w-control-xxl"
+    data-disabled=""
+    data-state="unchecked"
+    disabled=""
+    id="snapshot-2"
+    role="switch"
+    type="button"
+    value="on"
+  >
+    <span
+      class="absolute top-1/2 left-0 shrink-0 -translate-y-1/2 transform rounded-full transition-transform shadow-static-interactive-elevation-md bg-(--dynamic-text-on-primary-default) group-disabled:bg-(--dynamic-text-on-primary-disabled) group-disabled:shadow-none h-control-sm w-control-sm translate-x-(--spacing-2) radix-state-checked:translate-x-[calc(100%-var(--spacing-2))]"
+      data-disabled=""
+      data-state="unchecked"
+    />
+  </button>
+  <div
+    class="flex flex-col gap-3"
+  >
+    <label
+      class="typography-label-sm cursor-pointer text-dynamic-secondary-disabled pointer-events-none"
+      for="snapshot-2"
+    >
+      Disabled switch
+    </label>
+  </div>
+</div>
+`;
+
+exports[`Switch Snapshots > Switch Snapshots with Switch.Label > matches snapshot for switch with Switch.Label 1`] = `
+<div
+  class="fit-content flex items-center gap-7"
+>
+  <button
+    aria-checked="false"
+    class="group focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default relative cursor-pointer focus-visible:select-none disabled:pointer-events-none disabled:cursor-default rounded-full bg-dynamic-secondary-alpha-strong-default hover:bg-dynamic-secondary-alpha-strong-hover focus-visible:bg-dynamic-secondary-alpha-strong-default active:bg-dynamic-secondary-alpha-strong-pressed disabled:bg-dynamic-secondary-disabled radix-state-checked:disabled:bg-dynamic-primary-disabled radix-state-checked:bg-dynamic-primary-default radix-state-checked:hover:bg-dynamic-primary-hover radix-state-checked:active:bg-dynamic-primary-pressed h-control-md w-control-xxl"
+    data-state="unchecked"
+    id="snapshot-1"
+    role="switch"
+    type="button"
+    value="on"
+  >
+    <span
+      class="absolute top-1/2 left-0 shrink-0 -translate-y-1/2 transform rounded-full transition-transform shadow-static-interactive-elevation-md bg-(--dynamic-text-on-primary-default) group-disabled:bg-(--dynamic-text-on-primary-disabled) group-disabled:shadow-none h-control-sm w-control-sm translate-x-(--spacing-2) radix-state-checked:translate-x-[calc(100%-var(--spacing-2))]"
+      data-state="unchecked"
+    />
+  </button>
+  <div
+    class="flex flex-col gap-3"
+  >
+    <label
+      class="typography-label-sm text-dynamic-secondary-default cursor-pointer"
+      for="snapshot-1"
+    >
+      Test switch
+    </label>
+  </div>
+</div>
+`;
+
+exports[`Switch Snapshots > matches snapshot checked 1`] = `
+<div
+  class="fit-content flex items-center gap-7"
+>
+  <button
+    aria-checked="true"
+    class="group focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default relative cursor-pointer focus-visible:select-none disabled:pointer-events-none disabled:cursor-default rounded-full bg-dynamic-secondary-alpha-strong-default hover:bg-dynamic-secondary-alpha-strong-hover focus-visible:bg-dynamic-secondary-alpha-strong-default active:bg-dynamic-secondary-alpha-strong-pressed disabled:bg-dynamic-secondary-disabled radix-state-checked:disabled:bg-dynamic-primary-disabled radix-state-checked:bg-dynamic-primary-default radix-state-checked:hover:bg-dynamic-primary-hover radix-state-checked:active:bg-dynamic-primary-pressed h-control-md w-control-xxl"
+    data-state="checked"
+    id="_r_m_"
+    role="switch"
+    type="button"
+    value="on"
+  >
+    <span
+      class="absolute top-1/2 left-0 shrink-0 -translate-y-1/2 transform rounded-full transition-transform shadow-static-interactive-elevation-md bg-(--dynamic-text-on-primary-default) group-disabled:bg-(--dynamic-text-on-primary-disabled) group-disabled:shadow-none h-control-sm w-control-sm translate-x-(--spacing-2) radix-state-checked:translate-x-[calc(100%-var(--spacing-2))]"
+      data-state="checked"
+    />
+  </button>
+  <label
+    class="typography-label-sm text-dynamic-secondary-default"
+    for="_r_m_"
+  >
+    Switch
+  </label>
+</div>
+`;
+
+exports[`Switch Snapshots > matches snapshot unchecked 1`] = `
+<div
+  class="fit-content flex items-center gap-7"
+>
+  <button
+    aria-checked="false"
+    class="group focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default relative cursor-pointer focus-visible:select-none disabled:pointer-events-none disabled:cursor-default rounded-full bg-dynamic-secondary-alpha-strong-default hover:bg-dynamic-secondary-alpha-strong-hover focus-visible:bg-dynamic-secondary-alpha-strong-default active:bg-dynamic-secondary-alpha-strong-pressed disabled:bg-dynamic-secondary-disabled radix-state-checked:disabled:bg-dynamic-primary-disabled radix-state-checked:bg-dynamic-primary-default radix-state-checked:hover:bg-dynamic-primary-hover radix-state-checked:active:bg-dynamic-primary-pressed h-control-md w-control-xxl"
+    data-state="unchecked"
+    id="_r_l_"
+    role="switch"
+    type="button"
+    value="on"
+  >
+    <span
+      class="absolute top-1/2 left-0 shrink-0 -translate-y-1/2 transform rounded-full transition-transform shadow-static-interactive-elevation-md bg-(--dynamic-text-on-primary-default) group-disabled:bg-(--dynamic-text-on-primary-disabled) group-disabled:shadow-none h-control-sm w-control-sm translate-x-(--spacing-2) radix-state-checked:translate-x-[calc(100%-var(--spacing-2))]"
+      data-state="unchecked"
+    />
+  </button>
+  <label
+    class="typography-label-sm text-dynamic-secondary-default"
+    for="_r_l_"
+  >
+    Switch
+  </label>
+</div>
+`;
+
+exports[`Switch Snapshots > matches snapshot with label 1`] = `
+<div
+  class="fit-content flex items-center gap-7"
+>
+  <button
+    aria-checked="false"
+    class="group focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default relative cursor-pointer focus-visible:select-none disabled:pointer-events-none disabled:cursor-default rounded-full bg-dynamic-secondary-alpha-strong-default hover:bg-dynamic-secondary-alpha-strong-hover focus-visible:bg-dynamic-secondary-alpha-strong-default active:bg-dynamic-secondary-alpha-strong-pressed disabled:bg-dynamic-secondary-disabled radix-state-checked:disabled:bg-dynamic-primary-disabled radix-state-checked:bg-dynamic-primary-default radix-state-checked:hover:bg-dynamic-primary-hover radix-state-checked:active:bg-dynamic-primary-pressed h-control-md w-control-xxl"
+    data-state="unchecked"
+    id="_r_k_"
+    role="switch"
+    type="button"
+    value="on"
+  >
+    <span
+      class="absolute top-1/2 left-0 shrink-0 -translate-y-1/2 transform rounded-full transition-transform shadow-static-interactive-elevation-md bg-(--dynamic-text-on-primary-default) group-disabled:bg-(--dynamic-text-on-primary-disabled) group-disabled:shadow-none h-control-sm w-control-sm translate-x-(--spacing-2) radix-state-checked:translate-x-[calc(100%-var(--spacing-2))]"
+      data-state="unchecked"
+    />
+  </button>
+  <label
+    class="typography-label-sm text-dynamic-secondary-default"
+    for="_r_k_"
+  >
+    Switch Label
+  </label>
+</div>
+`;
+
+exports[`Switch Snapshots > matches snapshot without label 1`] = `
+<div
+  class="fit-content flex items-center gap-7"
+>
+  <button
+    aria-checked="false"
+    class="group focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default relative cursor-pointer focus-visible:select-none disabled:pointer-events-none disabled:cursor-default rounded-full bg-dynamic-secondary-alpha-strong-default hover:bg-dynamic-secondary-alpha-strong-hover focus-visible:bg-dynamic-secondary-alpha-strong-default active:bg-dynamic-secondary-alpha-strong-pressed disabled:bg-dynamic-secondary-disabled radix-state-checked:disabled:bg-dynamic-primary-disabled radix-state-checked:bg-dynamic-primary-default radix-state-checked:hover:bg-dynamic-primary-hover radix-state-checked:active:bg-dynamic-primary-pressed h-control-md w-control-xxl"
+    data-state="unchecked"
+    id="_r_j_"
+    role="switch"
+    type="button"
+    value="on"
+  >
+    <span
+      class="absolute top-1/2 left-0 shrink-0 -translate-y-1/2 transform rounded-full transition-transform shadow-static-interactive-elevation-md bg-(--dynamic-text-on-primary-default) group-disabled:bg-(--dynamic-text-on-primary-disabled) group-disabled:shadow-none h-control-sm w-control-sm translate-x-(--spacing-2) radix-state-checked:translate-x-[calc(100%-var(--spacing-2))]"
+      data-state="unchecked"
+    />
+  </button>
+</div>
+`;

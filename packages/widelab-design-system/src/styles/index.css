@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+@import 'tailwindcss';
+
+@import './deprecated/theme-base.css';
+@import './deprecated/theme-light.css';
+@import './deprecated/theme-dark.css';
+@import './deprecated/generated-color-variables.css';
+@import './deprecated/overrides.css';
+
+@import './theme-base-tokens.css';
+@import './theme-light-tokens.css';
+@import './theme-light-semantic.css';
+@import './theme-dark-tokens.css';
+@import './theme-dark-semantic.css';
+@import './theme-desktop-tokens.css';
+@import './theme-desktop-semantic.css';
+@import './overrides.css';
+
+@import './utilities/shadow.css';
+@import './utilities/typography.css';
+@import './utilities/wds.css';
+
+@plugin 'tailwindcss-radix';
+@plugin 'tailwindcss-animate';
+
+@theme {
+  --font-sans:
+    'Inter', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    'Helvetica Neue', Arial, 'Noto Sans', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+    'Segoe UI Symbol', 'Noto Color Emoji';
+  --font-serif: ui-serif, Georgia, Cambria, 'Times New Roman', Times, serif;
+  --font-mono:
+    'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono',
+    'Courier New', monospace;
+}

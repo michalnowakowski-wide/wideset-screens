@@ -1,0 +1,1654 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Select Snapshots > Size: lg > matches snapshot for border lg 1`] = `
+<button
+  aria-autocomplete="none"
+  aria-controls="radix-_r_bo_"
+  aria-expanded="false"
+  class="text-static-strong relative flex w-64 items-center justify-between overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled bg-static-highlight-base border-dynamic-secondary-default shadow-forms-base border hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-visible:not-active:border-dynamic-primary-strong-default focus-visible:not-active:shadow-forms-active typography-label-md h-forms-lg max-h-forms-lg rounded-control-xl px-9"
+  data-danger="false"
+  data-placeholder=""
+  data-state="closed"
+  dir="ltr"
+  role="combobox"
+  type="button"
+>
+  <div
+    class="truncate"
+  >
+    <span
+      style="pointer-events: none;"
+    >
+      Select country
+    </span>
+  </div>
+  <svg
+    aria-hidden="true"
+    class="text-dynamic-secondary-default data-[disabled=true]:text-dynamic-secondary-disabled size-9 shrink-0 -mr-3 ml-7"
+    fill="none"
+    height="1em"
+    viewBox="0 0 14 14"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`Select Snapshots > Size: lg > matches snapshot for border lg disabled 1`] = `
+<button
+  aria-autocomplete="none"
+  aria-controls="radix-_r_c4_"
+  aria-expanded="false"
+  class="text-static-strong relative flex w-64 items-center justify-between overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled bg-static-highlight-base border-dynamic-secondary-default shadow-forms-base border hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-visible:not-active:border-dynamic-primary-strong-default focus-visible:not-active:shadow-forms-active typography-label-md h-forms-lg max-h-forms-lg rounded-control-xl px-9"
+  data-danger="false"
+  data-disabled="true"
+  data-placeholder=""
+  data-state="closed"
+  dir="ltr"
+  disabled=""
+  role="combobox"
+  type="button"
+>
+  <div
+    class="truncate"
+  >
+    <span
+      style="pointer-events: none;"
+    >
+      Select country
+    </span>
+  </div>
+  <svg
+    aria-hidden="true"
+    class="text-dynamic-secondary-default data-[disabled=true]:text-dynamic-secondary-disabled size-9 shrink-0 -mr-3 ml-7"
+    data-disabled="true"
+    fill="none"
+    height="1em"
+    viewBox="0 0 14 14"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`Select Snapshots > Size: lg > matches snapshot for border lg with clearable 1`] = `
+<button
+  aria-autocomplete="none"
+  aria-controls="radix-_r_cg_"
+  aria-expanded="false"
+  class="text-static-strong relative flex w-64 items-center justify-between overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled bg-static-highlight-base border-dynamic-secondary-default shadow-forms-base border hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-visible:not-active:border-dynamic-primary-strong-default focus-visible:not-active:shadow-forms-active typography-label-md h-forms-lg max-h-forms-lg rounded-control-xl px-9"
+  data-danger="false"
+  data-state="closed"
+  dir="ltr"
+  role="combobox"
+  type="button"
+>
+  <div
+    class="truncate"
+  >
+    <span
+      class="min-w-0 flex-1 pl-7"
+    >
+      Poland
+    </span>
+  </div>
+  <button
+    aria-label="Clear selection"
+    class="transition-colors transition-border duration-75 box-content inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-7 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none absolute top-1/2 -translate-y-1/2 rounded-full p-0 size-14 right-17"
+    type="button"
+  >
+    <svg
+      class="shrink-0 p-0 size-11"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+        fill="currentColor"
+      />
+    </svg>
+  </button>
+  <svg
+    aria-hidden="true"
+    class="text-dynamic-secondary-default data-[disabled=true]:text-dynamic-secondary-disabled size-9 shrink-0 -mr-3 ml-7"
+    fill="none"
+    height="1em"
+    viewBox="0 0 14 14"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`Select Snapshots > Size: lg > matches snapshot for border lg with danger variant 1`] = `
+<button
+  aria-autocomplete="none"
+  aria-controls="radix-_r_ca_"
+  aria-expanded="false"
+  class="text-static-strong relative flex w-64 items-center justify-between overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled bg-static-highlight-base shadow-forms-base border hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-danger-strong-hover active:not-data-[disabled=true]:border-dynamic-danger-strong-pressed focus-visible:not-active:border-dynamic-danger-strong-default focus-visible:not-active:shadow-forms-active-danger typography-label-md h-forms-lg max-h-forms-lg rounded-control-xl px-9 border-dynamic-danger-strong-default"
+  data-danger="true"
+  data-placeholder=""
+  data-state="closed"
+  dir="ltr"
+  role="combobox"
+  type="button"
+>
+  <div
+    class="truncate"
+  >
+    <span
+      style="pointer-events: none;"
+    >
+      Select country
+    </span>
+  </div>
+  <svg
+    aria-hidden="true"
+    class="text-dynamic-secondary-default data-[disabled=true]:text-dynamic-secondary-disabled size-9 shrink-0 -mr-3 ml-7"
+    fill="none"
+    height="1em"
+    viewBox="0 0 14 14"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`Select Snapshots > Size: lg > matches snapshot for border lg with hideArrow 1`] = `
+<button
+  aria-autocomplete="none"
+  aria-controls="radix-_r_cm_"
+  aria-expanded="false"
+  class="text-static-strong relative flex w-64 items-center justify-between overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled bg-static-highlight-base border-dynamic-secondary-default shadow-forms-base border hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-visible:not-active:border-dynamic-primary-strong-default focus-visible:not-active:shadow-forms-active typography-label-md h-forms-lg max-h-forms-lg rounded-control-xl px-9"
+  data-danger="false"
+  data-placeholder=""
+  data-state="closed"
+  dir="ltr"
+  role="combobox"
+  type="button"
+>
+  <div
+    class="truncate"
+  >
+    <span
+      style="pointer-events: none;"
+    >
+      Select country
+    </span>
+  </div>
+</button>
+`;
+
+exports[`Select Snapshots > Size: lg > matches snapshot for border lg with value 1`] = `
+<button
+  aria-autocomplete="none"
+  aria-controls="radix-_r_bu_"
+  aria-expanded="false"
+  class="text-static-strong relative flex w-64 items-center justify-between overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled bg-static-highlight-base border-dynamic-secondary-default shadow-forms-base border hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-visible:not-active:border-dynamic-primary-strong-default focus-visible:not-active:shadow-forms-active typography-label-md h-forms-lg max-h-forms-lg rounded-control-xl px-9"
+  data-danger="false"
+  data-state="closed"
+  dir="ltr"
+  role="combobox"
+  type="button"
+>
+  <div
+    class="truncate"
+  >
+    <span
+      class="min-w-0 flex-1"
+    >
+      Poland
+    </span>
+  </div>
+  <svg
+    aria-hidden="true"
+    class="text-dynamic-secondary-default data-[disabled=true]:text-dynamic-secondary-disabled size-9 shrink-0 -mr-3 ml-7"
+    fill="none"
+    height="1em"
+    viewBox="0 0 14 14"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`Select Snapshots > Size: lg > matches snapshot for ghost lg 1`] = `
+<button
+  aria-autocomplete="none"
+  aria-controls="radix-_r_cs_"
+  aria-expanded="false"
+  class="text-static-strong relative flex w-64 items-center justify-between overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled border border-transparent bg-transparent hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-visible:not-active:border-dynamic-primary-strong-default focus-visible:not-active:shadow-forms-active typography-label-md h-forms-lg max-h-forms-lg rounded-control-xl px-9"
+  data-danger="false"
+  data-placeholder=""
+  data-state="closed"
+  dir="ltr"
+  role="combobox"
+  type="button"
+>
+  <div
+    class="truncate"
+  >
+    <span
+      style="pointer-events: none;"
+    >
+      Select country
+    </span>
+  </div>
+  <svg
+    aria-hidden="true"
+    class="text-dynamic-secondary-default data-[disabled=true]:text-dynamic-secondary-disabled size-9 shrink-0 -mr-3 ml-7"
+    fill="none"
+    height="1em"
+    viewBox="0 0 14 14"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`Select Snapshots > Size: lg > matches snapshot for ghost lg disabled 1`] = `
+<button
+  aria-autocomplete="none"
+  aria-controls="radix-_r_d8_"
+  aria-expanded="false"
+  class="text-static-strong relative flex w-64 items-center justify-between overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled border border-transparent bg-transparent hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-visible:not-active:border-dynamic-primary-strong-default focus-visible:not-active:shadow-forms-active typography-label-md h-forms-lg max-h-forms-lg rounded-control-xl px-9"
+  data-danger="false"
+  data-disabled="true"
+  data-placeholder=""
+  data-state="closed"
+  dir="ltr"
+  disabled=""
+  role="combobox"
+  type="button"
+>
+  <div
+    class="truncate"
+  >
+    <span
+      style="pointer-events: none;"
+    >
+      Select country
+    </span>
+  </div>
+  <svg
+    aria-hidden="true"
+    class="text-dynamic-secondary-default data-[disabled=true]:text-dynamic-secondary-disabled size-9 shrink-0 -mr-3 ml-7"
+    data-disabled="true"
+    fill="none"
+    height="1em"
+    viewBox="0 0 14 14"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`Select Snapshots > Size: lg > matches snapshot for ghost lg with clearable 1`] = `
+<button
+  aria-autocomplete="none"
+  aria-controls="radix-_r_dk_"
+  aria-expanded="false"
+  class="text-static-strong relative flex w-64 items-center justify-between overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled border border-transparent bg-transparent hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-visible:not-active:border-dynamic-primary-strong-default focus-visible:not-active:shadow-forms-active typography-label-md h-forms-lg max-h-forms-lg rounded-control-xl px-9"
+  data-danger="false"
+  data-state="closed"
+  dir="ltr"
+  role="combobox"
+  type="button"
+>
+  <div
+    class="truncate"
+  >
+    <span
+      class="min-w-0 flex-1 pl-7"
+    >
+      Poland
+    </span>
+  </div>
+  <button
+    aria-label="Clear selection"
+    class="transition-colors transition-border duration-75 box-content inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-7 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none absolute top-1/2 -translate-y-1/2 rounded-full p-0 size-14 right-17"
+    type="button"
+  >
+    <svg
+      class="shrink-0 p-0 size-11"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+        fill="currentColor"
+      />
+    </svg>
+  </button>
+  <svg
+    aria-hidden="true"
+    class="text-dynamic-secondary-default data-[disabled=true]:text-dynamic-secondary-disabled size-9 shrink-0 -mr-3 ml-7"
+    fill="none"
+    height="1em"
+    viewBox="0 0 14 14"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`Select Snapshots > Size: lg > matches snapshot for ghost lg with danger variant 1`] = `
+<button
+  aria-autocomplete="none"
+  aria-controls="radix-_r_de_"
+  aria-expanded="false"
+  class="text-static-strong relative flex w-64 items-center justify-between overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled border border-transparent bg-transparent hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-danger-strong-hover active:not-data-[disabled=true]:border-dynamic-danger-strong-pressed focus-visible:not-active:border-dynamic-danger-strong-default focus-visible:not-active:shadow-forms-active-danger typography-label-md h-forms-lg max-h-forms-lg rounded-control-xl px-9 not-data-[disabled=true]:border-dynamic-danger-strong-default"
+  data-danger="true"
+  data-placeholder=""
+  data-state="closed"
+  dir="ltr"
+  role="combobox"
+  type="button"
+>
+  <div
+    class="truncate"
+  >
+    <span
+      style="pointer-events: none;"
+    >
+      Select country
+    </span>
+  </div>
+  <svg
+    aria-hidden="true"
+    class="text-dynamic-secondary-default data-[disabled=true]:text-dynamic-secondary-disabled size-9 shrink-0 -mr-3 ml-7"
+    fill="none"
+    height="1em"
+    viewBox="0 0 14 14"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`Select Snapshots > Size: lg > matches snapshot for ghost lg with hideArrow 1`] = `
+<button
+  aria-autocomplete="none"
+  aria-controls="radix-_r_dq_"
+  aria-expanded="false"
+  class="text-static-strong relative flex w-64 items-center justify-between overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled border border-transparent bg-transparent hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-visible:not-active:border-dynamic-primary-strong-default focus-visible:not-active:shadow-forms-active typography-label-md h-forms-lg max-h-forms-lg rounded-control-xl px-9"
+  data-danger="false"
+  data-placeholder=""
+  data-state="closed"
+  dir="ltr"
+  role="combobox"
+  type="button"
+>
+  <div
+    class="truncate"
+  >
+    <span
+      style="pointer-events: none;"
+    >
+      Select country
+    </span>
+  </div>
+</button>
+`;
+
+exports[`Select Snapshots > Size: lg > matches snapshot for ghost lg with value 1`] = `
+<button
+  aria-autocomplete="none"
+  aria-controls="radix-_r_d2_"
+  aria-expanded="false"
+  class="text-static-strong relative flex w-64 items-center justify-between overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled border border-transparent bg-transparent hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-visible:not-active:border-dynamic-primary-strong-default focus-visible:not-active:shadow-forms-active typography-label-md h-forms-lg max-h-forms-lg rounded-control-xl px-9"
+  data-danger="false"
+  data-state="closed"
+  dir="ltr"
+  role="combobox"
+  type="button"
+>
+  <div
+    class="truncate"
+  >
+    <span
+      class="min-w-0 flex-1"
+    >
+      Poland
+    </span>
+  </div>
+  <svg
+    aria-hidden="true"
+    class="text-dynamic-secondary-default data-[disabled=true]:text-dynamic-secondary-disabled size-9 shrink-0 -mr-3 ml-7"
+    fill="none"
+    height="1em"
+    viewBox="0 0 14 14"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`Select Snapshots > Size: md > matches snapshot for border md 1`] = `
+<button
+  aria-autocomplete="none"
+  aria-controls="radix-_r_9g_"
+  aria-expanded="false"
+  class="text-static-strong relative flex w-64 items-center justify-between overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled bg-static-highlight-base border-dynamic-secondary-default shadow-forms-base border hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-visible:not-active:border-dynamic-primary-strong-default focus-visible:not-active:shadow-forms-active typography-label-sm h-forms-md max-h-forms-md rounded-control-lg px-9"
+  data-danger="false"
+  data-placeholder=""
+  data-state="closed"
+  dir="ltr"
+  role="combobox"
+  type="button"
+>
+  <div
+    class="truncate"
+  >
+    <span
+      style="pointer-events: none;"
+    >
+      Select country
+    </span>
+  </div>
+  <svg
+    aria-hidden="true"
+    class="text-dynamic-secondary-default data-[disabled=true]:text-dynamic-secondary-disabled size-9 shrink-0 -mr-4 ml-6"
+    fill="none"
+    height="1em"
+    viewBox="0 0 14 14"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`Select Snapshots > Size: md > matches snapshot for border md disabled 1`] = `
+<button
+  aria-autocomplete="none"
+  aria-controls="radix-_r_9s_"
+  aria-expanded="false"
+  class="text-static-strong relative flex w-64 items-center justify-between overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled bg-static-highlight-base border-dynamic-secondary-default shadow-forms-base border hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-visible:not-active:border-dynamic-primary-strong-default focus-visible:not-active:shadow-forms-active typography-label-sm h-forms-md max-h-forms-md rounded-control-lg px-9"
+  data-danger="false"
+  data-disabled="true"
+  data-placeholder=""
+  data-state="closed"
+  dir="ltr"
+  disabled=""
+  role="combobox"
+  type="button"
+>
+  <div
+    class="truncate"
+  >
+    <span
+      style="pointer-events: none;"
+    >
+      Select country
+    </span>
+  </div>
+  <svg
+    aria-hidden="true"
+    class="text-dynamic-secondary-default data-[disabled=true]:text-dynamic-secondary-disabled size-9 shrink-0 -mr-4 ml-6"
+    data-disabled="true"
+    fill="none"
+    height="1em"
+    viewBox="0 0 14 14"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`Select Snapshots > Size: md > matches snapshot for border md with clearable 1`] = `
+<button
+  aria-autocomplete="none"
+  aria-controls="radix-_r_a8_"
+  aria-expanded="false"
+  class="text-static-strong relative flex w-64 items-center justify-between overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled bg-static-highlight-base border-dynamic-secondary-default shadow-forms-base border hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-visible:not-active:border-dynamic-primary-strong-default focus-visible:not-active:shadow-forms-active typography-label-sm h-forms-md max-h-forms-md rounded-control-lg px-9"
+  data-danger="false"
+  data-state="closed"
+  dir="ltr"
+  role="combobox"
+  type="button"
+>
+  <div
+    class="truncate"
+  >
+    <span
+      class="min-w-0 flex-1 pl-7"
+    >
+      Poland
+    </span>
+  </div>
+  <button
+    aria-label="Clear selection"
+    class="transition-colors transition-border duration-75 box-content inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-7 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none absolute top-1/2 -translate-y-1/2 rounded-full p-0 size-13 right-15"
+    type="button"
+  >
+    <svg
+      class="shrink-0 p-0 size-9"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+        fill="currentColor"
+      />
+    </svg>
+  </button>
+  <svg
+    aria-hidden="true"
+    class="text-dynamic-secondary-default data-[disabled=true]:text-dynamic-secondary-disabled size-9 shrink-0 -mr-4 ml-6"
+    fill="none"
+    height="1em"
+    viewBox="0 0 14 14"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`Select Snapshots > Size: md > matches snapshot for border md with danger variant 1`] = `
+<button
+  aria-autocomplete="none"
+  aria-controls="radix-_r_a2_"
+  aria-expanded="false"
+  class="text-static-strong relative flex w-64 items-center justify-between overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled bg-static-highlight-base shadow-forms-base border hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-danger-strong-hover active:not-data-[disabled=true]:border-dynamic-danger-strong-pressed focus-visible:not-active:border-dynamic-danger-strong-default focus-visible:not-active:shadow-forms-active-danger typography-label-sm h-forms-md max-h-forms-md rounded-control-lg px-9 border-dynamic-danger-strong-default"
+  data-danger="true"
+  data-placeholder=""
+  data-state="closed"
+  dir="ltr"
+  role="combobox"
+  type="button"
+>
+  <div
+    class="truncate"
+  >
+    <span
+      style="pointer-events: none;"
+    >
+      Select country
+    </span>
+  </div>
+  <svg
+    aria-hidden="true"
+    class="text-dynamic-secondary-default data-[disabled=true]:text-dynamic-secondary-disabled size-9 shrink-0 -mr-4 ml-6"
+    fill="none"
+    height="1em"
+    viewBox="0 0 14 14"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`Select Snapshots > Size: md > matches snapshot for border md with hideArrow 1`] = `
+<button
+  aria-autocomplete="none"
+  aria-controls="radix-_r_ae_"
+  aria-expanded="false"
+  class="text-static-strong relative flex w-64 items-center justify-between overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled bg-static-highlight-base border-dynamic-secondary-default shadow-forms-base border hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-visible:not-active:border-dynamic-primary-strong-default focus-visible:not-active:shadow-forms-active typography-label-sm h-forms-md max-h-forms-md rounded-control-lg px-9"
+  data-danger="false"
+  data-placeholder=""
+  data-state="closed"
+  dir="ltr"
+  role="combobox"
+  type="button"
+>
+  <div
+    class="truncate"
+  >
+    <span
+      style="pointer-events: none;"
+    >
+      Select country
+    </span>
+  </div>
+</button>
+`;
+
+exports[`Select Snapshots > Size: md > matches snapshot for border md with value 1`] = `
+<button
+  aria-autocomplete="none"
+  aria-controls="radix-_r_9m_"
+  aria-expanded="false"
+  class="text-static-strong relative flex w-64 items-center justify-between overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled bg-static-highlight-base border-dynamic-secondary-default shadow-forms-base border hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-visible:not-active:border-dynamic-primary-strong-default focus-visible:not-active:shadow-forms-active typography-label-sm h-forms-md max-h-forms-md rounded-control-lg px-9"
+  data-danger="false"
+  data-state="closed"
+  dir="ltr"
+  role="combobox"
+  type="button"
+>
+  <div
+    class="truncate"
+  >
+    <span
+      class="min-w-0 flex-1"
+    >
+      Poland
+    </span>
+  </div>
+  <svg
+    aria-hidden="true"
+    class="text-dynamic-secondary-default data-[disabled=true]:text-dynamic-secondary-disabled size-9 shrink-0 -mr-4 ml-6"
+    fill="none"
+    height="1em"
+    viewBox="0 0 14 14"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`Select Snapshots > Size: md > matches snapshot for ghost md 1`] = `
+<button
+  aria-autocomplete="none"
+  aria-controls="radix-_r_ak_"
+  aria-expanded="false"
+  class="text-static-strong relative flex w-64 items-center justify-between overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled border border-transparent bg-transparent hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-visible:not-active:border-dynamic-primary-strong-default focus-visible:not-active:shadow-forms-active typography-label-sm h-forms-md max-h-forms-md rounded-control-lg px-9"
+  data-danger="false"
+  data-placeholder=""
+  data-state="closed"
+  dir="ltr"
+  role="combobox"
+  type="button"
+>
+  <div
+    class="truncate"
+  >
+    <span
+      style="pointer-events: none;"
+    >
+      Select country
+    </span>
+  </div>
+  <svg
+    aria-hidden="true"
+    class="text-dynamic-secondary-default data-[disabled=true]:text-dynamic-secondary-disabled size-9 shrink-0 -mr-4 ml-6"
+    fill="none"
+    height="1em"
+    viewBox="0 0 14 14"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`Select Snapshots > Size: md > matches snapshot for ghost md disabled 1`] = `
+<button
+  aria-autocomplete="none"
+  aria-controls="radix-_r_b0_"
+  aria-expanded="false"
+  class="text-static-strong relative flex w-64 items-center justify-between overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled border border-transparent bg-transparent hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-visible:not-active:border-dynamic-primary-strong-default focus-visible:not-active:shadow-forms-active typography-label-sm h-forms-md max-h-forms-md rounded-control-lg px-9"
+  data-danger="false"
+  data-disabled="true"
+  data-placeholder=""
+  data-state="closed"
+  dir="ltr"
+  disabled=""
+  role="combobox"
+  type="button"
+>
+  <div
+    class="truncate"
+  >
+    <span
+      style="pointer-events: none;"
+    >
+      Select country
+    </span>
+  </div>
+  <svg
+    aria-hidden="true"
+    class="text-dynamic-secondary-default data-[disabled=true]:text-dynamic-secondary-disabled size-9 shrink-0 -mr-4 ml-6"
+    data-disabled="true"
+    fill="none"
+    height="1em"
+    viewBox="0 0 14 14"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`Select Snapshots > Size: md > matches snapshot for ghost md with clearable 1`] = `
+<button
+  aria-autocomplete="none"
+  aria-controls="radix-_r_bc_"
+  aria-expanded="false"
+  class="text-static-strong relative flex w-64 items-center justify-between overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled border border-transparent bg-transparent hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-visible:not-active:border-dynamic-primary-strong-default focus-visible:not-active:shadow-forms-active typography-label-sm h-forms-md max-h-forms-md rounded-control-lg px-9"
+  data-danger="false"
+  data-state="closed"
+  dir="ltr"
+  role="combobox"
+  type="button"
+>
+  <div
+    class="truncate"
+  >
+    <span
+      class="min-w-0 flex-1 pl-7"
+    >
+      Poland
+    </span>
+  </div>
+  <button
+    aria-label="Clear selection"
+    class="transition-colors transition-border duration-75 box-content inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-7 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none absolute top-1/2 -translate-y-1/2 rounded-full p-0 size-13 right-15"
+    type="button"
+  >
+    <svg
+      class="shrink-0 p-0 size-9"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+        fill="currentColor"
+      />
+    </svg>
+  </button>
+  <svg
+    aria-hidden="true"
+    class="text-dynamic-secondary-default data-[disabled=true]:text-dynamic-secondary-disabled size-9 shrink-0 -mr-4 ml-6"
+    fill="none"
+    height="1em"
+    viewBox="0 0 14 14"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`Select Snapshots > Size: md > matches snapshot for ghost md with danger variant 1`] = `
+<button
+  aria-autocomplete="none"
+  aria-controls="radix-_r_b6_"
+  aria-expanded="false"
+  class="text-static-strong relative flex w-64 items-center justify-between overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled border border-transparent bg-transparent hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-danger-strong-hover active:not-data-[disabled=true]:border-dynamic-danger-strong-pressed focus-visible:not-active:border-dynamic-danger-strong-default focus-visible:not-active:shadow-forms-active-danger typography-label-sm h-forms-md max-h-forms-md rounded-control-lg px-9 not-data-[disabled=true]:border-dynamic-danger-strong-default"
+  data-danger="true"
+  data-placeholder=""
+  data-state="closed"
+  dir="ltr"
+  role="combobox"
+  type="button"
+>
+  <div
+    class="truncate"
+  >
+    <span
+      style="pointer-events: none;"
+    >
+      Select country
+    </span>
+  </div>
+  <svg
+    aria-hidden="true"
+    class="text-dynamic-secondary-default data-[disabled=true]:text-dynamic-secondary-disabled size-9 shrink-0 -mr-4 ml-6"
+    fill="none"
+    height="1em"
+    viewBox="0 0 14 14"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`Select Snapshots > Size: md > matches snapshot for ghost md with hideArrow 1`] = `
+<button
+  aria-autocomplete="none"
+  aria-controls="radix-_r_bi_"
+  aria-expanded="false"
+  class="text-static-strong relative flex w-64 items-center justify-between overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled border border-transparent bg-transparent hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-visible:not-active:border-dynamic-primary-strong-default focus-visible:not-active:shadow-forms-active typography-label-sm h-forms-md max-h-forms-md rounded-control-lg px-9"
+  data-danger="false"
+  data-placeholder=""
+  data-state="closed"
+  dir="ltr"
+  role="combobox"
+  type="button"
+>
+  <div
+    class="truncate"
+  >
+    <span
+      style="pointer-events: none;"
+    >
+      Select country
+    </span>
+  </div>
+</button>
+`;
+
+exports[`Select Snapshots > Size: md > matches snapshot for ghost md with value 1`] = `
+<button
+  aria-autocomplete="none"
+  aria-controls="radix-_r_aq_"
+  aria-expanded="false"
+  class="text-static-strong relative flex w-64 items-center justify-between overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled border border-transparent bg-transparent hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-visible:not-active:border-dynamic-primary-strong-default focus-visible:not-active:shadow-forms-active typography-label-sm h-forms-md max-h-forms-md rounded-control-lg px-9"
+  data-danger="false"
+  data-state="closed"
+  dir="ltr"
+  role="combobox"
+  type="button"
+>
+  <div
+    class="truncate"
+  >
+    <span
+      class="min-w-0 flex-1"
+    >
+      Poland
+    </span>
+  </div>
+  <svg
+    aria-hidden="true"
+    class="text-dynamic-secondary-default data-[disabled=true]:text-dynamic-secondary-disabled size-9 shrink-0 -mr-4 ml-6"
+    fill="none"
+    height="1em"
+    viewBox="0 0 14 14"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`Select Snapshots > Size: sm > matches snapshot for border sm 1`] = `
+<button
+  aria-autocomplete="none"
+  aria-controls="radix-_r_78_"
+  aria-expanded="false"
+  class="text-static-strong relative flex w-64 items-center justify-between overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled bg-static-highlight-base border-dynamic-secondary-default shadow-forms-base border hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-visible:not-active:border-dynamic-primary-strong-default focus-visible:not-active:shadow-forms-active typography-label-sm h-forms-sm max-h-forms-sm rounded-control-lg px-7"
+  data-danger="false"
+  data-placeholder=""
+  data-state="closed"
+  dir="ltr"
+  role="combobox"
+  type="button"
+>
+  <div
+    class="truncate"
+  >
+    <span
+      style="pointer-events: none;"
+    >
+      Select country
+    </span>
+  </div>
+  <svg
+    aria-hidden="true"
+    class="text-dynamic-secondary-default data-[disabled=true]:text-dynamic-secondary-disabled size-9 shrink-0 -mr-3 ml-5"
+    fill="none"
+    height="1em"
+    viewBox="0 0 14 14"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`Select Snapshots > Size: sm > matches snapshot for border sm disabled 1`] = `
+<button
+  aria-autocomplete="none"
+  aria-controls="radix-_r_7k_"
+  aria-expanded="false"
+  class="text-static-strong relative flex w-64 items-center justify-between overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled bg-static-highlight-base border-dynamic-secondary-default shadow-forms-base border hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-visible:not-active:border-dynamic-primary-strong-default focus-visible:not-active:shadow-forms-active typography-label-sm h-forms-sm max-h-forms-sm rounded-control-lg px-7"
+  data-danger="false"
+  data-disabled="true"
+  data-placeholder=""
+  data-state="closed"
+  dir="ltr"
+  disabled=""
+  role="combobox"
+  type="button"
+>
+  <div
+    class="truncate"
+  >
+    <span
+      style="pointer-events: none;"
+    >
+      Select country
+    </span>
+  </div>
+  <svg
+    aria-hidden="true"
+    class="text-dynamic-secondary-default data-[disabled=true]:text-dynamic-secondary-disabled size-9 shrink-0 -mr-3 ml-5"
+    data-disabled="true"
+    fill="none"
+    height="1em"
+    viewBox="0 0 14 14"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`Select Snapshots > Size: sm > matches snapshot for border sm with clearable 1`] = `
+<button
+  aria-autocomplete="none"
+  aria-controls="radix-_r_80_"
+  aria-expanded="false"
+  class="text-static-strong relative flex w-64 items-center justify-between overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled bg-static-highlight-base border-dynamic-secondary-default shadow-forms-base border hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-visible:not-active:border-dynamic-primary-strong-default focus-visible:not-active:shadow-forms-active typography-label-sm h-forms-sm max-h-forms-sm rounded-control-lg px-7"
+  data-danger="false"
+  data-state="closed"
+  dir="ltr"
+  role="combobox"
+  type="button"
+>
+  <div
+    class="truncate"
+  >
+    <span
+      class="min-w-0 flex-1 pl-5"
+    >
+      Poland
+    </span>
+  </div>
+  <button
+    aria-label="Clear selection"
+    class="transition-colors transition-border duration-75 box-content inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-7 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none absolute top-1/2 -translate-y-1/2 rounded-full p-0 size-11 right-13"
+    type="button"
+  >
+    <svg
+      class="shrink-0 p-0 size-9"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+        fill="currentColor"
+      />
+    </svg>
+  </button>
+  <svg
+    aria-hidden="true"
+    class="text-dynamic-secondary-default data-[disabled=true]:text-dynamic-secondary-disabled size-9 shrink-0 -mr-3 ml-5"
+    fill="none"
+    height="1em"
+    viewBox="0 0 14 14"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`Select Snapshots > Size: sm > matches snapshot for border sm with danger variant 1`] = `
+<button
+  aria-autocomplete="none"
+  aria-controls="radix-_r_7q_"
+  aria-expanded="false"
+  class="text-static-strong relative flex w-64 items-center justify-between overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled bg-static-highlight-base shadow-forms-base border hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-danger-strong-hover active:not-data-[disabled=true]:border-dynamic-danger-strong-pressed focus-visible:not-active:border-dynamic-danger-strong-default focus-visible:not-active:shadow-forms-active-danger typography-label-sm h-forms-sm max-h-forms-sm rounded-control-lg px-7 border-dynamic-danger-strong-default"
+  data-danger="true"
+  data-placeholder=""
+  data-state="closed"
+  dir="ltr"
+  role="combobox"
+  type="button"
+>
+  <div
+    class="truncate"
+  >
+    <span
+      style="pointer-events: none;"
+    >
+      Select country
+    </span>
+  </div>
+  <svg
+    aria-hidden="true"
+    class="text-dynamic-secondary-default data-[disabled=true]:text-dynamic-secondary-disabled size-9 shrink-0 -mr-3 ml-5"
+    fill="none"
+    height="1em"
+    viewBox="0 0 14 14"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`Select Snapshots > Size: sm > matches snapshot for border sm with hideArrow 1`] = `
+<button
+  aria-autocomplete="none"
+  aria-controls="radix-_r_86_"
+  aria-expanded="false"
+  class="text-static-strong relative flex w-64 items-center justify-between overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled bg-static-highlight-base border-dynamic-secondary-default shadow-forms-base border hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-visible:not-active:border-dynamic-primary-strong-default focus-visible:not-active:shadow-forms-active typography-label-sm h-forms-sm max-h-forms-sm rounded-control-lg px-7"
+  data-danger="false"
+  data-placeholder=""
+  data-state="closed"
+  dir="ltr"
+  role="combobox"
+  type="button"
+>
+  <div
+    class="truncate"
+  >
+    <span
+      style="pointer-events: none;"
+    >
+      Select country
+    </span>
+  </div>
+</button>
+`;
+
+exports[`Select Snapshots > Size: sm > matches snapshot for border sm with value 1`] = `
+<button
+  aria-autocomplete="none"
+  aria-controls="radix-_r_7e_"
+  aria-expanded="false"
+  class="text-static-strong relative flex w-64 items-center justify-between overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled bg-static-highlight-base border-dynamic-secondary-default shadow-forms-base border hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-visible:not-active:border-dynamic-primary-strong-default focus-visible:not-active:shadow-forms-active typography-label-sm h-forms-sm max-h-forms-sm rounded-control-lg px-7"
+  data-danger="false"
+  data-state="closed"
+  dir="ltr"
+  role="combobox"
+  type="button"
+>
+  <div
+    class="truncate"
+  >
+    <span
+      class="min-w-0 flex-1"
+    >
+      Poland
+    </span>
+  </div>
+  <svg
+    aria-hidden="true"
+    class="text-dynamic-secondary-default data-[disabled=true]:text-dynamic-secondary-disabled size-9 shrink-0 -mr-3 ml-5"
+    fill="none"
+    height="1em"
+    viewBox="0 0 14 14"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`Select Snapshots > Size: sm > matches snapshot for ghost sm 1`] = `
+<button
+  aria-autocomplete="none"
+  aria-controls="radix-_r_8c_"
+  aria-expanded="false"
+  class="text-static-strong relative flex w-64 items-center justify-between overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled border border-transparent bg-transparent hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-visible:not-active:border-dynamic-primary-strong-default focus-visible:not-active:shadow-forms-active typography-label-sm h-forms-sm max-h-forms-sm rounded-control-lg px-7"
+  data-danger="false"
+  data-placeholder=""
+  data-state="closed"
+  dir="ltr"
+  role="combobox"
+  type="button"
+>
+  <div
+    class="truncate"
+  >
+    <span
+      style="pointer-events: none;"
+    >
+      Select country
+    </span>
+  </div>
+  <svg
+    aria-hidden="true"
+    class="text-dynamic-secondary-default data-[disabled=true]:text-dynamic-secondary-disabled size-9 shrink-0 -mr-3 ml-5"
+    fill="none"
+    height="1em"
+    viewBox="0 0 14 14"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`Select Snapshots > Size: sm > matches snapshot for ghost sm disabled 1`] = `
+<button
+  aria-autocomplete="none"
+  aria-controls="radix-_r_8o_"
+  aria-expanded="false"
+  class="text-static-strong relative flex w-64 items-center justify-between overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled border border-transparent bg-transparent hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-visible:not-active:border-dynamic-primary-strong-default focus-visible:not-active:shadow-forms-active typography-label-sm h-forms-sm max-h-forms-sm rounded-control-lg px-7"
+  data-danger="false"
+  data-disabled="true"
+  data-placeholder=""
+  data-state="closed"
+  dir="ltr"
+  disabled=""
+  role="combobox"
+  type="button"
+>
+  <div
+    class="truncate"
+  >
+    <span
+      style="pointer-events: none;"
+    >
+      Select country
+    </span>
+  </div>
+  <svg
+    aria-hidden="true"
+    class="text-dynamic-secondary-default data-[disabled=true]:text-dynamic-secondary-disabled size-9 shrink-0 -mr-3 ml-5"
+    data-disabled="true"
+    fill="none"
+    height="1em"
+    viewBox="0 0 14 14"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`Select Snapshots > Size: sm > matches snapshot for ghost sm with clearable 1`] = `
+<button
+  aria-autocomplete="none"
+  aria-controls="radix-_r_94_"
+  aria-expanded="false"
+  class="text-static-strong relative flex w-64 items-center justify-between overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled border border-transparent bg-transparent hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-visible:not-active:border-dynamic-primary-strong-default focus-visible:not-active:shadow-forms-active typography-label-sm h-forms-sm max-h-forms-sm rounded-control-lg px-7"
+  data-danger="false"
+  data-state="closed"
+  dir="ltr"
+  role="combobox"
+  type="button"
+>
+  <div
+    class="truncate"
+  >
+    <span
+      class="min-w-0 flex-1 pl-5"
+    >
+      Poland
+    </span>
+  </div>
+  <button
+    aria-label="Clear selection"
+    class="transition-colors transition-border duration-75 box-content inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-7 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none absolute top-1/2 -translate-y-1/2 rounded-full p-0 size-11 right-13"
+    type="button"
+  >
+    <svg
+      class="shrink-0 p-0 size-9"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+        fill="currentColor"
+      />
+    </svg>
+  </button>
+  <svg
+    aria-hidden="true"
+    class="text-dynamic-secondary-default data-[disabled=true]:text-dynamic-secondary-disabled size-9 shrink-0 -mr-3 ml-5"
+    fill="none"
+    height="1em"
+    viewBox="0 0 14 14"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`Select Snapshots > Size: sm > matches snapshot for ghost sm with danger variant 1`] = `
+<button
+  aria-autocomplete="none"
+  aria-controls="radix-_r_8u_"
+  aria-expanded="false"
+  class="text-static-strong relative flex w-64 items-center justify-between overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled border border-transparent bg-transparent hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-danger-strong-hover active:not-data-[disabled=true]:border-dynamic-danger-strong-pressed focus-visible:not-active:border-dynamic-danger-strong-default focus-visible:not-active:shadow-forms-active-danger typography-label-sm h-forms-sm max-h-forms-sm rounded-control-lg px-7 not-data-[disabled=true]:border-dynamic-danger-strong-default"
+  data-danger="true"
+  data-placeholder=""
+  data-state="closed"
+  dir="ltr"
+  role="combobox"
+  type="button"
+>
+  <div
+    class="truncate"
+  >
+    <span
+      style="pointer-events: none;"
+    >
+      Select country
+    </span>
+  </div>
+  <svg
+    aria-hidden="true"
+    class="text-dynamic-secondary-default data-[disabled=true]:text-dynamic-secondary-disabled size-9 shrink-0 -mr-3 ml-5"
+    fill="none"
+    height="1em"
+    viewBox="0 0 14 14"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`Select Snapshots > Size: sm > matches snapshot for ghost sm with hideArrow 1`] = `
+<button
+  aria-autocomplete="none"
+  aria-controls="radix-_r_9a_"
+  aria-expanded="false"
+  class="text-static-strong relative flex w-64 items-center justify-between overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled border border-transparent bg-transparent hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-visible:not-active:border-dynamic-primary-strong-default focus-visible:not-active:shadow-forms-active typography-label-sm h-forms-sm max-h-forms-sm rounded-control-lg px-7"
+  data-danger="false"
+  data-placeholder=""
+  data-state="closed"
+  dir="ltr"
+  role="combobox"
+  type="button"
+>
+  <div
+    class="truncate"
+  >
+    <span
+      style="pointer-events: none;"
+    >
+      Select country
+    </span>
+  </div>
+</button>
+`;
+
+exports[`Select Snapshots > Size: sm > matches snapshot for ghost sm with value 1`] = `
+<button
+  aria-autocomplete="none"
+  aria-controls="radix-_r_8i_"
+  aria-expanded="false"
+  class="text-static-strong relative flex w-64 items-center justify-between overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled border border-transparent bg-transparent hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-visible:not-active:border-dynamic-primary-strong-default focus-visible:not-active:shadow-forms-active typography-label-sm h-forms-sm max-h-forms-sm rounded-control-lg px-7"
+  data-danger="false"
+  data-state="closed"
+  dir="ltr"
+  role="combobox"
+  type="button"
+>
+  <div
+    class="truncate"
+  >
+    <span
+      class="min-w-0 flex-1"
+    >
+      Poland
+    </span>
+  </div>
+  <svg
+    aria-hidden="true"
+    class="text-dynamic-secondary-default data-[disabled=true]:text-dynamic-secondary-disabled size-9 shrink-0 -mr-3 ml-5"
+    fill="none"
+    height="1em"
+    viewBox="0 0 14 14"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`Select Snapshots > Sub-components snapshots > matches snapshot with Select.Group and Select.Label 1`] = `
+<button
+  aria-autocomplete="none"
+  aria-controls="radix-_r_e7_"
+  aria-expanded="false"
+  class="text-static-strong relative flex w-64 items-center justify-between overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled bg-static-highlight-base border-dynamic-secondary-default shadow-forms-base border hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-visible:not-active:border-dynamic-primary-strong-default focus-visible:not-active:shadow-forms-active typography-label-sm h-forms-md max-h-forms-md rounded-control-lg px-9"
+  data-danger="false"
+  data-placeholder=""
+  data-state="closed"
+  dir="ltr"
+  role="combobox"
+  type="button"
+>
+  <span
+    style="pointer-events: none;"
+  >
+    Select option
+  </span>
+  <svg
+    aria-hidden="true"
+    class="text-dynamic-secondary-default data-[disabled=true]:text-dynamic-secondary-disabled size-9 shrink-0 -mr-4 ml-6"
+    fill="none"
+    height="1em"
+    viewBox="0 0 14 14"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`Select Snapshots > Sub-components snapshots > matches snapshot with Select.Root and Select.Trigger 1`] = `
+<button
+  aria-autocomplete="none"
+  aria-controls="radix-_r_e6_"
+  aria-expanded="false"
+  class="text-static-strong relative flex w-64 items-center justify-between overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled bg-static-highlight-base border-dynamic-secondary-default shadow-forms-base border hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-visible:not-active:border-dynamic-primary-strong-default focus-visible:not-active:shadow-forms-active typography-label-sm h-forms-md max-h-forms-md rounded-control-lg px-9"
+  data-danger="false"
+  data-placeholder=""
+  data-state="closed"
+  dir="ltr"
+  role="combobox"
+  type="button"
+>
+  <span
+    style="pointer-events: none;"
+  >
+    Select option
+  </span>
+  <svg
+    aria-hidden="true"
+    class="text-dynamic-secondary-default data-[disabled=true]:text-dynamic-secondary-disabled size-9 shrink-0 -mr-4 ml-6"
+    fill="none"
+    height="1em"
+    viewBox="0 0 14 14"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`Select Snapshots > Sub-components snapshots > matches snapshot with Select.Separator 1`] = `
+<button
+  aria-autocomplete="none"
+  aria-controls="radix-_r_ea_"
+  aria-expanded="false"
+  class="text-static-strong relative flex w-64 items-center justify-between overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled bg-static-highlight-base border-dynamic-secondary-default shadow-forms-base border hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-visible:not-active:border-dynamic-primary-strong-default focus-visible:not-active:shadow-forms-active typography-label-sm h-forms-md max-h-forms-md rounded-control-lg px-9"
+  data-danger="false"
+  data-placeholder=""
+  data-state="closed"
+  dir="ltr"
+  role="combobox"
+  type="button"
+>
+  <span
+    style="pointer-events: none;"
+  >
+    Select option
+  </span>
+  <svg
+    aria-hidden="true"
+    class="text-dynamic-secondary-default data-[disabled=true]:text-dynamic-secondary-disabled size-9 shrink-0 -mr-4 ml-6"
+    fill="none"
+    height="1em"
+    viewBox="0 0 14 14"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`Select Snapshots > With prefix options > matches snapshot with prefix option selected 1`] = `
+<button
+  aria-autocomplete="none"
+  aria-controls="radix-_r_e3_"
+  aria-expanded="false"
+  class="text-static-strong relative flex w-64 items-center justify-between overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled bg-static-highlight-base border-dynamic-secondary-default shadow-forms-base border hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-visible:not-active:border-dynamic-primary-strong-default focus-visible:not-active:shadow-forms-active typography-label-sm h-forms-md max-h-forms-md rounded-control-lg px-9"
+  data-danger="false"
+  data-state="closed"
+  dir="ltr"
+  role="combobox"
+  type="button"
+>
+  <div
+    class="flex h-full items-center"
+  >
+    <div
+      class="text-static-subtle border-static-base data-[disabled=true]:border-static-base flex h-full shrink-0 items-center justify-center border-r data-[disabled=true]:opacity-50 mr-7 -ml-8 px-5"
+    >
+      <svg
+        class="text-dynamic-secondary-default size-8"
+        fill="none"
+        height="1em"
+        viewBox="0 0 14 14"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <g
+          clip-path="url(#calendar_svg__a)"
+        >
+          <path
+            d="M11.667 1.75h-.584v-.583A.585.585 0 0 0 10.5.583a.585.585 0 0 0-.583.584v.583H4.083v-.583A.585.585 0 0 0 3.5.583a.585.585 0 0 0-.583.584v.583h-.584a1.17 1.17 0 0 0-1.166 1.167v9.333a1.17 1.17 0 0 0 1.166 1.167h9.334a1.17 1.17 0 0 0 1.166-1.167V2.917a1.17 1.17 0 0 0-1.166-1.167m-.584 10.5H2.917a.585.585 0 0 1-.584-.583v-7h9.334v7c0 .32-.263.583-.584.583"
+            fill="currentColor"
+          />
+        </g>
+        <defs>
+          <clippath
+            id="calendar_svg__a"
+          >
+            <path
+              d="M0 0h14v14H0z"
+              fill="#fff"
+            />
+          </clippath>
+        </defs>
+      </svg>
+    </div>
+    <span
+      class="min-w-0 flex-1"
+    >
+      Calendar Events
+    </span>
+  </div>
+  <svg
+    aria-hidden="true"
+    class="text-dynamic-secondary-default data-[disabled=true]:text-dynamic-secondary-disabled size-9 shrink-0 -mr-4 ml-6"
+    fill="none"
+    height="1em"
+    viewBox="0 0 14 14"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`Select Snapshots > With prefix options > matches snapshot with prefix options 1`] = `
+<button
+  aria-autocomplete="none"
+  aria-controls="radix-_r_e0_"
+  aria-expanded="false"
+  class="text-static-strong relative flex w-64 items-center justify-between overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled bg-static-highlight-base border-dynamic-secondary-default shadow-forms-base border hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-visible:not-active:border-dynamic-primary-strong-default focus-visible:not-active:shadow-forms-active typography-label-sm h-forms-md max-h-forms-md rounded-control-lg px-9"
+  data-danger="false"
+  data-placeholder=""
+  data-state="closed"
+  dir="ltr"
+  role="combobox"
+  type="button"
+>
+  <div
+    class="truncate"
+  >
+    <span
+      style="pointer-events: none;"
+    >
+      Select option
+    </span>
+  </div>
+  <svg
+    aria-hidden="true"
+    class="text-dynamic-secondary-default data-[disabled=true]:text-dynamic-secondary-disabled size-9 shrink-0 -mr-4 ml-6"
+    fill="none"
+    height="1em"
+    viewBox="0 0 14 14"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;

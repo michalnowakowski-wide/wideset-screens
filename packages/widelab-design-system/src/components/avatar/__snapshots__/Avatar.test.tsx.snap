@@ -1,0 +1,306 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Avatar > should match snapshot for avatar in grid layout 1`] = `
+<div>
+  <div
+    class="max-w-24"
+  >
+    <div
+      class="w-full is-group group flex flex-wrap gap-3 space-x-0"
+    >
+      <span
+        class="relative"
+      >
+        <span
+          class="bg-static-background text-static-base relative box-content inline-flex shrink-0 items-center justify-center border-white object-cover group-[.is-group]:border-2 typography-label-sm h-14 w-14 [--mask-edge:0px] [--mask-position:6px] [--mask-radius:6px] rounded-full"
+        >
+          DS
+        </span>
+      </span>
+      <span
+        class="relative"
+      >
+        <span
+          class="bg-static-background text-static-base relative box-content inline-flex shrink-0 items-center justify-center border-white object-cover group-[.is-group]:border-2 typography-label-sm h-14 w-14 [--mask-edge:0px] [--mask-position:6px] [--mask-radius:6px] rounded-full"
+        >
+          DS
+        </span>
+      </span>
+      <span
+        class="relative"
+      >
+        <span
+          class="bg-static-background text-static-base relative box-content inline-flex shrink-0 items-center justify-center border-white object-cover group-[.is-group]:border-2 typography-label-sm h-14 w-14 [--mask-edge:0px] [--mask-position:6px] [--mask-radius:6px] rounded-full"
+        >
+          DS
+        </span>
+      </span>
+      <span
+        class="relative"
+      >
+        <span
+          class="bg-static-background text-static-base relative box-content inline-flex shrink-0 items-center justify-center border-white object-cover group-[.is-group]:border-2 typography-label-sm h-14 w-14 [--mask-edge:0px] [--mask-position:6px] [--mask-radius:6px] rounded-full"
+        >
+          DS
+        </span>
+      </span>
+      <span
+        class="relative"
+      >
+        <span
+          class="bg-static-background text-static-base relative box-content inline-flex shrink-0 items-center justify-center border-white object-cover group-[.is-group]:border-2 typography-label-sm h-14 w-14 [--mask-edge:0px] [--mask-position:6px] [--mask-radius:6px] rounded-full"
+        >
+          DS
+        </span>
+      </span>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Avatar > should match snapshot for avatar in group 1`] = `
+<div>
+  <div
+    class="w-full is-group group -space-x-3 flex flex-nowrap items-center whitespace-nowrap"
+  >
+    <span
+      class="relative"
+    >
+      <span
+        class="bg-static-background text-static-base relative box-content inline-flex shrink-0 items-center justify-center border-white object-cover group-[.is-group]:border-2 typography-label-sm h-14 w-14 [--mask-edge:0px] [--mask-position:6px] [--mask-radius:6px] rounded-full"
+      >
+        WD
+      </span>
+    </span>
+    <span
+      class="relative"
+    >
+      <span
+        class="bg-static-background text-static-base relative box-content inline-flex shrink-0 items-center justify-center border-white object-cover group-[.is-group]:border-2 typography-label-sm h-14 w-14 [--mask-edge:0px] [--mask-position:6px] [--mask-radius:6px] rounded-full"
+      >
+        WD1
+      </span>
+    </span>
+    <span
+      class="relative"
+    >
+      <span
+        class="bg-static-background text-static-base relative box-content inline-flex shrink-0 items-center justify-center border-white object-cover group-[.is-group]:border-2 typography-label-sm h-14 w-14 [--mask-edge:0px] [--mask-position:6px] [--mask-radius:6px] rounded-full"
+      >
+        WD2
+      </span>
+    </span>
+  </div>
+</div>
+`;
+
+exports[`Avatar > should match snapshot for avatar with Icon 1`] = `
+<div>
+  <span
+    class="relative"
+  >
+    <div
+      aria-label="Default User Icon"
+      class="bg-static-background text-static-base relative box-content inline-flex shrink-0 items-center justify-center border-white object-cover group-[.is-group]:border-2 typography-label-sm h-14 w-14 [--mask-edge:0px] [--mask-position:6px] [--mask-radius:6px] rounded-full"
+      role="img"
+    >
+      <svg
+        fill="none"
+        height="1em"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <mask
+          height="24"
+          id="bug_report_svg__a"
+          maskUnits="userSpaceOnUse"
+          style="mask-type: alpha;"
+          width="24"
+          x="0"
+          y="0"
+        >
+          <path
+            d="M0 0h24v24H0z"
+            fill="currentColor"
+          />
+        </mask>
+        <g
+          mask="url(#bug_report_svg__a)"
+        >
+          <path
+            d="M12 21a5.93 5.93 0 0 1-3.012-.8A5.84 5.84 0 0 1 6.8 18H4.975a.93.93 0 0 1-.7-.288A1 1 0 0 1 4 17q0-.424.287-.712A.97.97 0 0 1 5 16h1.1a8 8 0 0 1-.087-1A40 40 0 0 1 6 14H4.975a.93.93 0 0 1-.7-.287A1 1 0 0 1 4 13q0-.424.287-.713A.97.97 0 0 1 5 12h1q0-.5.013-1a8 8 0 0 1 .087-1H4.975a.93.93 0 0 1-.7-.287A1 1 0 0 1 4 9q0-.424.287-.713A.97.97 0 0 1 5 8h1.8a8 8 0 0 1 .788-1.075q.437-.5 1.012-.875l-.925-.95a.97.97 0 0 1-.263-.712A.98.98 0 0 1 7.7 3.7a.95.95 0 0 1 .7-.275q.425 0 .7.275l1.45 1.45a4.63 4.63 0 0 1 2.85 0l1.5-1.475q.3-.274.713-.262a.98.98 0 0 1 .687.287.95.95 0 0 1 .275.7.95.95 0 0 1-.275.7l-.95.95A5.8 5.8 0 0 1 17.2 8h1.825q.425 0 .7.287Q20 8.576 20 9q0 .424-.288.713A.97.97 0 0 1 19 10h-1.1q.075.5.088 1T18 12h1.025q.425 0 .7.287.275.288.275.713 0 .424-.288.713A.97.97 0 0 1 19 14h-1q0 .5-.012 1a8 8 0 0 1-.088 1h1.125q.425 0 .7.288.275.287.275.712 0 .424-.288.712A.97.97 0 0 1 19 18h-1.8a5.84 5.84 0 0 1-2.187 2.2Q13.625 21 12 21m0-2q1.65 0 2.825-1.175T16 15v-4q0-1.65-1.175-2.825T12 7 9.175 8.175 8 11v4q0 1.65 1.175 2.825T12 19m-1-3h2.025a.93.93 0 0 0 .7-.287A1 1 0 0 0 14 15a.97.97 0 0 0-.287-.713A.97.97 0 0 0 13 14h-2.025a.93.93 0 0 0-.7.287A1 1 0 0 0 10 15q0 .424.287.713.288.287.713.287m0-4h2.025a.93.93 0 0 0 .7-.287A1 1 0 0 0 14 11a.97.97 0 0 0-.287-.713A.97.97 0 0 0 13 10h-2.025a.93.93 0 0 0-.7.287A1 1 0 0 0 10 11q0 .424.287.713.288.287.713.287"
+            fill="currentColor"
+          />
+        </g>
+      </svg>
+    </div>
+  </span>
+</div>
+`;
+
+exports[`Avatar > should match snapshot for avatar with status 1`] = `
+<div>
+  <div
+    class="w-full is-group group -space-x-3 flex flex-nowrap items-center whitespace-nowrap"
+  >
+    <span
+      class="relative"
+    >
+      <div
+        aria-label="Default User Icon"
+        class="bg-static-background text-static-base relative box-content inline-flex shrink-0 items-center justify-center border-white object-cover group-[.is-group]:border-2 typography-caption-sm h-11 w-11 [--mask-edge:0px] [--mask-position:5px] [--mask-radius:4px] rounded-full mask-[radial-gradient(circle_at_calc(100%-var(--mask-position))_calc(100%-var(--mask-position)),transparent_var(--mask-radius),black_var(--mask-edge))] [-webkit-mask-image:radial-gradient(circle_at_calc(100%-var(--mask-position))_calc(100%-var(--mask-position)),transparent_var(--mask-radius),black_var(--mask-edge))]"
+        role="img"
+      >
+        <svg
+          class="fill-static-base"
+          fill="none"
+          height="1em"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4m0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4"
+            fill="currentColor"
+          />
+        </svg>
+      </div>
+      <div
+        class="absolute right-2 bottom-2 rounded-full size-4 bg-semantic-inverse-positive"
+      >
+        <span
+          class="sr-only"
+        >
+          online
+        </span>
+      </div>
+    </span>
+    <span
+      class="relative"
+    >
+      <div
+        aria-label="Default User Icon"
+        class="bg-static-background text-static-base relative box-content inline-flex shrink-0 items-center justify-center border-white object-cover group-[.is-group]:border-2 typography-caption-sm h-11 w-11 [--mask-edge:0px] [--mask-position:5px] [--mask-radius:4px] rounded-full mask-[radial-gradient(circle_at_calc(100%-var(--mask-position))_calc(100%-var(--mask-position)),transparent_var(--mask-radius),black_var(--mask-edge))] [-webkit-mask-image:radial-gradient(circle_at_calc(100%-var(--mask-position))_calc(100%-var(--mask-position)),transparent_var(--mask-radius),black_var(--mask-edge))]"
+        role="img"
+      >
+        <svg
+          class="fill-static-base"
+          fill="none"
+          height="1em"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4m0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4"
+            fill="currentColor"
+          />
+        </svg>
+      </div>
+      <div
+        class="absolute right-2 bottom-2 rounded-full size-4 bg-semantic-inverse-negative"
+      >
+        <span
+          class="sr-only"
+        >
+          offline
+        </span>
+      </div>
+    </span>
+    <span
+      class="relative"
+    >
+      <div
+        aria-label="Default User Icon"
+        class="bg-static-background text-static-base relative box-content inline-flex shrink-0 items-center justify-center border-white object-cover group-[.is-group]:border-2 typography-caption-sm h-11 w-11 [--mask-edge:0px] [--mask-position:5px] [--mask-radius:4px] rounded-full mask-[radial-gradient(circle_at_calc(100%-var(--mask-position))_calc(100%-var(--mask-position)),transparent_var(--mask-radius),black_var(--mask-edge))] [-webkit-mask-image:radial-gradient(circle_at_calc(100%-var(--mask-position))_calc(100%-var(--mask-position)),transparent_var(--mask-radius),black_var(--mask-edge))]"
+        role="img"
+      >
+        <svg
+          class="fill-static-base"
+          fill="none"
+          height="1em"
+          viewBox="0 0 24 24"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4m0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4"
+            fill="currentColor"
+          />
+        </svg>
+      </div>
+      <div
+        class="absolute right-2 bottom-2 rounded-full size-4 bg-semantic-inverse-notice"
+      >
+        <span
+          class="sr-only"
+        >
+          unavailable
+        </span>
+      </div>
+    </span>
+  </div>
+</div>
+`;
+
+exports[`Avatar > should match snapshot for collapsed avatar in group 1`] = `
+<div>
+  <div
+    class="w-full is-group group -space-x-3 flex flex-nowrap items-center whitespace-nowrap"
+  >
+    <span
+      class="relative"
+    >
+      <span
+        class="bg-static-background text-static-base relative box-content inline-flex shrink-0 items-center justify-center border-white object-cover group-[.is-group]:border-2 typography-label-sm h-14 w-14 [--mask-edge:0px] [--mask-position:6px] [--mask-radius:6px] rounded-full"
+      >
+        WD
+      </span>
+    </span>
+    <span
+      class="relative"
+    >
+      <span
+        class="bg-static-background text-static-base relative box-content inline-flex shrink-0 items-center justify-center border-white object-cover group-[.is-group]:border-2 typography-label-sm h-14 w-14 [--mask-edge:0px] [--mask-position:6px] [--mask-radius:6px] rounded-full"
+      >
+        WD1
+      </span>
+    </span>
+    <button
+      class="hover:opacity-70 pointer-events-none bg-static-background text-static-base relative box-content inline-flex shrink-0 items-center justify-center border-white object-cover group-[.is-group]:border-2 typography-label-sm h-14 w-14 [--mask-edge:0px] [--mask-position:6px] [--mask-radius:6px] rounded-full"
+      type="button"
+    >
+      +1
+    </button>
+  </div>
+</div>
+`;
+
+exports[`Avatar > should match snapshot for default avatar 1`] = `
+<div>
+  <span
+    class="relative"
+  >
+    <span
+      class="bg-static-background text-static-base relative box-content inline-flex shrink-0 items-center justify-center border-white object-cover group-[.is-group]:border-2 typography-label-sm h-14 w-14 [--mask-edge:0px] [--mask-position:6px] [--mask-radius:6px] rounded-full"
+    >
+      WD
+    </span>
+  </span>
+</div>
+`;
+
+exports[`Avatar > should match snapshot for square avatar 1`] = `
+<div>
+  <span
+    class="relative"
+  >
+    <span
+      class="bg-static-background text-static-base relative box-content inline-flex shrink-0 items-center justify-center border-white object-cover group-[.is-group]:border-2 typography-label-sm h-14 w-14 [--mask-edge:0px] [--mask-position:6px] [--mask-radius:6px] rounded-control-medium"
+    >
+      WD
+    </span>
+  </span>
+</div>
+`;

@@ -1,0 +1,2163 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Calendar > should match snapshot for days view 1`] = `
+<div>
+  <div
+    class="relative inline-block"
+  >
+    <div
+      class="rdp-root w-fit p-2"
+      data-mode="single"
+    >
+      <div
+        class="flex flex-row space-x-4 space-y-0"
+      >
+        <nav
+          aria-label="Navigation bar"
+          class="rdp-nav"
+        >
+          <button
+            aria-label="Go to the Previous Month"
+            class="rdp-button_previous"
+            type="button"
+          >
+            <svg
+              class="hidden"
+              height="24"
+              viewBox="0 0 24 24"
+              width="24"
+            >
+              <polygon
+                points="16 18.112 9.81111111 12 16 5.87733333 14.0888889 4 6 12 14.0888889 20"
+              />
+            </svg>
+          </button>
+          <button
+            aria-label="Go to the Next Month"
+            class="rdp-button_next"
+            type="button"
+          >
+            <svg
+              class="hidden"
+              height="24"
+              viewBox="0 0 24 24"
+              width="24"
+            >
+              <polygon
+                points="8 18.112 14.18888889 12 8 5.87733333 9.91111111 4 18 12 9.91111111 20"
+              />
+            </svg>
+          </button>
+        </nav>
+        <div
+          class="rdp-month"
+        >
+          <div
+            class="flex h-18 items-center gap-2"
+          >
+            <button
+              aria-label="Previous year"
+              class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default px-0 typography-label-strong-sm gap-7 rounded-control-lg h-forms-md w-forms-md bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none"
+              type="button"
+            >
+              <svg
+                class="shrink-0 h-11 w-11"
+                fill="none"
+                height="1em"
+                viewBox="0 0 16 16"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M11.267 11.533 8.2 8.467a.6.6 0 0 1-.141-.217.7.7 0 0 1-.042-.25q0-.133.042-.25a.6.6 0 0 1 .141-.217l3.067-3.066a.65.65 0 0 1 .458-.192.62.62 0 0 1 .475.192.63.63 0 0 1 .183.466.63.63 0 0 1-.183.467L9.617 8l2.583 2.6a.65.65 0 0 1 .191.458.62.62 0 0 1-.191.475.63.63 0 0 1-.467.184.63.63 0 0 1-.466-.184m-4.4 0L3.8 8.467a.6.6 0 0 1-.141-.217.7.7 0 0 1-.042-.25q0-.133.042-.25a.6.6 0 0 1 .141-.217l3.067-3.066a.65.65 0 0 1 .458-.192.62.62 0 0 1 .475.192.63.63 0 0 1 .183.466.63.63 0 0 1-.183.467L5.217 8 7.8 10.6a.65.65 0 0 1 .192.458.62.62 0 0 1-.192.475.63.63 0 0 1-.467.184.63.63 0 0 1-.466-.184"
+                  fill="currentColor"
+                />
+              </svg>
+            </button>
+            <button
+              aria-label="Previous month"
+              class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default px-0 typography-label-strong-sm gap-7 rounded-control-lg h-forms-md w-forms-md bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none"
+              type="button"
+            >
+              <svg
+                class="shrink-0 h-11 w-11"
+                fill="none"
+                height="1em"
+                viewBox="0 0 16 16"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M8.867 11.534 5.8 8.467a.6.6 0 0 1-.141-.217.7.7 0 0 1-.042-.25q0-.133.042-.25a.6.6 0 0 1 .141-.217l3.067-3.066a.63.63 0 0 1 .466-.184q.285 0 .467.184a.63.63 0 0 1 .183.466.63.63 0 0 1-.183.467L7.2 8l2.6 2.6a.63.63 0 0 1 .183.467.63.63 0 0 1-.183.466.63.63 0 0 1-.467.184.63.63 0 0 1-.466-.184"
+                  fill="currentColor"
+                />
+              </svg>
+            </button>
+            <div
+              class="flex grow items-center justify-center gap-1"
+            >
+              <button
+                aria-label="Select month"
+                class="w-fit transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm py-4 gap-6 rounded-control-lg px-6 bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none"
+                data-dropdown-trigger="true"
+                type="button"
+              >
+                Jan
+              </button>
+              <button
+                aria-label="Select year"
+                class="w-fit transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm py-4 gap-6 rounded-control-lg px-6 bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none"
+                data-dropdown-trigger="true"
+                type="button"
+              >
+                2025
+              </button>
+            </div>
+            <button
+              aria-label="Next month"
+              class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default px-0 typography-label-strong-sm gap-7 rounded-control-lg h-forms-md w-forms-md bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none"
+              type="button"
+            >
+              <svg
+                class="shrink-0 h-11 w-11"
+                fill="none"
+                height="1em"
+                viewBox="0 0 16 16"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M5.8 11.534a.63.63 0 0 1-.183-.467q0-.285.183-.467L8.4 8 5.8 5.4a.63.63 0 0 1-.183-.467q0-.282.183-.466a.63.63 0 0 1 .467-.184q.283 0 .466.184L9.8 7.533a.6.6 0 0 1 .142.217.7.7 0 0 1 .041.25.7.7 0 0 1-.041.25.6.6 0 0 1-.142.217l-3.067 3.066a.63.63 0 0 1-.466.184.63.63 0 0 1-.467-.184"
+                  fill="currentColor"
+                />
+              </svg>
+            </button>
+            <button
+              aria-label="Next year"
+              class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default px-0 typography-label-strong-sm gap-7 rounded-control-lg h-forms-md w-forms-md bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none"
+              type="button"
+            >
+              <svg
+                class="shrink-0 h-11 w-11"
+                fill="none"
+                height="1em"
+                viewBox="0 0 16 16"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M3.8 11.533a.63.63 0 0 1-.183-.466q0-.284.183-.467L6.383 8 3.8 5.4a.65.65 0 0 1-.191-.459.62.62 0 0 1 .191-.474.63.63 0 0 1 .467-.184q.283 0 .466.184L7.8 7.533a.6.6 0 0 1 .142.217.7.7 0 0 1 .041.25.7.7 0 0 1-.041.25.6.6 0 0 1-.142.217l-3.067 3.066a.65.65 0 0 1-.458.192.62.62 0 0 1-.475-.192m4.4 0a.63.63 0 0 1-.183-.466q0-.284.183-.467L10.783 8 8.2 5.4a.65.65 0 0 1-.192-.459.62.62 0 0 1 .192-.474.63.63 0 0 1 .467-.184q.283 0 .466.184L12.2 7.533a.6.6 0 0 1 .141.217.7.7 0 0 1 .042.25.7.7 0 0 1-.042.25.6.6 0 0 1-.141.217l-3.067 3.066a.65.65 0 0 1-.458.192.62.62 0 0 1-.475-.192"
+                  fill="currentColor"
+                />
+              </svg>
+            </button>
+          </div>
+          <table
+            aria-label="January 2025"
+            aria-multiselectable="false"
+            class="w-full border-collapse space-y-1"
+            role="grid"
+          >
+            <thead
+              aria-hidden="true"
+            >
+              <tr
+                class="h-14"
+              >
+                <th
+                  aria-label="Sunday"
+                  class="typography-caption-md text-static-subtle text-center w-10 h-8 p-0"
+                  scope="col"
+                >
+                  Su
+                </th>
+                <th
+                  aria-label="Monday"
+                  class="typography-caption-md text-static-subtle text-center w-10 h-8 p-0"
+                  scope="col"
+                >
+                  Mo
+                </th>
+                <th
+                  aria-label="Tuesday"
+                  class="typography-caption-md text-static-subtle text-center w-10 h-8 p-0"
+                  scope="col"
+                >
+                  Tu
+                </th>
+                <th
+                  aria-label="Wednesday"
+                  class="typography-caption-md text-static-subtle text-center w-10 h-8 p-0"
+                  scope="col"
+                >
+                  We
+                </th>
+                <th
+                  aria-label="Thursday"
+                  class="typography-caption-md text-static-subtle text-center w-10 h-8 p-0"
+                  scope="col"
+                >
+                  Th
+                </th>
+                <th
+                  aria-label="Friday"
+                  class="typography-caption-md text-static-subtle text-center w-10 h-8 p-0"
+                  scope="col"
+                >
+                  Fr
+                </th>
+                <th
+                  aria-label="Saturday"
+                  class="typography-caption-md text-static-subtle text-center w-10 h-8 p-0"
+                  scope="col"
+                >
+                  Sa
+                </th>
+              </tr>
+            </thead>
+            <tbody
+              class="rdp-weeks"
+            >
+              <tr
+                class="rdp-week"
+              >
+                <td
+                  class="h-16 w-16 p-0 text-center [visibility:hidden!important] rdp-outside"
+                  data-day="2024-12-29"
+                  data-hidden="true"
+                  data-month="2024-12"
+                  data-outside="true"
+                  role="gridcell"
+                />
+                <td
+                  class="h-16 w-16 p-0 text-center [visibility:hidden!important] rdp-outside"
+                  data-day="2024-12-30"
+                  data-hidden="true"
+                  data-month="2024-12"
+                  data-outside="true"
+                  role="gridcell"
+                />
+                <td
+                  class="h-16 w-16 p-0 text-center [visibility:hidden!important] rdp-outside"
+                  data-day="2024-12-31"
+                  data-hidden="true"
+                  data-month="2024-12"
+                  data-outside="true"
+                  role="gridcell"
+                />
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-01"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Wednesday, January 1st, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="0"
+                    type="button"
+                  >
+                    1
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-02"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Thursday, January 2nd, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    2
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-03"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Friday, January 3rd, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    3
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-04"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Saturday, January 4th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    4
+                  </button>
+                </td>
+              </tr>
+              <tr
+                class="rdp-week"
+              >
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-05"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Sunday, January 5th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    5
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-06"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Monday, January 6th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    6
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-07"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Tuesday, January 7th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    7
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-08"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Wednesday, January 8th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    8
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-09"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Thursday, January 9th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    9
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-10"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Friday, January 10th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    10
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-11"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Saturday, January 11th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    11
+                  </button>
+                </td>
+              </tr>
+              <tr
+                class="rdp-week"
+              >
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-12"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Sunday, January 12th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    12
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-13"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Monday, January 13th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    13
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-14"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Tuesday, January 14th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    14
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-15"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Wednesday, January 15th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    15
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-16"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Thursday, January 16th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    16
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-17"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Friday, January 17th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    17
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-18"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Saturday, January 18th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    18
+                  </button>
+                </td>
+              </tr>
+              <tr
+                class="rdp-week"
+              >
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-19"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Sunday, January 19th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    19
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-20"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Monday, January 20th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    20
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-21"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Tuesday, January 21st, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    21
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-22"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Wednesday, January 22nd, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    22
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-23"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Thursday, January 23rd, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    23
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-24"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Friday, January 24th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    24
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-25"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Saturday, January 25th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    25
+                  </button>
+                </td>
+              </tr>
+              <tr
+                class="rdp-week"
+              >
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-26"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Sunday, January 26th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    26
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-27"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Monday, January 27th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    27
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-28"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Tuesday, January 28th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    28
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-29"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Wednesday, January 29th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    29
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-30"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Thursday, January 30th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    30
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-31"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Friday, January 31st, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    31
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center [visibility:hidden!important] rdp-outside"
+                  data-day="2025-02-01"
+                  data-hidden="true"
+                  data-month="2025-02"
+                  data-outside="true"
+                  role="gridcell"
+                />
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Calendar > should match snapshot for range mode 1`] = `
+<div>
+  <div
+    class="relative inline-block"
+  >
+    <div
+      class="rdp-root w-fit p-2"
+      data-mode="range"
+    >
+      <div
+        class="flex flex-row space-x-4 space-y-0"
+      >
+        <nav
+          aria-label="Navigation bar"
+          class="rdp-nav"
+        >
+          <button
+            aria-label="Go to the Previous Month"
+            class="rdp-button_previous"
+            type="button"
+          >
+            <svg
+              class="hidden"
+              height="24"
+              viewBox="0 0 24 24"
+              width="24"
+            >
+              <polygon
+                points="16 18.112 9.81111111 12 16 5.87733333 14.0888889 4 6 12 14.0888889 20"
+              />
+            </svg>
+          </button>
+          <button
+            aria-label="Go to the Next Month"
+            class="rdp-button_next"
+            type="button"
+          >
+            <svg
+              class="hidden"
+              height="24"
+              viewBox="0 0 24 24"
+              width="24"
+            >
+              <polygon
+                points="8 18.112 14.18888889 12 8 5.87733333 9.91111111 4 18 12 9.91111111 20"
+              />
+            </svg>
+          </button>
+        </nav>
+        <div
+          class="rdp-month"
+        >
+          <div
+            class="flex h-18 items-center gap-2"
+          >
+            <button
+              aria-label="Previous year"
+              class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default px-0 typography-label-strong-sm gap-7 rounded-control-lg h-forms-md w-forms-md bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none"
+              type="button"
+            >
+              <svg
+                class="shrink-0 h-11 w-11"
+                fill="none"
+                height="1em"
+                viewBox="0 0 16 16"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M11.267 11.533 8.2 8.467a.6.6 0 0 1-.141-.217.7.7 0 0 1-.042-.25q0-.133.042-.25a.6.6 0 0 1 .141-.217l3.067-3.066a.65.65 0 0 1 .458-.192.62.62 0 0 1 .475.192.63.63 0 0 1 .183.466.63.63 0 0 1-.183.467L9.617 8l2.583 2.6a.65.65 0 0 1 .191.458.62.62 0 0 1-.191.475.63.63 0 0 1-.467.184.63.63 0 0 1-.466-.184m-4.4 0L3.8 8.467a.6.6 0 0 1-.141-.217.7.7 0 0 1-.042-.25q0-.133.042-.25a.6.6 0 0 1 .141-.217l3.067-3.066a.65.65 0 0 1 .458-.192.62.62 0 0 1 .475.192.63.63 0 0 1 .183.466.63.63 0 0 1-.183.467L5.217 8 7.8 10.6a.65.65 0 0 1 .192.458.62.62 0 0 1-.192.475.63.63 0 0 1-.467.184.63.63 0 0 1-.466-.184"
+                  fill="currentColor"
+                />
+              </svg>
+            </button>
+            <button
+              aria-label="Previous month"
+              class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default px-0 typography-label-strong-sm gap-7 rounded-control-lg h-forms-md w-forms-md bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none"
+              type="button"
+            >
+              <svg
+                class="shrink-0 h-11 w-11"
+                fill="none"
+                height="1em"
+                viewBox="0 0 16 16"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M8.867 11.534 5.8 8.467a.6.6 0 0 1-.141-.217.7.7 0 0 1-.042-.25q0-.133.042-.25a.6.6 0 0 1 .141-.217l3.067-3.066a.63.63 0 0 1 .466-.184q.285 0 .467.184a.63.63 0 0 1 .183.466.63.63 0 0 1-.183.467L7.2 8l2.6 2.6a.63.63 0 0 1 .183.467.63.63 0 0 1-.183.466.63.63 0 0 1-.467.184.63.63 0 0 1-.466-.184"
+                  fill="currentColor"
+                />
+              </svg>
+            </button>
+            <div
+              class="flex grow items-center justify-center gap-1"
+            >
+              <button
+                aria-label="Select month"
+                class="w-fit transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm py-4 gap-6 rounded-control-lg px-6 bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none"
+                data-dropdown-trigger="true"
+                type="button"
+              >
+                Jan
+              </button>
+              <button
+                aria-label="Select year"
+                class="w-fit transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm py-4 gap-6 rounded-control-lg px-6 bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none"
+                data-dropdown-trigger="true"
+                type="button"
+              >
+                2025
+              </button>
+            </div>
+            <button
+              aria-label="Next month"
+              class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default px-0 typography-label-strong-sm gap-7 rounded-control-lg h-forms-md w-forms-md bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none"
+              type="button"
+            >
+              <svg
+                class="shrink-0 h-11 w-11"
+                fill="none"
+                height="1em"
+                viewBox="0 0 16 16"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M5.8 11.534a.63.63 0 0 1-.183-.467q0-.285.183-.467L8.4 8 5.8 5.4a.63.63 0 0 1-.183-.467q0-.282.183-.466a.63.63 0 0 1 .467-.184q.283 0 .466.184L9.8 7.533a.6.6 0 0 1 .142.217.7.7 0 0 1 .041.25.7.7 0 0 1-.041.25.6.6 0 0 1-.142.217l-3.067 3.066a.63.63 0 0 1-.466.184.63.63 0 0 1-.467-.184"
+                  fill="currentColor"
+                />
+              </svg>
+            </button>
+            <button
+              aria-label="Next year"
+              class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default px-0 typography-label-strong-sm gap-7 rounded-control-lg h-forms-md w-forms-md bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none"
+              type="button"
+            >
+              <svg
+                class="shrink-0 h-11 w-11"
+                fill="none"
+                height="1em"
+                viewBox="0 0 16 16"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M3.8 11.533a.63.63 0 0 1-.183-.466q0-.284.183-.467L6.383 8 3.8 5.4a.65.65 0 0 1-.191-.459.62.62 0 0 1 .191-.474.63.63 0 0 1 .467-.184q.283 0 .466.184L7.8 7.533a.6.6 0 0 1 .142.217.7.7 0 0 1 .041.25.7.7 0 0 1-.041.25.6.6 0 0 1-.142.217l-3.067 3.066a.65.65 0 0 1-.458.192.62.62 0 0 1-.475-.192m4.4 0a.63.63 0 0 1-.183-.466q0-.284.183-.467L10.783 8 8.2 5.4a.65.65 0 0 1-.192-.459.62.62 0 0 1 .192-.474.63.63 0 0 1 .467-.184q.283 0 .466.184L12.2 7.533a.6.6 0 0 1 .141.217.7.7 0 0 1 .042.25.7.7 0 0 1-.042.25.6.6 0 0 1-.141.217l-3.067 3.066a.65.65 0 0 1-.458.192.62.62 0 0 1-.475-.192"
+                  fill="currentColor"
+                />
+              </svg>
+            </button>
+          </div>
+          <table
+            aria-label="January 2025"
+            aria-multiselectable="true"
+            class="w-full border-collapse space-y-1"
+            role="grid"
+          >
+            <thead
+              aria-hidden="true"
+            >
+              <tr
+                class="h-14"
+              >
+                <th
+                  aria-label="Sunday"
+                  class="typography-caption-md text-static-subtle text-center w-10 h-8 p-0"
+                  scope="col"
+                >
+                  Su
+                </th>
+                <th
+                  aria-label="Monday"
+                  class="typography-caption-md text-static-subtle text-center w-10 h-8 p-0"
+                  scope="col"
+                >
+                  Mo
+                </th>
+                <th
+                  aria-label="Tuesday"
+                  class="typography-caption-md text-static-subtle text-center w-10 h-8 p-0"
+                  scope="col"
+                >
+                  Tu
+                </th>
+                <th
+                  aria-label="Wednesday"
+                  class="typography-caption-md text-static-subtle text-center w-10 h-8 p-0"
+                  scope="col"
+                >
+                  We
+                </th>
+                <th
+                  aria-label="Thursday"
+                  class="typography-caption-md text-static-subtle text-center w-10 h-8 p-0"
+                  scope="col"
+                >
+                  Th
+                </th>
+                <th
+                  aria-label="Friday"
+                  class="typography-caption-md text-static-subtle text-center w-10 h-8 p-0"
+                  scope="col"
+                >
+                  Fr
+                </th>
+                <th
+                  aria-label="Saturday"
+                  class="typography-caption-md text-static-subtle text-center w-10 h-8 p-0"
+                  scope="col"
+                >
+                  Sa
+                </th>
+              </tr>
+            </thead>
+            <tbody
+              class="rdp-weeks"
+            >
+              <tr
+                class="rdp-week"
+              >
+                <td
+                  class="h-16 w-16 p-0 text-center [visibility:hidden!important] rdp-outside"
+                  data-day="2024-12-29"
+                  data-hidden="true"
+                  data-month="2024-12"
+                  data-outside="true"
+                  role="gridcell"
+                />
+                <td
+                  class="h-16 w-16 p-0 text-center [visibility:hidden!important] rdp-outside"
+                  data-day="2024-12-30"
+                  data-hidden="true"
+                  data-month="2024-12"
+                  data-outside="true"
+                  role="gridcell"
+                />
+                <td
+                  class="h-16 w-16 p-0 text-center [visibility:hidden!important] rdp-outside"
+                  data-day="2024-12-31"
+                  data-hidden="true"
+                  data-month="2024-12"
+                  data-outside="true"
+                  role="gridcell"
+                />
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-01"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Wednesday, January 1st, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    1
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-02"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Thursday, January 2nd, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    2
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-03"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Friday, January 3rd, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    3
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-04"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Saturday, January 4th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    4
+                  </button>
+                </td>
+              </tr>
+              <tr
+                class="rdp-week"
+              >
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-05"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Sunday, January 5th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    5
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-06"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Monday, January 6th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    6
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-07"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Tuesday, January 7th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    7
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-08"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Wednesday, January 8th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    8
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-09"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Thursday, January 9th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    9
+                  </button>
+                </td>
+                <td
+                  aria-selected="true"
+                  class="h-16 w-16 p-0 text-center [&:not(.range-middle)>button]:bg-dynamic-primary-default [&:not(.range-middle)>button]:text-dynamic-on-primary-default [&:not(.range-middle)>button]:typography-number-strong-md [&:not(.range-middle)>button]:hover:bg-dynamic-primary-hover [&:not(.range-middle)>button]:hover:text-dynamic-on-primary-hover [&:not(.range-middle)>button]:active:bg-dynamic-primary-pressed [&:not(.range-middle)>button]:active:text-dynamic-on-primary-pressed relative before:bg-dynamic-primary-alpha-strong-default before:absolute before:inset-y-0 before:right-0 before:left-1/2 [&>button]:relative [&>button]:z-10"
+                  data-day="2025-01-10"
+                  data-selected="true"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Friday, January 10th, 2025, selected"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="0"
+                    type="button"
+                  >
+                    10
+                  </button>
+                </td>
+                <td
+                  aria-selected="true"
+                  class="h-16 w-16 p-0 text-center [&:not(.range-middle)>button]:bg-dynamic-primary-default [&:not(.range-middle)>button]:text-dynamic-on-primary-default [&:not(.range-middle)>button]:typography-number-strong-md [&:not(.range-middle)>button]:hover:bg-dynamic-primary-hover [&:not(.range-middle)>button]:hover:text-dynamic-on-primary-hover [&:not(.range-middle)>button]:active:bg-dynamic-primary-pressed [&:not(.range-middle)>button]:active:text-dynamic-on-primary-pressed range-middle bg-dynamic-primary-alpha-strong-default rounded-none [&>button]:text-dynamic-primary-default"
+                  data-day="2025-01-11"
+                  data-selected="true"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Saturday, January 11th, 2025, selected"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    11
+                  </button>
+                </td>
+              </tr>
+              <tr
+                class="rdp-week"
+              >
+                <td
+                  aria-selected="true"
+                  class="h-16 w-16 p-0 text-center [&:not(.range-middle)>button]:bg-dynamic-primary-default [&:not(.range-middle)>button]:text-dynamic-on-primary-default [&:not(.range-middle)>button]:typography-number-strong-md [&:not(.range-middle)>button]:hover:bg-dynamic-primary-hover [&:not(.range-middle)>button]:hover:text-dynamic-on-primary-hover [&:not(.range-middle)>button]:active:bg-dynamic-primary-pressed [&:not(.range-middle)>button]:active:text-dynamic-on-primary-pressed range-middle bg-dynamic-primary-alpha-strong-default rounded-none [&>button]:text-dynamic-primary-default"
+                  data-day="2025-01-12"
+                  data-selected="true"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Sunday, January 12th, 2025, selected"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    12
+                  </button>
+                </td>
+                <td
+                  aria-selected="true"
+                  class="h-16 w-16 p-0 text-center [&:not(.range-middle)>button]:bg-dynamic-primary-default [&:not(.range-middle)>button]:text-dynamic-on-primary-default [&:not(.range-middle)>button]:typography-number-strong-md [&:not(.range-middle)>button]:hover:bg-dynamic-primary-hover [&:not(.range-middle)>button]:hover:text-dynamic-on-primary-hover [&:not(.range-middle)>button]:active:bg-dynamic-primary-pressed [&:not(.range-middle)>button]:active:text-dynamic-on-primary-pressed range-middle bg-dynamic-primary-alpha-strong-default rounded-none [&>button]:text-dynamic-primary-default"
+                  data-day="2025-01-13"
+                  data-selected="true"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Monday, January 13th, 2025, selected"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    13
+                  </button>
+                </td>
+                <td
+                  aria-selected="true"
+                  class="h-16 w-16 p-0 text-center [&:not(.range-middle)>button]:bg-dynamic-primary-default [&:not(.range-middle)>button]:text-dynamic-on-primary-default [&:not(.range-middle)>button]:typography-number-strong-md [&:not(.range-middle)>button]:hover:bg-dynamic-primary-hover [&:not(.range-middle)>button]:hover:text-dynamic-on-primary-hover [&:not(.range-middle)>button]:active:bg-dynamic-primary-pressed [&:not(.range-middle)>button]:active:text-dynamic-on-primary-pressed range-middle bg-dynamic-primary-alpha-strong-default rounded-none [&>button]:text-dynamic-primary-default"
+                  data-day="2025-01-14"
+                  data-selected="true"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Tuesday, January 14th, 2025, selected"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    14
+                  </button>
+                </td>
+                <td
+                  aria-selected="true"
+                  class="h-16 w-16 p-0 text-center [&:not(.range-middle)>button]:bg-dynamic-primary-default [&:not(.range-middle)>button]:text-dynamic-on-primary-default [&:not(.range-middle)>button]:typography-number-strong-md [&:not(.range-middle)>button]:hover:bg-dynamic-primary-hover [&:not(.range-middle)>button]:hover:text-dynamic-on-primary-hover [&:not(.range-middle)>button]:active:bg-dynamic-primary-pressed [&:not(.range-middle)>button]:active:text-dynamic-on-primary-pressed relative before:bg-dynamic-primary-alpha-strong-default before:absolute before:inset-y-0 before:right-1/2 before:left-0 [&>button]:relative [&>button]:z-10"
+                  data-day="2025-01-15"
+                  data-selected="true"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Wednesday, January 15th, 2025, selected"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    15
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-16"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Thursday, January 16th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    16
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-17"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Friday, January 17th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    17
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-18"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Saturday, January 18th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    18
+                  </button>
+                </td>
+              </tr>
+              <tr
+                class="rdp-week"
+              >
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-19"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Sunday, January 19th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    19
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-20"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Monday, January 20th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    20
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-21"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Tuesday, January 21st, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    21
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-22"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Wednesday, January 22nd, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    22
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-23"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Thursday, January 23rd, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    23
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-24"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Friday, January 24th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    24
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-25"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Saturday, January 25th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    25
+                  </button>
+                </td>
+              </tr>
+              <tr
+                class="rdp-week"
+              >
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-26"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Sunday, January 26th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    26
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-27"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Monday, January 27th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    27
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-28"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Tuesday, January 28th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    28
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-29"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Wednesday, January 29th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    29
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-30"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Thursday, January 30th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    30
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-31"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Friday, January 31st, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    31
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center [visibility:hidden!important] rdp-outside"
+                  data-day="2025-02-01"
+                  data-hidden="true"
+                  data-month="2025-02"
+                  data-outside="true"
+                  role="gridcell"
+                />
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Calendar > should match snapshot with footer 1`] = `
+<div>
+  <div
+    class="relative inline-block"
+  >
+    <div
+      class="rdp-root w-fit p-2"
+      data-mode="single"
+    >
+      <div
+        class="flex flex-row space-x-4 space-y-0"
+      >
+        <nav
+          aria-label="Navigation bar"
+          class="rdp-nav"
+        >
+          <button
+            aria-label="Go to the Previous Month"
+            class="rdp-button_previous"
+            type="button"
+          >
+            <svg
+              class="hidden"
+              height="24"
+              viewBox="0 0 24 24"
+              width="24"
+            >
+              <polygon
+                points="16 18.112 9.81111111 12 16 5.87733333 14.0888889 4 6 12 14.0888889 20"
+              />
+            </svg>
+          </button>
+          <button
+            aria-label="Go to the Next Month"
+            class="rdp-button_next"
+            type="button"
+          >
+            <svg
+              class="hidden"
+              height="24"
+              viewBox="0 0 24 24"
+              width="24"
+            >
+              <polygon
+                points="8 18.112 14.18888889 12 8 5.87733333 9.91111111 4 18 12 9.91111111 20"
+              />
+            </svg>
+          </button>
+        </nav>
+        <div
+          class="rdp-month"
+        >
+          <div
+            class="flex h-18 items-center gap-2"
+          >
+            <button
+              aria-label="Previous year"
+              class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default px-0 typography-label-strong-sm gap-7 rounded-control-lg h-forms-md w-forms-md bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none"
+              type="button"
+            >
+              <svg
+                class="shrink-0 h-11 w-11"
+                fill="none"
+                height="1em"
+                viewBox="0 0 16 16"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M11.267 11.533 8.2 8.467a.6.6 0 0 1-.141-.217.7.7 0 0 1-.042-.25q0-.133.042-.25a.6.6 0 0 1 .141-.217l3.067-3.066a.65.65 0 0 1 .458-.192.62.62 0 0 1 .475.192.63.63 0 0 1 .183.466.63.63 0 0 1-.183.467L9.617 8l2.583 2.6a.65.65 0 0 1 .191.458.62.62 0 0 1-.191.475.63.63 0 0 1-.467.184.63.63 0 0 1-.466-.184m-4.4 0L3.8 8.467a.6.6 0 0 1-.141-.217.7.7 0 0 1-.042-.25q0-.133.042-.25a.6.6 0 0 1 .141-.217l3.067-3.066a.65.65 0 0 1 .458-.192.62.62 0 0 1 .475.192.63.63 0 0 1 .183.466.63.63 0 0 1-.183.467L5.217 8 7.8 10.6a.65.65 0 0 1 .192.458.62.62 0 0 1-.192.475.63.63 0 0 1-.467.184.63.63 0 0 1-.466-.184"
+                  fill="currentColor"
+                />
+              </svg>
+            </button>
+            <button
+              aria-label="Previous month"
+              class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default px-0 typography-label-strong-sm gap-7 rounded-control-lg h-forms-md w-forms-md bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none"
+              type="button"
+            >
+              <svg
+                class="shrink-0 h-11 w-11"
+                fill="none"
+                height="1em"
+                viewBox="0 0 16 16"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M8.867 11.534 5.8 8.467a.6.6 0 0 1-.141-.217.7.7 0 0 1-.042-.25q0-.133.042-.25a.6.6 0 0 1 .141-.217l3.067-3.066a.63.63 0 0 1 .466-.184q.285 0 .467.184a.63.63 0 0 1 .183.466.63.63 0 0 1-.183.467L7.2 8l2.6 2.6a.63.63 0 0 1 .183.467.63.63 0 0 1-.183.466.63.63 0 0 1-.467.184.63.63 0 0 1-.466-.184"
+                  fill="currentColor"
+                />
+              </svg>
+            </button>
+            <div
+              class="flex grow items-center justify-center gap-1"
+            >
+              <button
+                aria-label="Select month"
+                class="w-fit transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm py-4 gap-6 rounded-control-lg px-6 bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none"
+                data-dropdown-trigger="true"
+                type="button"
+              >
+                Jan
+              </button>
+              <button
+                aria-label="Select year"
+                class="w-fit transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm py-4 gap-6 rounded-control-lg px-6 bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none"
+                data-dropdown-trigger="true"
+                type="button"
+              >
+                2025
+              </button>
+            </div>
+            <button
+              aria-label="Next month"
+              class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default px-0 typography-label-strong-sm gap-7 rounded-control-lg h-forms-md w-forms-md bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none"
+              type="button"
+            >
+              <svg
+                class="shrink-0 h-11 w-11"
+                fill="none"
+                height="1em"
+                viewBox="0 0 16 16"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M5.8 11.534a.63.63 0 0 1-.183-.467q0-.285.183-.467L8.4 8 5.8 5.4a.63.63 0 0 1-.183-.467q0-.282.183-.466a.63.63 0 0 1 .467-.184q.283 0 .466.184L9.8 7.533a.6.6 0 0 1 .142.217.7.7 0 0 1 .041.25.7.7 0 0 1-.041.25.6.6 0 0 1-.142.217l-3.067 3.066a.63.63 0 0 1-.466.184.63.63 0 0 1-.467-.184"
+                  fill="currentColor"
+                />
+              </svg>
+            </button>
+            <button
+              aria-label="Next year"
+              class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default px-0 typography-label-strong-sm gap-7 rounded-control-lg h-forms-md w-forms-md bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none"
+              type="button"
+            >
+              <svg
+                class="shrink-0 h-11 w-11"
+                fill="none"
+                height="1em"
+                viewBox="0 0 16 16"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M3.8 11.533a.63.63 0 0 1-.183-.466q0-.284.183-.467L6.383 8 3.8 5.4a.65.65 0 0 1-.191-.459.62.62 0 0 1 .191-.474.63.63 0 0 1 .467-.184q.283 0 .466.184L7.8 7.533a.6.6 0 0 1 .142.217.7.7 0 0 1 .041.25.7.7 0 0 1-.041.25.6.6 0 0 1-.142.217l-3.067 3.066a.65.65 0 0 1-.458.192.62.62 0 0 1-.475-.192m4.4 0a.63.63 0 0 1-.183-.466q0-.284.183-.467L10.783 8 8.2 5.4a.65.65 0 0 1-.192-.459.62.62 0 0 1 .192-.474.63.63 0 0 1 .467-.184q.283 0 .466.184L12.2 7.533a.6.6 0 0 1 .141.217.7.7 0 0 1 .042.25.7.7 0 0 1-.042.25.6.6 0 0 1-.141.217l-3.067 3.066a.65.65 0 0 1-.458.192.62.62 0 0 1-.475-.192"
+                  fill="currentColor"
+                />
+              </svg>
+            </button>
+          </div>
+          <table
+            aria-label="January 2025"
+            aria-multiselectable="false"
+            class="w-full border-collapse space-y-1"
+            role="grid"
+          >
+            <thead
+              aria-hidden="true"
+            >
+              <tr
+                class="h-14"
+              >
+                <th
+                  aria-label="Sunday"
+                  class="typography-caption-md text-static-subtle text-center w-10 h-8 p-0"
+                  scope="col"
+                >
+                  Su
+                </th>
+                <th
+                  aria-label="Monday"
+                  class="typography-caption-md text-static-subtle text-center w-10 h-8 p-0"
+                  scope="col"
+                >
+                  Mo
+                </th>
+                <th
+                  aria-label="Tuesday"
+                  class="typography-caption-md text-static-subtle text-center w-10 h-8 p-0"
+                  scope="col"
+                >
+                  Tu
+                </th>
+                <th
+                  aria-label="Wednesday"
+                  class="typography-caption-md text-static-subtle text-center w-10 h-8 p-0"
+                  scope="col"
+                >
+                  We
+                </th>
+                <th
+                  aria-label="Thursday"
+                  class="typography-caption-md text-static-subtle text-center w-10 h-8 p-0"
+                  scope="col"
+                >
+                  Th
+                </th>
+                <th
+                  aria-label="Friday"
+                  class="typography-caption-md text-static-subtle text-center w-10 h-8 p-0"
+                  scope="col"
+                >
+                  Fr
+                </th>
+                <th
+                  aria-label="Saturday"
+                  class="typography-caption-md text-static-subtle text-center w-10 h-8 p-0"
+                  scope="col"
+                >
+                  Sa
+                </th>
+              </tr>
+            </thead>
+            <tbody
+              class="rdp-weeks"
+            >
+              <tr
+                class="rdp-week"
+              >
+                <td
+                  class="h-16 w-16 p-0 text-center [visibility:hidden!important] rdp-outside"
+                  data-day="2024-12-29"
+                  data-hidden="true"
+                  data-month="2024-12"
+                  data-outside="true"
+                  role="gridcell"
+                />
+                <td
+                  class="h-16 w-16 p-0 text-center [visibility:hidden!important] rdp-outside"
+                  data-day="2024-12-30"
+                  data-hidden="true"
+                  data-month="2024-12"
+                  data-outside="true"
+                  role="gridcell"
+                />
+                <td
+                  class="h-16 w-16 p-0 text-center [visibility:hidden!important] rdp-outside"
+                  data-day="2024-12-31"
+                  data-hidden="true"
+                  data-month="2024-12"
+                  data-outside="true"
+                  role="gridcell"
+                />
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-01"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Wednesday, January 1st, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="0"
+                    type="button"
+                  >
+                    1
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-02"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Thursday, January 2nd, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    2
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-03"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Friday, January 3rd, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    3
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-04"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Saturday, January 4th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    4
+                  </button>
+                </td>
+              </tr>
+              <tr
+                class="rdp-week"
+              >
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-05"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Sunday, January 5th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    5
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-06"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Monday, January 6th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    6
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-07"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Tuesday, January 7th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    7
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-08"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Wednesday, January 8th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    8
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-09"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Thursday, January 9th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    9
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-10"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Friday, January 10th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    10
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-11"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Saturday, January 11th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    11
+                  </button>
+                </td>
+              </tr>
+              <tr
+                class="rdp-week"
+              >
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-12"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Sunday, January 12th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    12
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-13"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Monday, January 13th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    13
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-14"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Tuesday, January 14th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    14
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-15"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Wednesday, January 15th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    15
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-16"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Thursday, January 16th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    16
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-17"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Friday, January 17th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    17
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-18"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Saturday, January 18th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    18
+                  </button>
+                </td>
+              </tr>
+              <tr
+                class="rdp-week"
+              >
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-19"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Sunday, January 19th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    19
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-20"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Monday, January 20th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    20
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-21"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Tuesday, January 21st, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    21
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-22"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Wednesday, January 22nd, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    22
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-23"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Thursday, January 23rd, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    23
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-24"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Friday, January 24th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    24
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-25"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Saturday, January 25th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    25
+                  </button>
+                </td>
+              </tr>
+              <tr
+                class="rdp-week"
+              >
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-26"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Sunday, January 26th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    26
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-27"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Monday, January 27th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    27
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-28"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Tuesday, January 28th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    28
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-29"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Wednesday, January 29th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    29
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-30"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Thursday, January 30th, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    30
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center"
+                  data-day="2025-01-31"
+                  role="gridcell"
+                >
+                  <button
+                    aria-label="Friday, January 31st, 2025"
+                    class="flex h-full w-full items-center justify-center rounded-full bg-dynamic-secondary-opacity-empty-default text-static-subtle typography-number-md hover:bg-dynamic-secondary-alpha-hover active:bg-dynamic-secondary-alpha-pressed disabled:opacity-50 disabled:hover:bg-transparent disabled:active:bg-transparent focus-visible:wds-focus-visible focus-visible:outline-dynamic-primary-default"
+                    tabindex="-1"
+                    type="button"
+                  >
+                    31
+                  </button>
+                </td>
+                <td
+                  class="h-16 w-16 p-0 text-center [visibility:hidden!important] rdp-outside"
+                  data-day="2025-02-01"
+                  data-hidden="true"
+                  data-month="2025-02"
+                  data-outside="true"
+                  role="gridcell"
+                />
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div
+        aria-live="polite"
+        class="rdp-footer"
+        role="status"
+      >
+        <div
+          class="text-static-subtle typography-caption-md mt-1 py-0.5 text-center"
+        >
+          Select a date
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

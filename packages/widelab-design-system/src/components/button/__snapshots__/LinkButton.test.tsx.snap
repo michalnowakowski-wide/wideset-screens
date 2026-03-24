@@ -1,0 +1,125 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`LinkButton Snapshots > Variant: danger > matches snapshot for lg 1`] = `
+<a
+  class="w-fit transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default rounded-control-md focus-visible:wds-focus h-auto underline underline-offset-2 focus-visible:no-underline [&[aria-disabled="true"]]:pointer-events-none [&[aria-disabled="true"]]:cursor-default [&[aria-disabled="true"]]:no-underline text-dynamic-danger-default outline-dynamic-danger-default hover:text-dynamic-danger-hover active:text-dynamic-danger-pressed [&[aria-disabled="true"]]:text-dynamic-danger-disabled typography-label-strong-md px-9 py-4"
+  href="/test"
+  tabindex="0"
+>
+  Link
+</a>
+`;
+
+exports[`LinkButton Snapshots > Variant: danger > matches snapshot for sm 1`] = `
+<a
+  class="w-fit transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default rounded-control-md focus-visible:wds-focus h-auto underline underline-offset-2 focus-visible:no-underline [&[aria-disabled="true"]]:pointer-events-none [&[aria-disabled="true"]]:cursor-default [&[aria-disabled="true"]]:no-underline text-dynamic-danger-default outline-dynamic-danger-default hover:text-dynamic-danger-hover active:text-dynamic-danger-pressed [&[aria-disabled="true"]]:text-dynamic-danger-disabled typography-label-strong-sm px-6 py-3"
+  href="/test"
+  tabindex="0"
+>
+  Link
+</a>
+`;
+
+exports[`LinkButton Snapshots > Variant: inverse > matches snapshot for lg 1`] = `
+<a
+  class="w-fit transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default rounded-control-md focus-visible:wds-focus h-auto underline underline-offset-2 focus-visible:no-underline [&[aria-disabled="true"]]:pointer-events-none [&[aria-disabled="true"]]:cursor-default [&[aria-disabled="true"]]:no-underline text-dynamic-inverse-default outline-dynamic-primary-default hover:text-dynamic-inverse-hover active:text-dynamic-inverse-pressed [&[aria-disabled="true"]]:text-dynamic-inverse-disabled typography-label-strong-md px-9 py-4"
+  href="/test"
+  tabindex="0"
+>
+  Link
+</a>
+`;
+
+exports[`LinkButton Snapshots > Variant: inverse > matches snapshot for sm 1`] = `
+<a
+  class="w-fit transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default rounded-control-md focus-visible:wds-focus h-auto underline underline-offset-2 focus-visible:no-underline [&[aria-disabled="true"]]:pointer-events-none [&[aria-disabled="true"]]:cursor-default [&[aria-disabled="true"]]:no-underline text-dynamic-inverse-default outline-dynamic-primary-default hover:text-dynamic-inverse-hover active:text-dynamic-inverse-pressed [&[aria-disabled="true"]]:text-dynamic-inverse-disabled typography-label-strong-sm px-6 py-3"
+  href="/test"
+  tabindex="0"
+>
+  Link
+</a>
+`;
+
+exports[`LinkButton Snapshots > Variant: primary > matches snapshot for lg 1`] = `
+<a
+  class="w-fit transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default rounded-control-md focus-visible:wds-focus h-auto underline underline-offset-2 focus-visible:no-underline [&[aria-disabled="true"]]:pointer-events-none [&[aria-disabled="true"]]:cursor-default [&[aria-disabled="true"]]:no-underline text-dynamic-primary-default outline-dynamic-primary-default hover:text-dynamic-primary-hover active:text-dynamic-primary-pressed [&[aria-disabled="true"]]:text-dynamic-primary-disabled typography-label-strong-md px-9 py-4"
+  href="/test"
+  tabindex="0"
+>
+  Link
+</a>
+`;
+
+exports[`LinkButton Snapshots > Variant: primary > matches snapshot for sm 1`] = `
+<a
+  class="w-fit transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default rounded-control-md focus-visible:wds-focus h-auto underline underline-offset-2 focus-visible:no-underline [&[aria-disabled="true"]]:pointer-events-none [&[aria-disabled="true"]]:cursor-default [&[aria-disabled="true"]]:no-underline text-dynamic-primary-default outline-dynamic-primary-default hover:text-dynamic-primary-hover active:text-dynamic-primary-pressed [&[aria-disabled="true"]]:text-dynamic-primary-disabled typography-label-strong-sm px-6 py-3"
+  href="/test"
+  tabindex="0"
+>
+  Link
+</a>
+`;
+
+exports[`LinkButton Snapshots > Variant: secondary > matches snapshot for lg 1`] = `
+<a
+  class="w-fit transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default rounded-control-md focus-visible:wds-focus h-auto underline underline-offset-2 focus-visible:no-underline [&[aria-disabled="true"]]:pointer-events-none [&[aria-disabled="true"]]:cursor-default [&[aria-disabled="true"]]:no-underline text-dynamic-secondary-default outline-dynamic-primary-default hover:text-dynamic-secondary-hover active:text-dynamic-secondary-pressed [&[aria-disabled="true"]]:text-dynamic-secondary-disabled typography-label-strong-md px-9 py-4"
+  href="/test"
+  tabindex="0"
+>
+  Link
+</a>
+`;
+
+exports[`LinkButton Snapshots > Variant: secondary > matches snapshot for sm 1`] = `
+<a
+  class="w-fit transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default rounded-control-md focus-visible:wds-focus h-auto underline underline-offset-2 focus-visible:no-underline [&[aria-disabled="true"]]:pointer-events-none [&[aria-disabled="true"]]:cursor-default [&[aria-disabled="true"]]:no-underline text-dynamic-secondary-default outline-dynamic-primary-default hover:text-dynamic-secondary-hover active:text-dynamic-secondary-pressed [&[aria-disabled="true"]]:text-dynamic-secondary-disabled typography-label-strong-sm px-6 py-3"
+  href="/test"
+  tabindex="0"
+>
+  Link
+</a>
+`;
+
+exports[`LinkButton Snapshots > Variant: success > matches snapshot for lg 1`] = `
+<a
+  class="w-fit transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default rounded-control-md focus-visible:wds-focus h-auto underline underline-offset-2 focus-visible:no-underline [&[aria-disabled="true"]]:pointer-events-none [&[aria-disabled="true"]]:cursor-default [&[aria-disabled="true"]]:no-underline text-dynamic-success-default outline-dynamic-success-default hover:text-dynamic-success-hover active:text-dynamic-success-pressed [&[aria-disabled="true"]]:text-dynamic-success-disabled typography-label-strong-md px-9 py-4"
+  href="/test"
+  tabindex="0"
+>
+  Link
+</a>
+`;
+
+exports[`LinkButton Snapshots > Variant: success > matches snapshot for sm 1`] = `
+<a
+  class="w-fit transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default rounded-control-md focus-visible:wds-focus h-auto underline underline-offset-2 focus-visible:no-underline [&[aria-disabled="true"]]:pointer-events-none [&[aria-disabled="true"]]:cursor-default [&[aria-disabled="true"]]:no-underline text-dynamic-success-default outline-dynamic-success-default hover:text-dynamic-success-hover active:text-dynamic-success-pressed [&[aria-disabled="true"]]:text-dynamic-success-disabled typography-label-strong-sm px-6 py-3"
+  href="/test"
+  tabindex="0"
+>
+  Link
+</a>
+`;
+
+exports[`LinkButton Snapshots > With sub-components > matches snapshot with truncated text 1`] = `
+<a
+  class="w-fit transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default rounded-control-md focus-visible:wds-focus h-auto underline underline-offset-2 focus-visible:no-underline [&[aria-disabled="true"]]:pointer-events-none [&[aria-disabled="true"]]:cursor-default [&[aria-disabled="true"]]:no-underline text-dynamic-primary-default outline-dynamic-primary-default hover:text-dynamic-primary-hover active:text-dynamic-primary-pressed [&[aria-disabled="true"]]:text-dynamic-primary-disabled typography-label-strong-sm px-6 py-3"
+  href="/test"
+  tabindex="0"
+>
+  <span
+    class="min-w-0 truncate"
+  >
+    Long text that should be truncated
+  </span>
+</a>
+`;
+
+exports[`LinkButton Snapshots > asChild prop > matches snapshot with asChild as anchor 1`] = `
+<a
+  class="w-fit transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default rounded-control-md focus-visible:wds-focus h-auto underline underline-offset-2 focus-visible:no-underline [&[aria-disabled="true"]]:pointer-events-none [&[aria-disabled="true"]]:cursor-default [&[aria-disabled="true"]]:no-underline text-dynamic-primary-default outline-dynamic-primary-default hover:text-dynamic-primary-hover active:text-dynamic-primary-pressed [&[aria-disabled="true"]]:text-dynamic-primary-disabled typography-label-strong-sm px-6 py-3"
+  href="/test"
+  tabindex="0"
+>
+  Link
+</a>
+`;

@@ -1,0 +1,635 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Pagination Snapshots > matches snapshot for composable API 1`] = `
+<nav
+  aria-label="pagination"
+  class="flex items-center justify-between"
+  role="navigation"
+>
+  <div
+    class="flex items-center gap-7"
+  >
+    <div
+      class="text-static-text-base typography-label-sm whitespace-nowrap"
+    >
+      Rows per page
+    </div>
+    <button
+      aria-autocomplete="none"
+      aria-controls="radix-_r_28_"
+      aria-expanded="false"
+      class="text-static-strong relative flex items-center justify-between overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled bg-static-highlight-base border-dynamic-secondary-default shadow-forms-base border hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-visible:not-active:border-dynamic-primary-strong-default focus-visible:not-active:shadow-forms-active typography-label-sm h-forms-sm max-h-forms-sm rounded-control-lg px-7 w-21"
+      data-danger="false"
+      data-state="closed"
+      dir="ltr"
+      role="combobox"
+      type="button"
+    >
+      <div
+        class="truncate"
+      >
+        <span
+          class="min-w-0 flex-1"
+        >
+          10
+        </span>
+      </div>
+      <svg
+        aria-hidden="true"
+        class="text-dynamic-secondary-default data-[disabled=true]:text-dynamic-secondary-disabled size-9 shrink-0 -mr-3 ml-5"
+        fill="none"
+        height="1em"
+        viewBox="0 0 14 14"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+          fill="currentColor"
+        />
+      </svg>
+    </button>
+  </div>
+  <div
+    class="ml-auto flex items-center gap-7"
+  >
+    <button
+      aria-label="Go to previous page"
+      class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-6 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none size-14 p-0 flex-shrink-0"
+      type="button"
+    >
+      <svg
+        class="shrink-0 h-9 w-9"
+        fill="none"
+        height="1em"
+        viewBox="0 0 16 16"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M8.867 11.534 5.8 8.467a.6.6 0 0 1-.141-.217.7.7 0 0 1-.042-.25q0-.133.042-.25a.6.6 0 0 1 .141-.217l3.067-3.066a.63.63 0 0 1 .466-.184q.285 0 .467.184a.63.63 0 0 1 .183.466.63.63 0 0 1-.183.467L7.2 8l2.6 2.6a.63.63 0 0 1 .183.467.63.63 0 0 1-.183.466.63.63 0 0 1-.467.184.63.63 0 0 1-.466-.184"
+          fill="currentColor"
+        />
+      </svg>
+    </button>
+    <ul
+      class="flex gap-5"
+    >
+      <li
+        class="flex gap-5"
+      >
+        <button
+          class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-6 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none size-14 p-0 flex-shrink-0"
+          type="button"
+        >
+          1
+        </button>
+      </li>
+      <li
+        class="flex gap-5"
+      >
+        <button
+          class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-6 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none size-14 p-0 flex-shrink-0"
+          type="button"
+        >
+          2
+        </button>
+      </li>
+      <li
+        class="flex gap-5"
+      >
+        <button
+          class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-6 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none size-14 p-0 flex-shrink-0"
+          type="button"
+        >
+          3
+        </button>
+      </li>
+      <li
+        class="flex gap-5"
+      >
+        <button
+          class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-6 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none size-14 p-0 flex-shrink-0"
+          type="button"
+        >
+          4
+        </button>
+      </li>
+      <li
+        class="flex gap-5"
+      >
+        <button
+          aria-current="page"
+          class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-6 rounded-control-lg bg-dynamic-secondary-default text-dynamic-on-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-hover active:bg-dynamic-secondary-pressed disabled:bg-dynamic-secondary-disabled disabled:text-dynamic-on-secondary-disabled size-14 p-0 flex-shrink-0"
+          type="button"
+        >
+          5
+        </button>
+      </li>
+      <li
+        class="flex gap-5"
+      >
+        <button
+          class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-6 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none size-14 p-0 flex-shrink-0"
+          type="button"
+        >
+          6
+        </button>
+      </li>
+      <li
+        class="flex gap-5"
+      >
+        <button
+          aria-autocomplete="none"
+          aria-controls="radix-_r_29_"
+          aria-expanded="false"
+          aria-label="Select page between 7 and 9"
+          class="overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled border-dynamic-secondary-default shadow-forms-base hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-visible:not-active:border-dynamic-primary-strong-default focus-visible:not-active:shadow-forms-active typography-label-sm max-h-forms-sm rounded-control-lg transition-colors transition-border duration-75 box-content relative cursor-pointer focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-6 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none size-14 p-0 flex-shrink-0 flex items-center justify-center border-0 shadow-none"
+          data-danger="false"
+          data-placeholder=""
+          data-state="closed"
+          dir="ltr"
+          role="combobox"
+          type="button"
+        >
+          <div
+            class="truncate"
+          >
+            <span
+              style="pointer-events: none;"
+            >
+              ...
+            </span>
+          </div>
+        </button>
+        <button
+          class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-6 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none size-14 p-0 flex-shrink-0"
+          type="button"
+        >
+          10
+        </button>
+      </li>
+    </ul>
+    <button
+      aria-label="Go to next page"
+      class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-6 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none size-14 p-0 flex-shrink-0"
+      type="button"
+    >
+      <svg
+        class="shrink-0 h-9 w-9"
+        fill="none"
+        height="1em"
+        viewBox="0 0 16 16"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M5.8 11.534a.63.63 0 0 1-.183-.467q0-.285.183-.467L8.4 8 5.8 5.4a.63.63 0 0 1-.183-.467q0-.282.183-.466a.63.63 0 0 1 .467-.184q.283 0 .466.184L9.8 7.533a.6.6 0 0 1 .142.217.7.7 0 0 1 .041.25.7.7 0 0 1-.041.25.6.6 0 0 1-.142.217l-3.067 3.066a.63.63 0 0 1-.466.184.63.63 0 0 1-.467-.184"
+          fill="currentColor"
+        />
+      </svg>
+    </button>
+  </div>
+</nav>
+`;
+
+exports[`Pagination Snapshots > matches snapshot for numbers type 1`] = `
+<nav
+  aria-label="pagination"
+  class="flex items-center justify-end"
+  role="navigation"
+>
+  <div
+    class="ml-auto flex items-center gap-7"
+  >
+    <button
+      aria-label="Go to previous page"
+      class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-6 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none size-14 p-0 flex-shrink-0"
+      type="button"
+    >
+      <svg
+        class="shrink-0 h-9 w-9"
+        fill="none"
+        height="1em"
+        viewBox="0 0 16 16"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M8.867 11.534 5.8 8.467a.6.6 0 0 1-.141-.217.7.7 0 0 1-.042-.25q0-.133.042-.25a.6.6 0 0 1 .141-.217l3.067-3.066a.63.63 0 0 1 .466-.184q.285 0 .467.184a.63.63 0 0 1 .183.466.63.63 0 0 1-.183.467L7.2 8l2.6 2.6a.63.63 0 0 1 .183.467.63.63 0 0 1-.183.466.63.63 0 0 1-.467.184.63.63 0 0 1-.466-.184"
+          fill="currentColor"
+        />
+      </svg>
+    </button>
+    <ul
+      class="flex gap-5"
+    >
+      <li
+        class="flex gap-5"
+      >
+        <button
+          class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-6 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none size-14 p-0 flex-shrink-0"
+          type="button"
+        >
+          1
+        </button>
+      </li>
+      <li
+        class="flex gap-5"
+      >
+        <button
+          class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-6 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none size-14 p-0 flex-shrink-0"
+          type="button"
+        >
+          2
+        </button>
+      </li>
+      <li
+        class="flex gap-5"
+      >
+        <button
+          class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-6 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none size-14 p-0 flex-shrink-0"
+          type="button"
+        >
+          3
+        </button>
+      </li>
+      <li
+        class="flex gap-5"
+      >
+        <button
+          aria-current="page"
+          class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-6 rounded-control-lg bg-dynamic-secondary-default text-dynamic-on-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-hover active:bg-dynamic-secondary-pressed disabled:bg-dynamic-secondary-disabled disabled:text-dynamic-on-secondary-disabled size-14 p-0 flex-shrink-0"
+          type="button"
+        >
+          4
+        </button>
+      </li>
+      <li
+        class="flex gap-5"
+      >
+        <button
+          class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-6 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none size-14 p-0 flex-shrink-0"
+          type="button"
+        >
+          5
+        </button>
+      </li>
+      <li
+        class="flex gap-5"
+      >
+        <button
+          class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-6 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none size-14 p-0 flex-shrink-0"
+          type="button"
+        >
+          6
+        </button>
+      </li>
+      <li
+        class="flex gap-5"
+      >
+        <button
+          aria-autocomplete="none"
+          aria-controls="radix-_r_1h_"
+          aria-expanded="false"
+          aria-label="Select page between 7 and 9"
+          class="overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled border-dynamic-secondary-default shadow-forms-base hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-visible:not-active:border-dynamic-primary-strong-default focus-visible:not-active:shadow-forms-active typography-label-sm max-h-forms-sm rounded-control-lg transition-colors transition-border duration-75 box-content relative cursor-pointer focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-6 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none size-14 p-0 flex-shrink-0 flex items-center justify-center border-0 shadow-none"
+          data-danger="false"
+          data-placeholder=""
+          data-state="closed"
+          dir="ltr"
+          role="combobox"
+          type="button"
+        >
+          <div
+            class="truncate"
+          >
+            <span
+              style="pointer-events: none;"
+            >
+              ...
+            </span>
+          </div>
+        </button>
+        <button
+          class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-6 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none size-14 p-0 flex-shrink-0"
+          type="button"
+        >
+          10
+        </button>
+      </li>
+    </ul>
+    <button
+      aria-label="Go to next page"
+      class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-6 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none size-14 p-0 flex-shrink-0"
+      type="button"
+    >
+      <svg
+        class="shrink-0 h-9 w-9"
+        fill="none"
+        height="1em"
+        viewBox="0 0 16 16"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M5.8 11.534a.63.63 0 0 1-.183-.467q0-.285.183-.467L8.4 8 5.8 5.4a.63.63 0 0 1-.183-.467q0-.282.183-.466a.63.63 0 0 1 .467-.184q.283 0 .466.184L9.8 7.533a.6.6 0 0 1 .142.217.7.7 0 0 1 .041.25.7.7 0 0 1-.041.25.6.6 0 0 1-.142.217l-3.067 3.066a.63.63 0 0 1-.466.184.63.63 0 0 1-.467-.184"
+          fill="currentColor"
+        />
+      </svg>
+    </button>
+  </div>
+</nav>
+`;
+
+exports[`Pagination Snapshots > matches snapshot for overflow type 1`] = `
+<nav
+  aria-label="pagination"
+  class="flex items-center justify-end"
+  role="navigation"
+>
+  <div
+    class="ml-auto flex items-center gap-9"
+  >
+    <button
+      aria-label="Go to previous page"
+      class="w-fit transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm py-4 gap-6 rounded-control-lg px-6 bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none"
+      type="button"
+    >
+      <svg
+        class="shrink-0 h-9 w-9"
+        fill="none"
+        height="1em"
+        viewBox="0 0 16 16"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M8.867 11.534 5.8 8.467a.6.6 0 0 1-.141-.217.7.7 0 0 1-.042-.25q0-.133.042-.25a.6.6 0 0 1 .141-.217l3.067-3.066a.63.63 0 0 1 .466-.184q.285 0 .467.184a.63.63 0 0 1 .183.466.63.63 0 0 1-.183.467L7.2 8l2.6 2.6a.63.63 0 0 1 .183.467.63.63 0 0 1-.183.466.63.63 0 0 1-.467.184.63.63 0 0 1-.466-.184"
+          fill="currentColor"
+        />
+      </svg>
+      Prev
+    </button>
+    <div
+      class="flex items-center gap-7"
+    >
+      <button
+        aria-autocomplete="none"
+        aria-controls="radix-_r_1l_"
+        aria-expanded="false"
+        class="text-static-strong relative flex items-center justify-between overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled bg-static-highlight-base border-dynamic-secondary-default shadow-forms-base border hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-visible:not-active:border-dynamic-primary-strong-default focus-visible:not-active:shadow-forms-active typography-label-sm h-forms-sm max-h-forms-sm rounded-control-lg px-7 w-21"
+        data-danger="false"
+        data-state="closed"
+        dir="ltr"
+        role="combobox"
+        type="button"
+      >
+        <div
+          class="truncate"
+        >
+          <span
+            class="min-w-0 flex-1"
+          >
+            4
+          </span>
+        </div>
+        <svg
+          aria-hidden="true"
+          class="text-dynamic-secondary-default data-[disabled=true]:text-dynamic-secondary-disabled size-9 shrink-0 -mr-3 ml-5"
+          fill="none"
+          height="1em"
+          viewBox="0 0 14 14"
+          width="1em"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+            fill="currentColor"
+          />
+        </svg>
+      </button>
+      <span
+        class="text-static-text-base typography-label-sm whitespace-nowrap"
+      >
+        of
+         
+        10
+      </span>
+    </div>
+    <button
+      aria-label="Go to next page"
+      class="w-fit transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm py-4 gap-6 rounded-control-lg px-6 bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none"
+      type="button"
+    >
+      Next
+      <svg
+        class="shrink-0 h-9 w-9"
+        fill="none"
+        height="1em"
+        viewBox="0 0 16 16"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M5.8 11.534a.63.63 0 0 1-.183-.467q0-.285.183-.467L8.4 8 5.8 5.4a.63.63 0 0 1-.183-.467q0-.282.183-.466a.63.63 0 0 1 .467-.184q.283 0 .466.184L9.8 7.533a.6.6 0 0 1 .142.217.7.7 0 0 1 .041.25.7.7 0 0 1-.041.25.6.6 0 0 1-.142.217l-3.067 3.066a.63.63 0 0 1-.466.184.63.63 0 0 1-.467-.184"
+          fill="currentColor"
+        />
+      </svg>
+    </button>
+  </div>
+</nav>
+`;
+
+exports[`Pagination Snapshots > matches snapshot with rows per page 1`] = `
+<nav
+  aria-label="pagination"
+  class="flex items-center justify-between"
+  role="navigation"
+>
+  <div
+    class="flex items-center gap-7"
+  >
+    <div
+      class="text-static-text-base typography-label-sm whitespace-nowrap"
+    >
+      Rows per page
+    </div>
+    <button
+      aria-autocomplete="none"
+      aria-controls="radix-_r_20_"
+      aria-expanded="false"
+      class="text-static-strong relative flex items-center justify-between overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled bg-static-highlight-base border-dynamic-secondary-default shadow-forms-base border hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-visible:not-active:border-dynamic-primary-strong-default focus-visible:not-active:shadow-forms-active typography-label-sm h-forms-sm max-h-forms-sm rounded-control-lg px-7 w-21"
+      data-danger="false"
+      data-state="closed"
+      dir="ltr"
+      role="combobox"
+      type="button"
+    >
+      <div
+        class="truncate"
+      >
+        <span
+          class="min-w-0 flex-1"
+        >
+          10
+        </span>
+      </div>
+      <svg
+        aria-hidden="true"
+        class="text-dynamic-secondary-default data-[disabled=true]:text-dynamic-secondary-disabled size-9 shrink-0 -mr-3 ml-5"
+        fill="none"
+        height="1em"
+        viewBox="0 0 14 14"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+          fill="currentColor"
+        />
+      </svg>
+    </button>
+  </div>
+  <div
+    class="ml-auto flex items-center gap-7"
+  >
+    <button
+      aria-label="Go to previous page"
+      class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-6 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none size-14 p-0 flex-shrink-0"
+      type="button"
+    >
+      <svg
+        class="shrink-0 h-9 w-9"
+        fill="none"
+        height="1em"
+        viewBox="0 0 16 16"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M8.867 11.534 5.8 8.467a.6.6 0 0 1-.141-.217.7.7 0 0 1-.042-.25q0-.133.042-.25a.6.6 0 0 1 .141-.217l3.067-3.066a.63.63 0 0 1 .466-.184q.285 0 .467.184a.63.63 0 0 1 .183.466.63.63 0 0 1-.183.467L7.2 8l2.6 2.6a.63.63 0 0 1 .183.467.63.63 0 0 1-.183.466.63.63 0 0 1-.467.184.63.63 0 0 1-.466-.184"
+          fill="currentColor"
+        />
+      </svg>
+    </button>
+    <ul
+      class="flex gap-5"
+    >
+      <li
+        class="flex gap-5"
+      >
+        <button
+          class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-6 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none size-14 p-0 flex-shrink-0"
+          type="button"
+        >
+          1
+        </button>
+      </li>
+      <li
+        class="flex gap-5"
+      >
+        <button
+          class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-6 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none size-14 p-0 flex-shrink-0"
+          type="button"
+        >
+          2
+        </button>
+      </li>
+      <li
+        class="flex gap-5"
+      >
+        <button
+          class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-6 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none size-14 p-0 flex-shrink-0"
+          type="button"
+        >
+          3
+        </button>
+      </li>
+      <li
+        class="flex gap-5"
+      >
+        <button
+          aria-current="page"
+          class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-6 rounded-control-lg bg-dynamic-secondary-default text-dynamic-on-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-hover active:bg-dynamic-secondary-pressed disabled:bg-dynamic-secondary-disabled disabled:text-dynamic-on-secondary-disabled size-14 p-0 flex-shrink-0"
+          type="button"
+        >
+          4
+        </button>
+      </li>
+      <li
+        class="flex gap-5"
+      >
+        <button
+          class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-6 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none size-14 p-0 flex-shrink-0"
+          type="button"
+        >
+          5
+        </button>
+      </li>
+      <li
+        class="flex gap-5"
+      >
+        <button
+          class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-6 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none size-14 p-0 flex-shrink-0"
+          type="button"
+        >
+          6
+        </button>
+      </li>
+      <li
+        class="flex gap-5"
+      >
+        <button
+          aria-autocomplete="none"
+          aria-controls="radix-_r_21_"
+          aria-expanded="false"
+          aria-label="Select page between 7 and 9"
+          class="overflow-hidden outline-hidden data-[placeholder]:text-static-subtle data-[disabled=true]:text-static-subtle data-[disabled=true]:border-dynamic-secondary-disabled data-[disabled=true]:bg-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-dynamic-secondary-disabled data-[disabled=true]:active:border-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-dynamic-secondary-disabled border-dynamic-secondary-default shadow-forms-base hover:not-focus-visible:not-data-[disabled=true]:border-dynamic-secondary-hover active:not-data-[disabled=true]:border-dynamic-secondary-pressed focus-visible:not-active:border-dynamic-primary-strong-default focus-visible:not-active:shadow-forms-active typography-label-sm max-h-forms-sm rounded-control-lg transition-colors transition-border duration-75 box-content relative cursor-pointer focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-6 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none size-14 p-0 flex-shrink-0 flex items-center justify-center border-0 shadow-none"
+          data-danger="false"
+          data-placeholder=""
+          data-state="closed"
+          dir="ltr"
+          role="combobox"
+          type="button"
+        >
+          <div
+            class="truncate"
+          >
+            <span
+              style="pointer-events: none;"
+            >
+              ...
+            </span>
+          </div>
+        </button>
+        <button
+          class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-6 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none size-14 p-0 flex-shrink-0"
+          type="button"
+        >
+          10
+        </button>
+      </li>
+    </ul>
+    <button
+      aria-label="Go to next page"
+      class="transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-6 rounded-control-lg bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none size-14 p-0 flex-shrink-0"
+      type="button"
+    >
+      <svg
+        class="shrink-0 h-9 w-9"
+        fill="none"
+        height="1em"
+        viewBox="0 0 16 16"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M5.8 11.534a.63.63 0 0 1-.183-.467q0-.285.183-.467L8.4 8 5.8 5.4a.63.63 0 0 1-.183-.467q0-.282.183-.466a.63.63 0 0 1 .467-.184q.283 0 .466.184L9.8 7.533a.6.6 0 0 1 .142.217.7.7 0 0 1 .041.25.7.7 0 0 1-.041.25.6.6 0 0 1-.142.217l-3.067 3.066a.63.63 0 0 1-.466.184.63.63 0 0 1-.467-.184"
+          fill="currentColor"
+        />
+      </svg>
+    </button>
+  </div>
+</nav>
+`;

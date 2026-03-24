@@ -1,0 +1,92 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Breadcrumbs > should match snapshot for breadcrumbs with slash separator 1`] = `
+<nav
+  aria-label="Breadcrumb"
+  class="align-items group flex flex-nowrap gap-4"
+>
+  <div
+    class="text-(--static-stroke-strong) typography-caption-strong-md h-forms-sm min-h-forms-sm flex w-5 items-center justify-center first:-mr-4"
+  >
+    <span>
+      /
+    </span>
+  </div>
+  <button
+    class="outline-dynamic-primary-default typography-caption-md h-forms-sm min-h-forms-sm rounded-control-large bg-dynamic-secondary-alpha-default text-static-subtle flex items-center gap-4 px-5 focus-visible:wds-focus-visible hover:bg-dynamic-secondary-alpha-hover focus-visible:bg-dynamic-secondary-alpha-default active:bg-dynamic-secondary-alpha-pressed cursor-pointer"
+    tabindex="0"
+    type="button"
+  >
+    Page 1
+  </button>
+  <div
+    class="text-(--static-stroke-strong) typography-caption-strong-md h-forms-sm min-h-forms-sm flex w-5 items-center justify-center first:-mr-4"
+  >
+    <span>
+      /
+    </span>
+  </div>
+  <button
+    class="outline-dynamic-primary-default typography-caption-md h-forms-sm min-h-forms-sm rounded-control-large bg-dynamic-secondary-alpha-default text-static-subtle flex items-center gap-4 px-5 focus-visible:wds-focus-visible hover:bg-dynamic-secondary-alpha-hover focus-visible:bg-dynamic-secondary-alpha-default active:bg-dynamic-secondary-alpha-pressed cursor-pointer"
+    tabindex="0"
+    type="button"
+  >
+    Page 2
+  </button>
+  <div
+    class="text-(--static-stroke-strong) typography-caption-strong-md h-forms-sm min-h-forms-sm flex w-5 items-center justify-center first:-mr-4"
+  >
+    <span>
+      /
+    </span>
+  </div>
+  <button
+    aria-disabled="true"
+    class="outline-dynamic-primary-default typography-caption-md h-forms-sm min-h-forms-sm rounded-control-large bg-dynamic-secondary-alpha-default flex items-center gap-4 px-5 text-static-base wds-disabled"
+    tabindex="-1"
+    type="button"
+  >
+    Page 3
+  </button>
+</nav>
+`;
+
+exports[`Breadcrumbs > should match snapshot for composable breadcrumbs 1`] = `
+<nav
+  aria-label="Breadcrumb"
+  class="align-items group flex flex-nowrap gap-4"
+>
+  <button
+    class="outline-dynamic-primary-default typography-caption-md h-forms-sm min-h-forms-sm rounded-control-large bg-dynamic-secondary-alpha-default text-static-subtle flex items-center gap-4 px-5 focus-visible:wds-focus-visible hover:bg-dynamic-secondary-alpha-hover focus-visible:bg-dynamic-secondary-alpha-default active:bg-dynamic-secondary-alpha-pressed cursor-pointer"
+    tabindex="0"
+    type="button"
+  >
+    Page 1
+  </button>
+  <div
+    class="text-(--static-stroke-strong) typography-caption-strong-md h-forms-sm min-h-forms-sm flex w-5 items-center justify-center first:-mr-4"
+  >
+    /
+  </div>
+  <button
+    class="outline-dynamic-primary-default typography-caption-md h-forms-sm min-h-forms-sm rounded-control-large bg-dynamic-secondary-alpha-default text-static-subtle flex items-center gap-4 px-5 focus-visible:wds-focus-visible hover:bg-dynamic-secondary-alpha-hover focus-visible:bg-dynamic-secondary-alpha-default active:bg-dynamic-secondary-alpha-pressed cursor-pointer"
+    tabindex="0"
+    type="button"
+  >
+    Page 2
+  </button>
+  <div
+    class="text-(--static-stroke-strong) typography-caption-strong-md h-forms-sm min-h-forms-sm flex w-5 items-center justify-center first:-mr-4"
+  >
+    /
+  </div>
+  <button
+    aria-disabled="true"
+    class="outline-dynamic-primary-default typography-caption-md h-forms-sm min-h-forms-sm rounded-control-large bg-dynamic-secondary-alpha-default flex items-center gap-4 px-5 text-static-base wds-disabled"
+    tabindex="-1"
+    type="button"
+  >
+    Page 3
+  </button>
+</nav>
+`;

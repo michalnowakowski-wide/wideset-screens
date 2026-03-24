@@ -1,0 +1,347 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Popup Snapshots > matches snapshot for default popup 1`] = `
+<body>
+  <span
+    data-radix-focus-guard=""
+    style="outline: none; opacity: 0; position: fixed; pointer-events: none;"
+    tabindex="0"
+  />
+  <div>
+    <button
+      aria-controls="radix-_r_5_"
+      aria-expanded="true"
+      aria-haspopup="dialog"
+      data-state="open"
+      type="button"
+    >
+      Open
+    </button>
+    <div
+      data-radix-popper-content-wrapper=""
+      style="position: fixed; left: 0px; top: 0px; transform: translate(0, -200%); min-width: max-content;"
+    >
+      <div
+        class="rounded-container-lg flex w-[492px] flex-col overflow-hidden border bg-static-overlay border-dynamic-secondary-default shadow-static-interactive-elevation-medium outline-hidden data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0 data-[state=closed]:zoom-out-95 data-[state=open]:zoom-in-95 data-[side=bottom]:slide-in-from-top-2 data-[side=left]:slide-in-from-right-2 data-[side=right]:slide-in-from-left-2 data-[side=top]:slide-in-from-bottom-2"
+        data-align="start"
+        data-side="bottom"
+        data-state="open"
+        id="radix-_r_5_"
+        role="dialog"
+        style="--radix-popover-content-transform-origin: var(--radix-popper-transform-origin); --radix-popover-content-available-width: var(--radix-popper-available-width); --radix-popover-content-available-height: var(--radix-popper-available-height); --radix-popover-trigger-width: var(--radix-popper-anchor-width); --radix-popover-trigger-height: var(--radix-popper-anchor-height); animation: none;"
+        tabindex="-1"
+      >
+        <div
+          class="px-11 py-9"
+        >
+          <h2
+            class="text-static-text-strong typography-title-sm"
+          >
+            Snapshot Title
+          </h2>
+        </div>
+        <div
+          class="overflow-hidden grow border-dynamic-secondary-default border-t"
+          dir="ltr"
+          style="position: relative; --radix-scroll-area-corner-width: 0px; --radix-scroll-area-corner-height: 0px;"
+        >
+          <style>
+            [data-radix-scroll-area-viewport]{scrollbar-width:none;-ms-overflow-style:none;-webkit-overflow-scrolling:touch;}[data-radix-scroll-area-viewport]::-webkit-scrollbar{display:none}
+          </style>
+          <div
+            class="h-full w-full max-w-full min-w-0"
+            data-radix-scroll-area-viewport=""
+            style="overflow-x: hidden; overflow-y: scroll;"
+          >
+            <div
+              style="min-width: 100%; display: table;"
+            >
+              <div
+                class="min-h-full p-11"
+              >
+                Snapshot Content
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="border-dynamic-secondary-default bg-static-background flex border-t px-11 py-9 justify-end gap-5"
+        >
+          <button
+            class="w-fit transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm py-6 gap-7 rounded-control-lg px-7 bg-dynamic-primary-default text-dynamic-on-primary-default outline-dynamic-primary-default hover:bg-dynamic-primary-hover active:bg-dynamic-primary-pressed disabled:bg-dynamic-primary-disabled disabled:text-dynamic-on-primary-disabled"
+            type="button"
+          >
+            Save
+          </button>
+          <button
+            class="w-fit transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default border typography-label-strong-sm py-6 gap-7 rounded-control-lg px-7 border-dynamic-secondary-default bg-static-highlight-subtle text-dynamic-secondary-default outline-dynamic-primary-default hover:border-dynamic-secondary-hover hover:text-dynamic-secondary-hover active:border-dynamic-secondary-pressed active:text-dynamic-secondary-pressed disabled:border-dynamic-secondary-disabled disabled:text-dynamic-secondary-disabled"
+            type="button"
+          >
+            Cancel
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <span
+    data-radix-focus-guard=""
+    style="outline: none; opacity: 0; position: fixed; pointer-events: none;"
+    tabindex="0"
+  />
+</body>
+`;
+
+exports[`Popup Snapshots > matches snapshot for persistent popup 1`] = `
+<body>
+  <span
+    data-radix-focus-guard=""
+    style="outline: none; opacity: 0; position: fixed; pointer-events: none;"
+    tabindex="0"
+  />
+  <div>
+    <button
+      aria-controls="radix-_r_7_"
+      aria-expanded="true"
+      aria-haspopup="dialog"
+      data-state="open"
+      type="button"
+    >
+      Open
+    </button>
+    <div
+      data-radix-popper-content-wrapper=""
+      style="position: fixed; left: 0px; top: 0px; transform: translate(0, -200%); min-width: max-content;"
+    >
+      <div
+        class="rounded-container-lg flex w-[492px] flex-col overflow-hidden border bg-static-overlay border-dynamic-secondary-default shadow-static-interactive-elevation-medium outline-hidden data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0 data-[state=closed]:zoom-out-95 data-[state=open]:zoom-in-95 data-[side=bottom]:slide-in-from-top-2 data-[side=left]:slide-in-from-right-2 data-[side=right]:slide-in-from-left-2 data-[side=top]:slide-in-from-bottom-2"
+        data-align="start"
+        data-side="bottom"
+        data-state="open"
+        id="radix-_r_7_"
+        role="dialog"
+        style="--radix-popover-content-transform-origin: var(--radix-popper-transform-origin); --radix-popover-content-available-width: var(--radix-popper-available-width); --radix-popover-content-available-height: var(--radix-popper-available-height); --radix-popover-trigger-width: var(--radix-popper-anchor-width); --radix-popover-trigger-height: var(--radix-popper-anchor-height); animation: none;"
+        tabindex="-1"
+      >
+        <div
+          class="px-11 py-9"
+        >
+          <h2
+            class="text-static-text-strong typography-title-sm"
+          >
+            Persistent Popup
+          </h2>
+        </div>
+        <div
+          class="overflow-hidden grow border-dynamic-secondary-default border-t"
+          dir="ltr"
+          style="position: relative; --radix-scroll-area-corner-width: 0px; --radix-scroll-area-corner-height: 0px;"
+        >
+          <style>
+            [data-radix-scroll-area-viewport]{scrollbar-width:none;-ms-overflow-style:none;-webkit-overflow-scrolling:touch;}[data-radix-scroll-area-viewport]::-webkit-scrollbar{display:none}
+          </style>
+          <div
+            class="h-full w-full max-w-full min-w-0"
+            data-radix-scroll-area-viewport=""
+            style="overflow-x: hidden; overflow-y: scroll;"
+          >
+            <div
+              style="min-width: 100%; display: table;"
+            >
+              <div
+                class="min-h-full p-11"
+              >
+                Persistent content
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <span
+    data-radix-focus-guard=""
+    style="outline: none; opacity: 0; position: fixed; pointer-events: none;"
+    tabindex="0"
+  />
+</body>
+`;
+
+exports[`Popup Snapshots > matches snapshot for popup with description 1`] = `
+<body>
+  <span
+    data-radix-focus-guard=""
+    style="outline: none; opacity: 0; position: fixed; pointer-events: none;"
+    tabindex="0"
+  />
+  <div>
+    <button
+      aria-controls="radix-_r_6_"
+      aria-expanded="true"
+      aria-haspopup="dialog"
+      data-state="open"
+      type="button"
+    >
+      Open
+    </button>
+    <div
+      data-radix-popper-content-wrapper=""
+      style="position: fixed; left: 0px; top: 0px; transform: translate(0, -200%); min-width: max-content;"
+    >
+      <div
+        class="rounded-container-lg flex w-[492px] flex-col overflow-hidden border bg-static-overlay border-dynamic-secondary-default shadow-static-interactive-elevation-medium outline-hidden data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0 data-[state=closed]:zoom-out-95 data-[state=open]:zoom-in-95 data-[side=bottom]:slide-in-from-top-2 data-[side=left]:slide-in-from-right-2 data-[side=right]:slide-in-from-left-2 data-[side=top]:slide-in-from-bottom-2"
+        data-align="start"
+        data-side="bottom"
+        data-state="open"
+        id="radix-_r_6_"
+        role="dialog"
+        style="--radix-popover-content-transform-origin: var(--radix-popper-transform-origin); --radix-popover-content-available-width: var(--radix-popper-available-width); --radix-popover-content-available-height: var(--radix-popper-available-height); --radix-popover-trigger-width: var(--radix-popper-anchor-width); --radix-popover-trigger-height: var(--radix-popper-anchor-height); animation: none;"
+        tabindex="-1"
+      >
+        <div
+          class="px-11 py-9"
+        >
+          <h2
+            class="text-static-text-strong typography-title-sm"
+          >
+            Popup Title
+          </h2>
+        </div>
+        <div
+          class="overflow-hidden grow border-dynamic-secondary-default border-t"
+          dir="ltr"
+          style="position: relative; --radix-scroll-area-corner-width: 0px; --radix-scroll-area-corner-height: 0px;"
+        >
+          <style>
+            [data-radix-scroll-area-viewport]{scrollbar-width:none;-ms-overflow-style:none;-webkit-overflow-scrolling:touch;}[data-radix-scroll-area-viewport]::-webkit-scrollbar{display:none}
+          </style>
+          <div
+            class="h-full w-full max-w-full min-w-0"
+            data-radix-scroll-area-viewport=""
+            style="overflow-x: hidden; overflow-y: scroll;"
+          >
+            <div
+              style="min-width: 100%; display: table;"
+            >
+              <div
+                class="min-h-full p-11"
+              >
+                <p
+                  class="text-static-text-subtle typography-body-md"
+                >
+                  Snapshot Description
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="border-dynamic-secondary-default bg-static-background flex border-t px-11 py-9 justify-end gap-5"
+        >
+          <button
+            class="w-fit transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm py-6 gap-7 rounded-control-lg px-7 bg-dynamic-primary-default text-dynamic-on-primary-default outline-dynamic-primary-default hover:bg-dynamic-primary-hover active:bg-dynamic-primary-pressed disabled:bg-dynamic-primary-disabled disabled:text-dynamic-on-primary-disabled"
+            type="button"
+          >
+            Save
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <span
+    data-radix-focus-guard=""
+    style="outline: none; opacity: 0; position: fixed; pointer-events: none;"
+    tabindex="0"
+  />
+</body>
+`;
+
+exports[`Popup Snapshots > matches snapshot for popup with extension footer 1`] = `
+<body>
+  <span
+    data-radix-focus-guard=""
+    style="outline: none; opacity: 0; position: fixed; pointer-events: none;"
+    tabindex="0"
+  />
+  <div>
+    <button
+      aria-controls="radix-_r_8_"
+      aria-expanded="true"
+      aria-haspopup="dialog"
+      data-state="open"
+      type="button"
+    >
+      Open
+    </button>
+    <div
+      data-radix-popper-content-wrapper=""
+      style="position: fixed; left: 0px; top: 0px; transform: translate(0, -200%); min-width: max-content;"
+    >
+      <div
+        class="rounded-container-lg flex w-[492px] flex-col overflow-hidden border bg-static-overlay border-dynamic-secondary-default shadow-static-interactive-elevation-medium outline-hidden data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0 data-[state=closed]:zoom-out-95 data-[state=open]:zoom-in-95 data-[side=bottom]:slide-in-from-top-2 data-[side=left]:slide-in-from-right-2 data-[side=right]:slide-in-from-left-2 data-[side=top]:slide-in-from-bottom-2"
+        data-align="start"
+        data-side="bottom"
+        data-state="open"
+        id="radix-_r_8_"
+        role="dialog"
+        style="--radix-popover-content-transform-origin: var(--radix-popper-transform-origin); --radix-popover-content-available-width: var(--radix-popper-available-width); --radix-popover-content-available-height: var(--radix-popper-available-height); --radix-popover-trigger-width: var(--radix-popper-anchor-width); --radix-popover-trigger-height: var(--radix-popper-anchor-height); animation: none;"
+        tabindex="-1"
+      >
+        <div
+          class="px-11 py-9"
+        >
+          <h2
+            class="text-static-text-strong typography-title-sm"
+          >
+            Extension Footer
+          </h2>
+        </div>
+        <div
+          class="overflow-hidden grow border-dynamic-secondary-default border-t"
+          dir="ltr"
+          style="position: relative; --radix-scroll-area-corner-width: 0px; --radix-scroll-area-corner-height: 0px;"
+        >
+          <style>
+            [data-radix-scroll-area-viewport]{scrollbar-width:none;-ms-overflow-style:none;-webkit-overflow-scrolling:touch;}[data-radix-scroll-area-viewport]::-webkit-scrollbar{display:none}
+          </style>
+          <div
+            class="h-full w-full max-w-full min-w-0"
+            data-radix-scroll-area-viewport=""
+            style="overflow-x: hidden; overflow-y: scroll;"
+          >
+            <div
+              style="min-width: 100%; display: table;"
+            >
+              <div
+                class="min-h-full p-11"
+              >
+                Content
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="border-dynamic-secondary-default bg-static-background flex border-t px-11 py-9 justify-between"
+        >
+          <button
+            class="w-fit transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm py-6 gap-7 rounded-control-lg px-7 bg-dynamic-secondary-alpha-default text-dynamic-secondary-default outline-dynamic-primary-default hover:bg-dynamic-secondary-alpha-hover hover:text-dynamic-secondary-hover active:bg-dynamic-secondary-alpha-pressed active:text-dynamic-secondary-pressed disabled:text-dynamic-secondary-disabled disabled:bg-none"
+            type="button"
+          >
+            Get help
+          </button>
+          <button
+            class="w-fit transition-colors transition-border duration-75 box-content relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm py-6 gap-7 rounded-control-lg px-7 bg-dynamic-primary-default text-dynamic-on-primary-default outline-dynamic-primary-default hover:bg-dynamic-primary-hover active:bg-dynamic-primary-pressed disabled:bg-dynamic-primary-disabled disabled:text-dynamic-on-primary-disabled"
+            type="button"
+          >
+            Save
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <span
+    data-radix-focus-guard=""
+    style="outline: none; opacity: 0; position: fixed; pointer-events: none;"
+    tabindex="0"
+  />
+</body>
+`;

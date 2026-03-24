@@ -1,0 +1,675 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Accordion > should match snapshot for accordion with size="lg" 1`] = `
+<div
+  class="w-full"
+  data-orientation="vertical"
+>
+  <div
+    class="border-b border-dynamic-border-secondary-default radix-disabled:border-static-border-base wds-focus-within overflow-hidden focus-within:rounded-container-medium group/item"
+    data-orientation="vertical"
+    data-state="open"
+  >
+    <button
+      aria-controls="radix-_r_1d_"
+      aria-expanded="true"
+      class="flex w-full items-center text-left outline-hidden group/trigger bg-dynamic-fill-secondary-alpha-default text-static-text-strong typography-label-strong-sm radix-disabled:text-static-text-subtle px-4 py-3 radix-disabled:hover:no-underline hover:underline"
+      data-orientation="vertical"
+      data-radix-collection-item=""
+      data-state="open"
+      id="radix-_r_1c_"
+      type="button"
+    >
+      <div />
+      Item 1
+      <div
+        class="relative inline-flex cursor-pointer items-center justify-center gap-2.5 rounded-md outline-offset-2 outline-black focus-visible:outline-2 disabled:pointer-events-none typography-label-strong-sm px-3 bg-dynamic-background-secondary-opacity-empty-default hover:bg-dynamic-background-secondary-opacity-empty-hover hover:text-dynamic-text-secondary-hover active:bg-dynamic-background-secondary-opacity-empty-pressed active:text-dynamic-text-secondary-pressed disabled:text-dynamic-text-secondary-disabled shrink-0 h-8 w-8 duration-standard ml-auto text-inherit transition-transform group-data-[state=open]/trigger:rotate-180 pointer-events-none"
+        tabindex="-1"
+      >
+        <div
+          class="-mx-1"
+        >
+          <svg
+            class="shrink-0 h-4 w-4"
+            fill="none"
+            height="1em"
+            viewBox="0 0 14 14"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+      </div>
+    </button>
+    <div
+      aria-labelledby="radix-_r_1c_"
+      class="text-static-text-subtle p-4"
+      data-orientation="vertical"
+      data-state="open"
+      id="radix-_r_1d_"
+      role="region"
+      style="--radix-accordion-content-height: var(--radix-collapsible-content-height); --radix-accordion-content-width: var(--radix-collapsible-content-width); transition-duration: 0s; animation-name: none;"
+    >
+      Content 1
+    </div>
+  </div>
+  <div
+    class="border-b border-dynamic-border-secondary-default radix-disabled:border-static-border-base wds-focus-within overflow-hidden focus-within:rounded-container-medium group/item"
+    data-orientation="vertical"
+    data-state="closed"
+  >
+    <button
+      aria-controls="radix-_r_1f_"
+      aria-expanded="false"
+      class="flex w-full items-center text-left outline-hidden group/trigger bg-dynamic-fill-secondary-alpha-default text-static-text-strong typography-label-strong-sm radix-disabled:text-static-text-subtle px-4 py-3 radix-disabled:hover:no-underline hover:underline"
+      data-orientation="vertical"
+      data-radix-collection-item=""
+      data-state="closed"
+      id="radix-_r_1e_"
+      type="button"
+    >
+      <div />
+      Item 2
+      <div
+        class="relative inline-flex cursor-pointer items-center justify-center gap-2.5 rounded-md outline-offset-2 outline-black focus-visible:outline-2 disabled:pointer-events-none typography-label-strong-sm px-3 bg-dynamic-background-secondary-opacity-empty-default hover:bg-dynamic-background-secondary-opacity-empty-hover hover:text-dynamic-text-secondary-hover active:bg-dynamic-background-secondary-opacity-empty-pressed active:text-dynamic-text-secondary-pressed disabled:text-dynamic-text-secondary-disabled shrink-0 h-8 w-8 duration-standard ml-auto text-inherit transition-transform group-data-[state=open]/trigger:rotate-180 pointer-events-none"
+        tabindex="-1"
+      >
+        <div
+          class="-mx-1"
+        >
+          <svg
+            class="shrink-0 h-4 w-4"
+            fill="none"
+            height="1em"
+            viewBox="0 0 14 14"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+      </div>
+    </button>
+    <div
+      aria-labelledby="radix-_r_1e_"
+      class="text-static-text-subtle p-4"
+      data-orientation="vertical"
+      data-state="closed"
+      hidden=""
+      id="radix-_r_1f_"
+      role="region"
+      style="--radix-accordion-content-height: var(--radix-collapsible-content-height); --radix-accordion-content-width: var(--radix-collapsible-content-width);"
+    />
+  </div>
+</div>
+`;
+
+exports[`Accordion > should match snapshot for accordion with size="md" 1`] = `
+<div
+  class="w-full"
+  data-orientation="vertical"
+>
+  <div
+    class="border-b border-dynamic-border-secondary-default radix-disabled:border-static-border-base wds-focus-within overflow-hidden focus-within:rounded-container-medium group/item"
+    data-orientation="vertical"
+    data-state="open"
+  >
+    <button
+      aria-controls="radix-_r_19_"
+      aria-expanded="true"
+      class="flex w-full items-center text-left outline-hidden group/trigger bg-dynamic-fill-secondary-alpha-default text-static-text-strong typography-label-strong-sm radix-disabled:text-static-text-subtle px-4 py-2 radix-disabled:hover:no-underline hover:underline"
+      data-orientation="vertical"
+      data-radix-collection-item=""
+      data-state="open"
+      id="radix-_r_18_"
+      type="button"
+    >
+      <div />
+      Item 1
+      <div
+        class="relative inline-flex cursor-pointer items-center justify-center gap-2.5 rounded-md outline-offset-2 outline-black focus-visible:outline-2 disabled:pointer-events-none typography-label-strong-sm px-3 bg-dynamic-background-secondary-opacity-empty-default hover:bg-dynamic-background-secondary-opacity-empty-hover hover:text-dynamic-text-secondary-hover active:bg-dynamic-background-secondary-opacity-empty-pressed active:text-dynamic-text-secondary-pressed disabled:text-dynamic-text-secondary-disabled shrink-0 h-8 w-8 duration-standard ml-auto text-inherit transition-transform group-data-[state=open]/trigger:rotate-180 pointer-events-none"
+        tabindex="-1"
+      >
+        <div
+          class="-mx-1"
+        >
+          <svg
+            class="shrink-0 h-4 w-4"
+            fill="none"
+            height="1em"
+            viewBox="0 0 14 14"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+      </div>
+    </button>
+    <div
+      aria-labelledby="radix-_r_18_"
+      class="text-static-text-subtle p-4"
+      data-orientation="vertical"
+      data-state="open"
+      id="radix-_r_19_"
+      role="region"
+      style="--radix-accordion-content-height: var(--radix-collapsible-content-height); --radix-accordion-content-width: var(--radix-collapsible-content-width); transition-duration: 0s; animation-name: none;"
+    >
+      Content 1
+    </div>
+  </div>
+  <div
+    class="border-b border-dynamic-border-secondary-default radix-disabled:border-static-border-base wds-focus-within overflow-hidden focus-within:rounded-container-medium group/item"
+    data-orientation="vertical"
+    data-state="closed"
+  >
+    <button
+      aria-controls="radix-_r_1b_"
+      aria-expanded="false"
+      class="flex w-full items-center text-left outline-hidden group/trigger bg-dynamic-fill-secondary-alpha-default text-static-text-strong typography-label-strong-sm radix-disabled:text-static-text-subtle px-4 py-2 radix-disabled:hover:no-underline hover:underline"
+      data-orientation="vertical"
+      data-radix-collection-item=""
+      data-state="closed"
+      id="radix-_r_1a_"
+      type="button"
+    >
+      <div />
+      Item 2
+      <div
+        class="relative inline-flex cursor-pointer items-center justify-center gap-2.5 rounded-md outline-offset-2 outline-black focus-visible:outline-2 disabled:pointer-events-none typography-label-strong-sm px-3 bg-dynamic-background-secondary-opacity-empty-default hover:bg-dynamic-background-secondary-opacity-empty-hover hover:text-dynamic-text-secondary-hover active:bg-dynamic-background-secondary-opacity-empty-pressed active:text-dynamic-text-secondary-pressed disabled:text-dynamic-text-secondary-disabled shrink-0 h-8 w-8 duration-standard ml-auto text-inherit transition-transform group-data-[state=open]/trigger:rotate-180 pointer-events-none"
+        tabindex="-1"
+      >
+        <div
+          class="-mx-1"
+        >
+          <svg
+            class="shrink-0 h-4 w-4"
+            fill="none"
+            height="1em"
+            viewBox="0 0 14 14"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+      </div>
+    </button>
+    <div
+      aria-labelledby="radix-_r_1a_"
+      class="text-static-text-subtle p-4"
+      data-orientation="vertical"
+      data-state="closed"
+      hidden=""
+      id="radix-_r_1b_"
+      role="region"
+      style="--radix-accordion-content-height: var(--radix-collapsible-content-height); --radix-accordion-content-width: var(--radix-collapsible-content-width);"
+    />
+  </div>
+</div>
+`;
+
+exports[`Accordion > should match snapshot for accordion with size="sm" 1`] = `
+<div
+  class="w-full"
+  data-orientation="vertical"
+>
+  <div
+    class="border-b border-dynamic-border-secondary-default radix-disabled:border-static-border-base wds-focus-within overflow-hidden focus-within:rounded-container-medium group/item"
+    data-orientation="vertical"
+    data-state="open"
+  >
+    <button
+      aria-controls="radix-_r_15_"
+      aria-expanded="true"
+      class="flex w-full items-center text-left outline-hidden group/trigger bg-dynamic-fill-secondary-alpha-default text-static-text-strong typography-label-strong-sm radix-disabled:text-static-text-subtle px-3 py-2 radix-disabled:hover:no-underline hover:underline"
+      data-orientation="vertical"
+      data-radix-collection-item=""
+      data-state="open"
+      id="radix-_r_14_"
+      type="button"
+    >
+      <div />
+      Item 1
+      <div
+        class="relative inline-flex cursor-pointer items-center justify-center gap-2.5 rounded-md outline-offset-2 outline-black focus-visible:outline-2 disabled:pointer-events-none typography-label-strong-sm px-2.5 bg-dynamic-background-secondary-opacity-empty-default hover:bg-dynamic-background-secondary-opacity-empty-hover hover:text-dynamic-text-secondary-hover active:bg-dynamic-background-secondary-opacity-empty-pressed active:text-dynamic-text-secondary-pressed disabled:text-dynamic-text-secondary-disabled shrink-0 h-6 w-6 duration-standard ml-auto text-inherit transition-transform group-data-[state=open]/trigger:rotate-180 pointer-events-none"
+        tabindex="-1"
+      >
+        <div
+          class="-mx-1"
+        >
+          <svg
+            class="shrink-0 h-3.5 w-3.5"
+            fill="none"
+            height="1em"
+            viewBox="0 0 14 14"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+      </div>
+    </button>
+    <div
+      aria-labelledby="radix-_r_14_"
+      class="text-static-text-subtle p-4"
+      data-orientation="vertical"
+      data-state="open"
+      id="radix-_r_15_"
+      role="region"
+      style="--radix-accordion-content-height: var(--radix-collapsible-content-height); --radix-accordion-content-width: var(--radix-collapsible-content-width); transition-duration: 0s; animation-name: none;"
+    >
+      Content 1
+    </div>
+  </div>
+  <div
+    class="border-b border-dynamic-border-secondary-default radix-disabled:border-static-border-base wds-focus-within overflow-hidden focus-within:rounded-container-medium group/item"
+    data-orientation="vertical"
+    data-state="closed"
+  >
+    <button
+      aria-controls="radix-_r_17_"
+      aria-expanded="false"
+      class="flex w-full items-center text-left outline-hidden group/trigger bg-dynamic-fill-secondary-alpha-default text-static-text-strong typography-label-strong-sm radix-disabled:text-static-text-subtle px-3 py-2 radix-disabled:hover:no-underline hover:underline"
+      data-orientation="vertical"
+      data-radix-collection-item=""
+      data-state="closed"
+      id="radix-_r_16_"
+      type="button"
+    >
+      <div />
+      Item 2
+      <div
+        class="relative inline-flex cursor-pointer items-center justify-center gap-2.5 rounded-md outline-offset-2 outline-black focus-visible:outline-2 disabled:pointer-events-none typography-label-strong-sm px-2.5 bg-dynamic-background-secondary-opacity-empty-default hover:bg-dynamic-background-secondary-opacity-empty-hover hover:text-dynamic-text-secondary-hover active:bg-dynamic-background-secondary-opacity-empty-pressed active:text-dynamic-text-secondary-pressed disabled:text-dynamic-text-secondary-disabled shrink-0 h-6 w-6 duration-standard ml-auto text-inherit transition-transform group-data-[state=open]/trigger:rotate-180 pointer-events-none"
+        tabindex="-1"
+      >
+        <div
+          class="-mx-1"
+        >
+          <svg
+            class="shrink-0 h-3.5 w-3.5"
+            fill="none"
+            height="1em"
+            viewBox="0 0 14 14"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+      </div>
+    </button>
+    <div
+      aria-labelledby="radix-_r_16_"
+      class="text-static-text-subtle p-4"
+      data-orientation="vertical"
+      data-state="closed"
+      hidden=""
+      id="radix-_r_17_"
+      role="region"
+      style="--radix-accordion-content-height: var(--radix-collapsible-content-height); --radix-accordion-content-width: var(--radix-collapsible-content-width);"
+    />
+  </div>
+</div>
+`;
+
+exports[`Accordion > should match snapshot for contained variant 1`] = `
+<div
+  class="w-full space-y-2"
+  data-orientation="vertical"
+>
+  <div
+    class="rounded-container-small border border-dynamic-border-secondary-default radix-disabled:border-static-border-base wds-focus-within overflow-hidden focus-within:rounded-container-medium group/item"
+    data-orientation="vertical"
+    data-state="open"
+  >
+    <button
+      aria-controls="radix-_r_1h_"
+      aria-expanded="true"
+      class="flex w-full items-center text-left outline-hidden group/trigger bg-dynamic-fill-secondary-alpha-default text-static-text-strong typography-label-strong-sm radix-disabled:text-static-text-subtle px-4 py-2 active:bg-dynamic-background-secondary-opacity-empty-pressed group-hover/item:bg-dynamic-background-secondary-opacity-empty-hover radix-disabled:pointer-events-none radix-disabled:group-hover/item:bg-dynamic-background-secondary-opacity-empty-default"
+      data-orientation="vertical"
+      data-radix-collection-item=""
+      data-state="open"
+      id="radix-_r_1g_"
+      type="button"
+    >
+      <div />
+      Item 1
+      <div
+        class="relative inline-flex cursor-pointer items-center justify-center gap-2.5 rounded-md outline-offset-2 outline-black focus-visible:outline-2 disabled:pointer-events-none typography-label-strong-sm px-3 bg-dynamic-background-secondary-opacity-empty-default hover:bg-dynamic-background-secondary-opacity-empty-hover hover:text-dynamic-text-secondary-hover active:bg-dynamic-background-secondary-opacity-empty-pressed active:text-dynamic-text-secondary-pressed disabled:text-dynamic-text-secondary-disabled shrink-0 h-8 w-8 duration-standard ml-auto text-inherit transition-transform group-data-[state=open]/trigger:rotate-180 pointer-events-none"
+        tabindex="-1"
+      >
+        <div
+          class="-mx-1"
+        >
+          <svg
+            class="shrink-0 h-4 w-4"
+            fill="none"
+            height="1em"
+            viewBox="0 0 14 14"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+      </div>
+    </button>
+    <div
+      aria-labelledby="radix-_r_1g_"
+      class="text-static-text-subtle p-4 group-hover/item:bg-dynamic-background-secondary-opacity-empty-hover"
+      data-orientation="vertical"
+      data-state="open"
+      id="radix-_r_1h_"
+      role="region"
+      style="--radix-accordion-content-height: var(--radix-collapsible-content-height); --radix-accordion-content-width: var(--radix-collapsible-content-width); transition-duration: 0s; animation-name: none;"
+    >
+      Content 1
+    </div>
+  </div>
+  <div
+    class="rounded-container-small border border-dynamic-border-secondary-default radix-disabled:border-static-border-base wds-focus-within overflow-hidden focus-within:rounded-container-medium group/item"
+    data-orientation="vertical"
+    data-state="closed"
+  >
+    <button
+      aria-controls="radix-_r_1j_"
+      aria-expanded="false"
+      class="flex w-full items-center text-left outline-hidden group/trigger bg-dynamic-fill-secondary-alpha-default text-static-text-strong typography-label-strong-sm radix-disabled:text-static-text-subtle px-4 py-2 active:bg-dynamic-background-secondary-opacity-empty-pressed group-hover/item:bg-dynamic-background-secondary-opacity-empty-hover radix-disabled:pointer-events-none radix-disabled:group-hover/item:bg-dynamic-background-secondary-opacity-empty-default"
+      data-orientation="vertical"
+      data-radix-collection-item=""
+      data-state="closed"
+      id="radix-_r_1i_"
+      type="button"
+    >
+      <div />
+      Item 2
+      <div
+        class="relative inline-flex cursor-pointer items-center justify-center gap-2.5 rounded-md outline-offset-2 outline-black focus-visible:outline-2 disabled:pointer-events-none typography-label-strong-sm px-3 bg-dynamic-background-secondary-opacity-empty-default hover:bg-dynamic-background-secondary-opacity-empty-hover hover:text-dynamic-text-secondary-hover active:bg-dynamic-background-secondary-opacity-empty-pressed active:text-dynamic-text-secondary-pressed disabled:text-dynamic-text-secondary-disabled shrink-0 h-8 w-8 duration-standard ml-auto text-inherit transition-transform group-data-[state=open]/trigger:rotate-180 pointer-events-none"
+        tabindex="-1"
+      >
+        <div
+          class="-mx-1"
+        >
+          <svg
+            class="shrink-0 h-4 w-4"
+            fill="none"
+            height="1em"
+            viewBox="0 0 14 14"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+      </div>
+    </button>
+    <div
+      aria-labelledby="radix-_r_1i_"
+      class="text-static-text-subtle p-4 group-hover/item:bg-dynamic-background-secondary-opacity-empty-hover"
+      data-orientation="vertical"
+      data-state="closed"
+      hidden=""
+      id="radix-_r_1j_"
+      role="region"
+      style="--radix-accordion-content-height: var(--radix-collapsible-content-height); --radix-accordion-content-width: var(--radix-collapsible-content-width);"
+    />
+  </div>
+</div>
+`;
+
+exports[`Accordion > should match snapshot for default accordion 1`] = `
+<div
+  class="w-full"
+  data-orientation="vertical"
+>
+  <div
+    class="border-b border-dynamic-border-secondary-default radix-disabled:border-static-border-base wds-focus-within overflow-hidden focus-within:rounded-container-medium group/item"
+    data-orientation="vertical"
+    data-state="open"
+  >
+    <button
+      aria-controls="radix-_r_t_"
+      aria-expanded="true"
+      class="flex w-full items-center text-left outline-hidden group/trigger bg-dynamic-fill-secondary-alpha-default text-static-text-strong typography-label-strong-sm radix-disabled:text-static-text-subtle px-4 py-2 radix-disabled:hover:no-underline hover:underline"
+      data-orientation="vertical"
+      data-radix-collection-item=""
+      data-state="open"
+      id="radix-_r_s_"
+      type="button"
+    >
+      <div />
+      Item 1
+      <div
+        class="relative inline-flex cursor-pointer items-center justify-center gap-2.5 rounded-md outline-offset-2 outline-black focus-visible:outline-2 disabled:pointer-events-none typography-label-strong-sm px-3 bg-dynamic-background-secondary-opacity-empty-default hover:bg-dynamic-background-secondary-opacity-empty-hover hover:text-dynamic-text-secondary-hover active:bg-dynamic-background-secondary-opacity-empty-pressed active:text-dynamic-text-secondary-pressed disabled:text-dynamic-text-secondary-disabled shrink-0 h-8 w-8 duration-standard ml-auto text-inherit transition-transform group-data-[state=open]/trigger:rotate-180 pointer-events-none"
+        tabindex="-1"
+      >
+        <div
+          class="-mx-1"
+        >
+          <svg
+            class="shrink-0 h-4 w-4"
+            fill="none"
+            height="1em"
+            viewBox="0 0 14 14"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+      </div>
+    </button>
+    <div
+      aria-labelledby="radix-_r_s_"
+      class="text-static-text-subtle p-4"
+      data-orientation="vertical"
+      data-state="open"
+      id="radix-_r_t_"
+      role="region"
+      style="--radix-accordion-content-height: var(--radix-collapsible-content-height); --radix-accordion-content-width: var(--radix-collapsible-content-width); transition-duration: 0s; animation-name: none;"
+    >
+      Content 1
+    </div>
+  </div>
+  <div
+    class="border-b border-dynamic-border-secondary-default radix-disabled:border-static-border-base wds-focus-within overflow-hidden focus-within:rounded-container-medium group/item"
+    data-orientation="vertical"
+    data-state="closed"
+  >
+    <button
+      aria-controls="radix-_r_v_"
+      aria-expanded="false"
+      class="flex w-full items-center text-left outline-hidden group/trigger bg-dynamic-fill-secondary-alpha-default text-static-text-strong typography-label-strong-sm radix-disabled:text-static-text-subtle px-4 py-2 radix-disabled:hover:no-underline hover:underline"
+      data-orientation="vertical"
+      data-radix-collection-item=""
+      data-state="closed"
+      id="radix-_r_u_"
+      type="button"
+    >
+      <div />
+      Item 2
+      <div
+        class="relative inline-flex cursor-pointer items-center justify-center gap-2.5 rounded-md outline-offset-2 outline-black focus-visible:outline-2 disabled:pointer-events-none typography-label-strong-sm px-3 bg-dynamic-background-secondary-opacity-empty-default hover:bg-dynamic-background-secondary-opacity-empty-hover hover:text-dynamic-text-secondary-hover active:bg-dynamic-background-secondary-opacity-empty-pressed active:text-dynamic-text-secondary-pressed disabled:text-dynamic-text-secondary-disabled shrink-0 h-8 w-8 duration-standard ml-auto text-inherit transition-transform group-data-[state=open]/trigger:rotate-180 pointer-events-none"
+        tabindex="-1"
+      >
+        <div
+          class="-mx-1"
+        >
+          <svg
+            class="shrink-0 h-4 w-4"
+            fill="none"
+            height="1em"
+            viewBox="0 0 14 14"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+      </div>
+    </button>
+    <div
+      aria-labelledby="radix-_r_u_"
+      class="text-static-text-subtle p-4"
+      data-orientation="vertical"
+      data-state="closed"
+      hidden=""
+      id="radix-_r_v_"
+      role="region"
+      style="--radix-accordion-content-height: var(--radix-collapsible-content-height); --radix-accordion-content-width: var(--radix-collapsible-content-width);"
+    />
+  </div>
+</div>
+`;
+
+exports[`Accordion > should match snapshot for disabled accordion 1`] = `
+<div
+  class="w-full"
+  data-orientation="vertical"
+>
+  <div
+    class="border-b border-dynamic-border-secondary-default radix-disabled:border-static-border-base wds-focus-within overflow-hidden focus-within:rounded-container-medium group/item"
+    data-disabled=""
+    data-orientation="vertical"
+    data-state="open"
+  >
+    <button
+      aria-controls="radix-_r_11_"
+      aria-expanded="true"
+      class="flex w-full items-center text-left outline-hidden group/trigger bg-dynamic-fill-secondary-alpha-default text-static-text-strong typography-label-strong-sm radix-disabled:text-static-text-subtle px-4 py-2 radix-disabled:hover:no-underline hover:underline"
+      data-disabled=""
+      data-orientation="vertical"
+      data-radix-collection-item=""
+      data-state="open"
+      disabled=""
+      id="radix-_r_10_"
+      type="button"
+    >
+      <div />
+      Item 1
+      <div
+        class="relative inline-flex cursor-pointer items-center justify-center gap-2.5 rounded-md outline-offset-2 outline-black focus-visible:outline-2 disabled:pointer-events-none typography-label-strong-sm px-3 bg-dynamic-background-secondary-opacity-empty-default hover:bg-dynamic-background-secondary-opacity-empty-hover hover:text-dynamic-text-secondary-hover active:bg-dynamic-background-secondary-opacity-empty-pressed active:text-dynamic-text-secondary-pressed disabled:text-dynamic-text-secondary-disabled shrink-0 h-8 w-8 duration-standard ml-auto text-inherit transition-transform group-data-[state=open]/trigger:rotate-180 pointer-events-none"
+        tabindex="-1"
+      >
+        <div
+          class="-mx-1"
+        >
+          <svg
+            class="shrink-0 h-4 w-4"
+            fill="none"
+            height="1em"
+            viewBox="0 0 14 14"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+      </div>
+    </button>
+    <div
+      aria-labelledby="radix-_r_10_"
+      class="text-static-text-subtle p-4"
+      data-disabled=""
+      data-orientation="vertical"
+      data-state="open"
+      id="radix-_r_11_"
+      role="region"
+      style="--radix-accordion-content-height: var(--radix-collapsible-content-height); --radix-accordion-content-width: var(--radix-collapsible-content-width); transition-duration: 0s; animation-name: none;"
+    >
+      Content 1
+    </div>
+  </div>
+  <div
+    class="border-b border-dynamic-border-secondary-default radix-disabled:border-static-border-base wds-focus-within overflow-hidden focus-within:rounded-container-medium group/item"
+    data-disabled=""
+    data-orientation="vertical"
+    data-state="closed"
+  >
+    <button
+      aria-controls="radix-_r_13_"
+      aria-expanded="false"
+      class="flex w-full items-center text-left outline-hidden group/trigger bg-dynamic-fill-secondary-alpha-default text-static-text-strong typography-label-strong-sm radix-disabled:text-static-text-subtle px-4 py-2 radix-disabled:hover:no-underline hover:underline"
+      data-disabled=""
+      data-orientation="vertical"
+      data-radix-collection-item=""
+      data-state="closed"
+      disabled=""
+      id="radix-_r_12_"
+      type="button"
+    >
+      <div />
+      Item 2
+      <div
+        class="relative inline-flex cursor-pointer items-center justify-center gap-2.5 rounded-md outline-offset-2 outline-black focus-visible:outline-2 disabled:pointer-events-none typography-label-strong-sm px-3 bg-dynamic-background-secondary-opacity-empty-default hover:bg-dynamic-background-secondary-opacity-empty-hover hover:text-dynamic-text-secondary-hover active:bg-dynamic-background-secondary-opacity-empty-pressed active:text-dynamic-text-secondary-pressed disabled:text-dynamic-text-secondary-disabled shrink-0 h-8 w-8 duration-standard ml-auto text-inherit transition-transform group-data-[state=open]/trigger:rotate-180 pointer-events-none"
+        tabindex="-1"
+      >
+        <div
+          class="-mx-1"
+        >
+          <svg
+            class="shrink-0 h-4 w-4"
+            fill="none"
+            height="1em"
+            viewBox="0 0 14 14"
+            width="1em"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+      </div>
+    </button>
+    <div
+      aria-labelledby="radix-_r_12_"
+      class="text-static-text-subtle p-4"
+      data-disabled=""
+      data-orientation="vertical"
+      data-state="closed"
+      hidden=""
+      id="radix-_r_13_"
+      role="region"
+      style="--radix-accordion-content-height: var(--radix-collapsible-content-height); --radix-accordion-content-width: var(--radix-collapsible-content-width);"
+    />
+  </div>
+</div>
+`;

@@ -1,0 +1,265 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Thumbnail Snapshots > Size variants > matches snapshot for size lg 1`] = `
+<div
+  class="bg-dynamic-secondary-default flex items-center justify-center overflow-hidden rounded-control-lg size-14"
+>
+  <svg
+    class="size-11"
+    fill="none"
+    height="1em"
+    viewBox="0 0 32 32"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M0 16C0 8.458 0 4.686 2.343 2.343S8.458 0 16 0c7.543 0 11.314 0 13.657 2.343S32 8.458 32 16c0 7.543 0 11.314-2.343 13.657S23.543 32 16 32c-7.542 0-11.314 0-13.657-2.343S0 23.543 0 16"
+      fill="#4E3EE0"
+    />
+    <path
+      d="M21.69 12s-2.072 5.322-2.152 5.518c-.043-.096-2.36-5.518-2.36-5.518h-2.09s-2.312 5.518-2.347 5.592c-.037-.076-2.5-5.592-2.5-5.592H8l3.743 8h2.062l2.343-5.66h.037c.026.055 2.395 5.66 2.395 5.66h2.124s3.273-7.93 3.296-7.995L21.694 12z"
+      fill="#fff"
+    />
+  </svg>
+</div>
+`;
+
+exports[`Thumbnail Snapshots > Size variants > matches snapshot for size md 1`] = `
+<div
+  class="bg-dynamic-secondary-default flex items-center justify-center overflow-hidden rounded-control-md size-12"
+>
+  <svg
+    class="size-9"
+    fill="none"
+    height="1em"
+    viewBox="0 0 32 32"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M0 16C0 8.458 0 4.686 2.343 2.343S8.458 0 16 0c7.543 0 11.314 0 13.657 2.343S32 8.458 32 16c0 7.543 0 11.314-2.343 13.657S23.543 32 16 32c-7.542 0-11.314 0-13.657-2.343S0 23.543 0 16"
+      fill="#4E3EE0"
+    />
+    <path
+      d="M21.69 12s-2.072 5.322-2.152 5.518c-.043-.096-2.36-5.518-2.36-5.518h-2.09s-2.312 5.518-2.347 5.592c-.037-.076-2.5-5.592-2.5-5.592H8l3.743 8h2.062l2.343-5.66h.037c.026.055 2.395 5.66 2.395 5.66h2.124s3.273-7.93 3.296-7.995L21.694 12z"
+      fill="#fff"
+    />
+  </svg>
+</div>
+`;
+
+exports[`Thumbnail Snapshots > Size variants > matches snapshot for size sm 1`] = `
+<div
+  class="bg-dynamic-secondary-default flex items-center justify-center overflow-hidden rounded-control-md size-11"
+>
+  <svg
+    class="size-7"
+    fill="none"
+    height="1em"
+    viewBox="0 0 32 32"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M0 16C0 8.458 0 4.686 2.343 2.343S8.458 0 16 0c7.543 0 11.314 0 13.657 2.343S32 8.458 32 16c0 7.543 0 11.314-2.343 13.657S23.543 32 16 32c-7.542 0-11.314 0-13.657-2.343S0 23.543 0 16"
+      fill="#4E3EE0"
+    />
+    <path
+      d="M21.69 12s-2.072 5.322-2.152 5.518c-.043-.096-2.36-5.518-2.36-5.518h-2.09s-2.312 5.518-2.347 5.592c-.037-.076-2.5-5.592-2.5-5.592H8l3.743 8h2.062l2.343-5.66h.037c.026.055 2.395 5.66 2.395 5.66h2.124s3.273-7.93 3.296-7.995L21.694 12z"
+      fill="#fff"
+    />
+  </svg>
+</div>
+`;
+
+exports[`Thumbnail Snapshots > Size variants > matches snapshot for size xl 1`] = `
+<div
+  class="bg-dynamic-secondary-default flex items-center justify-center overflow-hidden rounded-control-lg size-16"
+>
+  <svg
+    class="size-12"
+    fill="none"
+    height="1em"
+    viewBox="0 0 32 32"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M0 16C0 8.458 0 4.686 2.343 2.343S8.458 0 16 0c7.543 0 11.314 0 13.657 2.343S32 8.458 32 16c0 7.543 0 11.314-2.343 13.657S23.543 32 16 32c-7.542 0-11.314 0-13.657-2.343S0 23.543 0 16"
+      fill="#4E3EE0"
+    />
+    <path
+      d="M21.69 12s-2.072 5.322-2.152 5.518c-.043-.096-2.36-5.518-2.36-5.518h-2.09s-2.312 5.518-2.347 5.592c-.037-.076-2.5-5.592-2.5-5.592H8l3.743 8h2.062l2.343-5.66h.037c.026.055 2.395 5.66 2.395 5.66h2.124s3.273-7.93 3.296-7.995L21.694 12z"
+      fill="#fff"
+    />
+  </svg>
+</div>
+`;
+
+exports[`Thumbnail Snapshots > Size variants > matches snapshot for size xs 1`] = `
+<div
+  class="bg-dynamic-secondary-default flex items-center justify-center overflow-hidden rounded-control-sm size-9"
+>
+  <svg
+    class="size-7"
+    fill="none"
+    height="1em"
+    viewBox="0 0 32 32"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M0 16C0 8.458 0 4.686 2.343 2.343S8.458 0 16 0c7.543 0 11.314 0 13.657 2.343S32 8.458 32 16c0 7.543 0 11.314-2.343 13.657S23.543 32 16 32c-7.542 0-11.314 0-13.657-2.343S0 23.543 0 16"
+      fill="#4E3EE0"
+    />
+    <path
+      d="M21.69 12s-2.072 5.322-2.152 5.518c-.043-.096-2.36-5.518-2.36-5.518h-2.09s-2.312 5.518-2.347 5.592c-.037-.076-2.5-5.592-2.5-5.592H8l3.743 8h2.062l2.343-5.66h.037c.026.055 2.395 5.66 2.395 5.66h2.124s3.273-7.93 3.296-7.995L21.694 12z"
+      fill="#fff"
+    />
+  </svg>
+</div>
+`;
+
+exports[`Thumbnail Snapshots > With Icon > matches snapshot with custom icon 1`] = `
+<div
+  class="bg-dynamic-secondary-default flex items-center justify-center overflow-hidden rounded-control-md size-12"
+>
+  <svg
+    class="size-9"
+    fill="none"
+    height="1em"
+    viewBox="0 0 32 32"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M0 16C0 8.458 0 4.686 2.343 2.343S8.458 0 16 0c7.543 0 11.314 0 13.657 2.343S32 8.458 32 16c0 7.543 0 11.314-2.343 13.657S23.543 32 16 32c-7.542 0-11.314 0-13.657-2.343S0 23.543 0 16"
+      fill="#4E3EE0"
+    />
+    <path
+      d="M21.69 12s-2.072 5.322-2.152 5.518c-.043-.096-2.36-5.518-2.36-5.518h-2.09s-2.312 5.518-2.347 5.592c-.037-.076-2.5-5.592-2.5-5.592H8l3.743 8h2.062l2.343-5.66h.037c.026.055 2.395 5.66 2.395 5.66h2.124s3.273-7.93 3.296-7.995L21.694 12z"
+      fill="#fff"
+    />
+  </svg>
+</div>
+`;
+
+exports[`Thumbnail Snapshots > With Icon > matches snapshot with default icon 1`] = `
+<div
+  class="bg-dynamic-secondary-default flex items-center justify-center overflow-hidden rounded-control-md size-12"
+>
+  <svg
+    class="size-9"
+    fill="none"
+    height="1em"
+    viewBox="0 0 32 32"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M0 16C0 8.458 0 4.686 2.343 2.343S8.458 0 16 0c7.543 0 11.314 0 13.657 2.343S32 8.458 32 16c0 7.543 0 11.314-2.343 13.657S23.543 32 16 32c-7.542 0-11.314 0-13.657-2.343S0 23.543 0 16"
+      fill="#4E3EE0"
+    />
+    <path
+      d="M21.69 12s-2.072 5.322-2.152 5.518c-.043-.096-2.36-5.518-2.36-5.518h-2.09s-2.312 5.518-2.347 5.592c-.037-.076-2.5-5.592-2.5-5.592H8l3.743 8h2.062l2.343-5.66h.037c.026.055 2.395 5.66 2.395 5.66h2.124s3.273-7.93 3.296-7.995L21.694 12z"
+      fill="#fff"
+    />
+  </svg>
+</div>
+`;
+
+exports[`Thumbnail Snapshots > With Image > matches snapshot with image 1`] = `
+<div
+  class="bg-dynamic-secondary-default flex items-center justify-center overflow-hidden rounded-control-md size-12"
+>
+  <img
+    alt="Test image"
+    class="size-full object-cover"
+    src="https://example.com/image.jpg"
+  />
+</div>
+`;
+
+exports[`Thumbnail Snapshots > With Image > matches snapshot with image at different sizes 1`] = `
+<div
+  class="bg-dynamic-secondary-default flex items-center justify-center overflow-hidden rounded-control-sm size-9"
+>
+  <img
+    alt="Thumbnail xs"
+    class="size-full object-cover"
+    src="https://example.com/image.jpg"
+  />
+</div>
+`;
+
+exports[`Thumbnail Snapshots > With Image > matches snapshot with image at different sizes 2`] = `
+<div
+  class="bg-dynamic-secondary-default flex items-center justify-center overflow-hidden rounded-control-md size-11"
+>
+  <img
+    alt="Thumbnail sm"
+    class="size-full object-cover"
+    src="https://example.com/image.jpg"
+  />
+</div>
+`;
+
+exports[`Thumbnail Snapshots > With Image > matches snapshot with image at different sizes 3`] = `
+<div
+  class="bg-dynamic-secondary-default flex items-center justify-center overflow-hidden rounded-control-md size-12"
+>
+  <img
+    alt="Thumbnail md"
+    class="size-full object-cover"
+    src="https://example.com/image.jpg"
+  />
+</div>
+`;
+
+exports[`Thumbnail Snapshots > With Image > matches snapshot with image at different sizes 4`] = `
+<div
+  class="bg-dynamic-secondary-default flex items-center justify-center overflow-hidden rounded-control-lg size-14"
+>
+  <img
+    alt="Thumbnail lg"
+    class="size-full object-cover"
+    src="https://example.com/image.jpg"
+  />
+</div>
+`;
+
+exports[`Thumbnail Snapshots > With Image > matches snapshot with image at different sizes 5`] = `
+<div
+  class="bg-dynamic-secondary-default flex items-center justify-center overflow-hidden rounded-control-lg size-16"
+>
+  <img
+    alt="Thumbnail xl"
+    class="size-full object-cover"
+    src="https://example.com/image.jpg"
+  />
+</div>
+`;
+
+exports[`Thumbnail Snapshots > matches snapshot with custom className 1`] = `
+<div
+  class="bg-dynamic-secondary-default flex items-center justify-center overflow-hidden rounded-control-md size-12 custom-thumbnail-class"
+>
+  <svg
+    class="size-9"
+    fill="none"
+    height="1em"
+    viewBox="0 0 32 32"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M0 16C0 8.458 0 4.686 2.343 2.343S8.458 0 16 0c7.543 0 11.314 0 13.657 2.343S32 8.458 32 16c0 7.543 0 11.314-2.343 13.657S23.543 32 16 32c-7.542 0-11.314 0-13.657-2.343S0 23.543 0 16"
+      fill="#4E3EE0"
+    />
+    <path
+      d="M21.69 12s-2.072 5.322-2.152 5.518c-.043-.096-2.36-5.518-2.36-5.518h-2.09s-2.312 5.518-2.347 5.592c-.037-.076-2.5-5.592-2.5-5.592H8l3.743 8h2.062l2.343-5.66h.037c.026.055 2.395 5.66 2.395 5.66h2.124s3.273-7.93 3.296-7.995L21.694 12z"
+      fill="#fff"
+    />
+  </svg>
+</div>
+`;

@@ -1,0 +1,28 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "declaration": true,
+    "declarationMap": true,
+    "emitDeclarationOnly": false,
+    "outDir": "./dist",
+    "noEmit": false
+  },
+  "include": ["src"],
+  "exclude": [
+    "node_modules",
+    "dist",
+    "**/*.test.ts",
+    "**/*.test.tsx",
+    "**/*.stories.tsx",
+    "**/__snapshots__/**",
+    "src/main.tsx",
+    "src/App.tsx",
+    "src/routes.ts",
+    "src/store.ts",
+    "src/pages/**",
+    "src/layout/**",
+    "src/api.ts",
+    "src/listenerMiddleware.ts"
+  ]
+}
+

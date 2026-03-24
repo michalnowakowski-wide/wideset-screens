@@ -1,0 +1,34 @@
+@reference "../../styles/index.css";
+
+/* Fix for react-day-picker v9 hidden cells */
+.rdp-hidden {
+  visibility: hidden !important;
+}
+
+.calendar-cell {
+  @apply [&:has([aria-selected].calendar-day-range-end)]:bg-dynamic-background-primary-opacity-default [&:has([aria-selected].calendar-day-range-middle)]:bg-dynamic-background-primary-opacity-default [&:has([aria-selected].calendar-day-range-start)]:bg-dynamic-background-primary-opacity-default h-10 w-10 p-0 text-center [&:has([aria-selected].calendar-day-range-end)]:rounded-r-full [&:has([aria-selected].calendar-day-range-start)]:rounded-l-full;
+}
+
+.calendar-day {
+  @apply bg-dynamic-background-secondary-opacity-empty-default text-dynamic-text-secondary-default typography-number-md hover:bg-dynamic-background-secondary-opacity-empty-hover hover:text-dynamic-text-secondary-hover active:bg-dynamic-background-secondary-opacity-empty-pressed active:text-dynamic-text-secondary-pressed disabled:text-dynamic-text-secondary-disabled flex h-full w-full items-center justify-center rounded-full focus-within:outline-2 focus-within:outline-offset-0 focus-within:outline-black disabled:hover:bg-transparent disabled:active:bg-transparent;
+}
+
+.calendar-day-today {
+  .calendar-day {
+    @apply border-dynamic-background-primary-default text-dynamic-background-primary-default rounded-full border;
+  }
+}
+
+.calendar-day-selected:not(.calendar-day-range-middle) {
+  .calendar-day {
+    @apply bg-dynamic-background-primary-default text-dynamic-text-on-primary-default typography-number-strong-md hover:bg-dynamic-background-primary-hover hover:text-dynamic-text-on-primary-hover active:bg-dynamic-background-primary-pressed active:text-dynamic-text-on-primary-pressed;
+  }
+}
+
+.calendar-day-range-middle {
+  @apply bg-dynamic-background-primary-opacity-default typography-number-md rounded-none;
+
+  .calendar-day {
+    @apply text-dynamic-background-primary-default;
+  }
+}

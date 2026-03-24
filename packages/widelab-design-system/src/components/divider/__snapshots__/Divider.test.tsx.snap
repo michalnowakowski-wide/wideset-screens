@@ -1,0 +1,234 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Divider Snapshots > Emphasis variants > matches snapshot for emphasis bold 1`] = `
+<div
+  class="flex h-9 w-full items-center gap-7"
+  role="separator"
+>
+  <div
+    class="min-w-14 flex-1 shrink-0 border-solid border-static-base border-b-4"
+  />
+  <span
+    class="typography-caption-strong-md text-static-subtle min-w-0 shrink overflow-hidden text-ellipsis whitespace-nowrap text-center"
+  >
+    Divider
+  </span>
+  <div
+    class="min-w-14 flex-1 shrink-0 border-solid border-static-base border-b-4"
+  />
+</div>
+`;
+
+exports[`Divider Snapshots > Emphasis variants > matches snapshot for emphasis default 1`] = `
+<div
+  class="flex h-9 w-full items-center gap-7"
+  role="separator"
+>
+  <div
+    class="min-w-14 flex-1 shrink-0 border-solid border-static-base border-b-2"
+  />
+  <span
+    class="typography-caption-strong-md text-static-subtle min-w-0 shrink overflow-hidden text-ellipsis whitespace-nowrap text-center"
+  >
+    Divider
+  </span>
+  <div
+    class="min-w-14 flex-1 shrink-0 border-solid border-static-base border-b-2"
+  />
+</div>
+`;
+
+exports[`Divider Snapshots > Emphasis variants > matches snapshot for emphasis thin 1`] = `
+<div
+  class="flex h-9 w-full items-center gap-7"
+  role="separator"
+>
+  <div
+    class="min-w-14 flex-1 shrink-0 border-solid border-static-base border-b-1"
+  />
+  <span
+    class="typography-caption-strong-md text-static-subtle min-w-0 shrink overflow-hidden text-ellipsis whitespace-nowrap text-center"
+  >
+    Divider
+  </span>
+  <div
+    class="min-w-14 flex-1 shrink-0 border-solid border-static-base border-b-1"
+  />
+</div>
+`;
+
+exports[`Divider Snapshots > Styles > matches snapshot for style dashed 1`] = `
+<div
+  class="flex h-9 w-full items-center gap-7"
+  role="separator"
+>
+  <div
+    class="min-w-14 flex-1 shrink-0 border-dashed border-static-base border-b-2"
+  />
+  <span
+    class="typography-caption-strong-md text-static-subtle min-w-0 shrink overflow-hidden text-ellipsis whitespace-nowrap text-center"
+  >
+    Divider
+  </span>
+  <div
+    class="min-w-14 flex-1 shrink-0 border-dashed border-static-base border-b-2"
+  />
+</div>
+`;
+
+exports[`Divider Snapshots > Styles > matches snapshot for style solid 1`] = `
+<div
+  class="flex h-9 w-full items-center gap-7"
+  role="separator"
+>
+  <div
+    class="min-w-14 flex-1 shrink-0 border-solid border-static-base border-b-2"
+  />
+  <span
+    class="typography-caption-strong-md text-static-subtle min-w-0 shrink overflow-hidden text-ellipsis whitespace-nowrap text-center"
+  >
+    Divider
+  </span>
+  <div
+    class="min-w-14 flex-1 shrink-0 border-solid border-static-base border-b-2"
+  />
+</div>
+`;
+
+exports[`Divider Snapshots > Text alignments > matches snapshot for textAlign center 1`] = `
+<div
+  class="flex h-9 w-full items-center gap-7"
+  role="separator"
+>
+  <div
+    class="min-w-14 flex-1 shrink-0 border-solid border-static-base border-b-2"
+  />
+  <span
+    class="typography-caption-strong-md text-static-subtle min-w-0 shrink overflow-hidden text-ellipsis whitespace-nowrap text-center"
+  >
+    Divider
+  </span>
+  <div
+    class="min-w-14 flex-1 shrink-0 border-solid border-static-base border-b-2"
+  />
+</div>
+`;
+
+exports[`Divider Snapshots > Text alignments > matches snapshot for textAlign left 1`] = `
+<div
+  class="flex h-9 w-full items-center gap-7"
+  role="separator"
+>
+  <span
+    class="typography-caption-strong-md text-static-subtle min-w-0 shrink overflow-hidden text-ellipsis whitespace-nowrap text-left"
+  >
+    Divider
+  </span>
+  <div
+    class="min-w-14 flex-1 shrink-0 border-solid border-static-base border-b-2"
+  />
+</div>
+`;
+
+exports[`Divider Snapshots > Text alignments > matches snapshot for textAlign right 1`] = `
+<div
+  class="flex h-9 w-full items-center gap-7"
+  role="separator"
+>
+  <div
+    class="min-w-14 flex-1 shrink-0 border-solid border-static-base border-b-2"
+  />
+  <span
+    class="typography-caption-strong-md text-static-subtle min-w-0 shrink overflow-hidden text-ellipsis whitespace-nowrap text-right"
+  >
+    Divider
+  </span>
+</div>
+`;
+
+exports[`Divider Snapshots > Weight variants > matches snapshot for weight base 1`] = `
+<div
+  class="flex h-9 w-full items-center gap-7"
+  role="separator"
+>
+  <div
+    class="min-w-14 flex-1 shrink-0 border-solid border-static-base border-b-2"
+  />
+  <span
+    class="typography-caption-strong-md text-static-subtle min-w-0 shrink overflow-hidden text-ellipsis whitespace-nowrap text-center"
+  >
+    Divider
+  </span>
+  <div
+    class="min-w-14 flex-1 shrink-0 border-solid border-static-base border-b-2"
+  />
+</div>
+`;
+
+exports[`Divider Snapshots > Weight variants > matches snapshot for weight strong 1`] = `
+<div
+  class="flex h-9 w-full items-center gap-7"
+  role="separator"
+>
+  <div
+    class="min-w-14 flex-1 shrink-0 border-solid border-static-strong border-b-2"
+  />
+  <span
+    class="typography-caption-strong-md text-static-subtle min-w-0 shrink overflow-hidden text-ellipsis whitespace-nowrap text-center"
+  >
+    Divider
+  </span>
+  <div
+    class="min-w-14 flex-1 shrink-0 border-solid border-static-strong border-b-2"
+  />
+</div>
+`;
+
+exports[`Divider Snapshots > Weight variants > matches snapshot for weight subtle 1`] = `
+<div
+  class="flex h-9 w-full items-center gap-7"
+  role="separator"
+>
+  <div
+    class="min-w-14 flex-1 shrink-0 border-solid border-static-subtle border-b-2"
+  />
+  <span
+    class="typography-caption-strong-md text-static-subtle min-w-0 shrink overflow-hidden text-ellipsis whitespace-nowrap text-center"
+  >
+    Divider
+  </span>
+  <div
+    class="min-w-14 flex-1 shrink-0 border-solid border-static-subtle border-b-2"
+  />
+</div>
+`;
+
+exports[`Divider Snapshots > matches snapshot with text 1`] = `
+<div
+  class="flex h-9 w-full items-center gap-7"
+  role="separator"
+>
+  <div
+    class="min-w-14 flex-1 shrink-0 border-solid border-static-base border-b-2"
+  />
+  <span
+    class="typography-caption-strong-md text-static-subtle min-w-0 shrink overflow-hidden text-ellipsis whitespace-nowrap text-center"
+  >
+    Divider
+  </span>
+  <div
+    class="min-w-14 flex-1 shrink-0 border-solid border-static-base border-b-2"
+  />
+</div>
+`;
+
+exports[`Divider Snapshots > matches snapshot without text 1`] = `
+<div
+  class="flex w-full items-center"
+  role="separator"
+>
+  <div
+    class="min-w-14 flex-1 shrink-0 border-solid border-static-base border-b-2"
+  />
+</div>
+`;

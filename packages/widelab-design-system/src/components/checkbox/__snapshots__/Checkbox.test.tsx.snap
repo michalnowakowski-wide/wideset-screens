@@ -1,0 +1,503 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Checkbox Snapshots > matches snapshot for checkbox with Checkbox.Label 1`] = `
+<div
+  class="flex w-fit gap-7"
+>
+  <button
+    aria-checked="false"
+    class="group relative flex border disabled:wds-disabled focus-visible:wds-focus-visible transition-colors duration-75 radix-state-unchecked:disabled:border-dynamic-secondary-disabled radix-state-unchecked:disabled:bg-static-alpha-subtle radix-state-checked:disabled:border-none radix-state-checked:disabled:bg-dynamic-primary-disabled radix-state-indeterminate:disabled:border-none radix-state-indeterminate:disabled:bg-dynamic-primary-disabled w-control-md h-control-md rounded-control-md outline-dynamic-primary-default disabled:text-dynamic-on-primary-disabled focus-visible:bg-static-highlight-base radix-state-unchecked:border-dynamic-secondary-default radix-state-unchecked:bg-static-highlight-base radix-state-unchecked:hover:border-dynamic-secondary-hover radix-state-unchecked:active:border-dynamic-secondary-pressed radix-state-checked:border-none radix-state-checked:bg-dynamic-primary-default radix-state-checked:hover:bg-dynamic-primary-hover radix-state-checked:hover:text-dynamic-on-primary-hover radix-state-checked:active:bg-dynamic-primary-pressed radix-state-checked:active:text-dynamic-on-primary-pressed radix-state-indeterminate:border-none radix-state-indeterminate:bg-dynamic-primary-default radix-state-indeterminate:hover:bg-dynamic-primary-hover radix-state-indeterminate:hover:text-dynamic-on-primary-hover radix-state-indeterminate:active:bg-dynamic-primary-pressed radix-state-indeterminate:active:text-dynamic-on-primary-pressed"
+    data-state="unchecked"
+    id="snapshot-11"
+    role="checkbox"
+    type="button"
+    value="on"
+  />
+  <div
+    class="flex flex-col gap-3"
+  >
+    <label
+      class="typography-label-sm text-static-base cursor-pointer"
+      for="snapshot-11"
+    >
+      Test checkbox
+    </label>
+  </div>
+</div>
+`;
+
+exports[`Checkbox Snapshots > matches snapshot for checkbox with Checkbox.Label and Checkbox.Description 1`] = `
+<div
+  class="flex w-fit gap-7"
+>
+  <button
+    aria-checked="false"
+    class="group relative flex border disabled:wds-disabled focus-visible:wds-focus-visible transition-colors duration-75 radix-state-unchecked:disabled:border-dynamic-secondary-disabled radix-state-unchecked:disabled:bg-static-alpha-subtle radix-state-checked:disabled:border-none radix-state-checked:disabled:bg-dynamic-primary-disabled radix-state-indeterminate:disabled:border-none radix-state-indeterminate:disabled:bg-dynamic-primary-disabled w-control-md h-control-md rounded-control-md outline-dynamic-primary-default disabled:text-dynamic-on-primary-disabled focus-visible:bg-static-highlight-base radix-state-unchecked:border-dynamic-secondary-default radix-state-unchecked:bg-static-highlight-base radix-state-unchecked:hover:border-dynamic-secondary-hover radix-state-unchecked:active:border-dynamic-secondary-pressed radix-state-checked:border-none radix-state-checked:bg-dynamic-primary-default radix-state-checked:hover:bg-dynamic-primary-hover radix-state-checked:hover:text-dynamic-on-primary-hover radix-state-checked:active:bg-dynamic-primary-pressed radix-state-checked:active:text-dynamic-on-primary-pressed radix-state-indeterminate:border-none radix-state-indeterminate:bg-dynamic-primary-default radix-state-indeterminate:hover:bg-dynamic-primary-hover radix-state-indeterminate:hover:text-dynamic-on-primary-hover radix-state-indeterminate:active:bg-dynamic-primary-pressed radix-state-indeterminate:active:text-dynamic-on-primary-pressed"
+    data-state="unchecked"
+    id="snapshot-12"
+    role="checkbox"
+    type="button"
+    value="on"
+  />
+  <div
+    class="flex flex-col gap-3"
+  >
+    <label
+      class="typography-label-sm text-static-base cursor-pointer"
+      for="snapshot-12"
+    >
+      Test checkbox
+    </label>
+    <div
+      class="text-static-subtle typography-body-sm"
+    >
+      This is a description
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Checkbox Snapshots > matches snapshot for checkbox with custom className 1`] = `
+<div
+  class="flex w-fit gap-7"
+>
+  <button
+    aria-checked="false"
+    class="group relative flex border disabled:wds-disabled focus-visible:wds-focus-visible transition-colors duration-75 radix-state-unchecked:disabled:border-dynamic-secondary-disabled radix-state-unchecked:disabled:bg-static-alpha-subtle radix-state-checked:disabled:border-none radix-state-checked:disabled:bg-dynamic-primary-disabled radix-state-indeterminate:disabled:border-none radix-state-indeterminate:disabled:bg-dynamic-primary-disabled w-control-md h-control-md rounded-control-md outline-dynamic-primary-default disabled:text-dynamic-on-primary-disabled focus-visible:bg-static-highlight-base radix-state-unchecked:border-dynamic-secondary-default radix-state-unchecked:bg-static-highlight-base radix-state-unchecked:hover:border-dynamic-secondary-hover radix-state-unchecked:active:border-dynamic-secondary-pressed radix-state-checked:border-none radix-state-checked:bg-dynamic-primary-default radix-state-checked:hover:bg-dynamic-primary-hover radix-state-checked:hover:text-dynamic-on-primary-hover radix-state-checked:active:bg-dynamic-primary-pressed radix-state-checked:active:text-dynamic-on-primary-pressed radix-state-indeterminate:border-none radix-state-indeterminate:bg-dynamic-primary-default radix-state-indeterminate:hover:bg-dynamic-primary-hover radix-state-indeterminate:hover:text-dynamic-on-primary-hover radix-state-indeterminate:active:bg-dynamic-primary-pressed radix-state-indeterminate:active:text-dynamic-on-primary-pressed custom-class"
+    data-state="unchecked"
+    id="snapshot-10"
+    role="checkbox"
+    type="button"
+    value="on"
+  />
+  <label
+    class="typography-label-sm text-static-base flex flex-col gap-3 cursor-pointer"
+    for="snapshot-10"
+  >
+    Custom
+  </label>
+</div>
+`;
+
+exports[`Checkbox Snapshots > matches snapshot for checkbox with label 1`] = `
+<div
+  class="flex w-fit gap-7"
+>
+  <button
+    aria-checked="false"
+    class="group relative flex border disabled:wds-disabled focus-visible:wds-focus-visible transition-colors duration-75 radix-state-unchecked:disabled:border-dynamic-secondary-disabled radix-state-unchecked:disabled:bg-static-alpha-subtle radix-state-checked:disabled:border-none radix-state-checked:disabled:bg-dynamic-primary-disabled radix-state-indeterminate:disabled:border-none radix-state-indeterminate:disabled:bg-dynamic-primary-disabled w-control-md h-control-md rounded-control-md outline-dynamic-primary-default disabled:text-dynamic-on-primary-disabled focus-visible:bg-static-highlight-base radix-state-unchecked:border-dynamic-secondary-default radix-state-unchecked:bg-static-highlight-base radix-state-unchecked:hover:border-dynamic-secondary-hover radix-state-unchecked:active:border-dynamic-secondary-pressed radix-state-checked:border-none radix-state-checked:bg-dynamic-primary-default radix-state-checked:hover:bg-dynamic-primary-hover radix-state-checked:hover:text-dynamic-on-primary-hover radix-state-checked:active:bg-dynamic-primary-pressed radix-state-checked:active:text-dynamic-on-primary-pressed radix-state-indeterminate:border-none radix-state-indeterminate:bg-dynamic-primary-default radix-state-indeterminate:hover:bg-dynamic-primary-hover radix-state-indeterminate:hover:text-dynamic-on-primary-hover radix-state-indeterminate:active:bg-dynamic-primary-pressed radix-state-indeterminate:active:text-dynamic-on-primary-pressed"
+    data-state="unchecked"
+    id="snapshot-2"
+    role="checkbox"
+    type="button"
+    value="on"
+  />
+  <label
+    class="typography-label-sm text-static-base flex flex-col gap-3 cursor-pointer"
+    for="snapshot-2"
+  >
+    Test checkbox
+  </label>
+</div>
+`;
+
+exports[`Checkbox Snapshots > matches snapshot for checkbox with label and description 1`] = `
+<div
+  class="flex w-fit gap-7"
+>
+  <button
+    aria-checked="false"
+    class="group relative flex border disabled:wds-disabled focus-visible:wds-focus-visible transition-colors duration-75 radix-state-unchecked:disabled:border-dynamic-secondary-disabled radix-state-unchecked:disabled:bg-static-alpha-subtle radix-state-checked:disabled:border-none radix-state-checked:disabled:bg-dynamic-primary-disabled radix-state-indeterminate:disabled:border-none radix-state-indeterminate:disabled:bg-dynamic-primary-disabled w-control-md h-control-md rounded-control-md outline-dynamic-primary-default disabled:text-dynamic-on-primary-disabled focus-visible:bg-static-highlight-base radix-state-unchecked:border-dynamic-secondary-default radix-state-unchecked:bg-static-highlight-base radix-state-unchecked:hover:border-dynamic-secondary-hover radix-state-unchecked:active:border-dynamic-secondary-pressed radix-state-checked:border-none radix-state-checked:bg-dynamic-primary-default radix-state-checked:hover:bg-dynamic-primary-hover radix-state-checked:hover:text-dynamic-on-primary-hover radix-state-checked:active:bg-dynamic-primary-pressed radix-state-checked:active:text-dynamic-on-primary-pressed radix-state-indeterminate:border-none radix-state-indeterminate:bg-dynamic-primary-default radix-state-indeterminate:hover:bg-dynamic-primary-hover radix-state-indeterminate:hover:text-dynamic-on-primary-hover radix-state-indeterminate:active:bg-dynamic-primary-pressed radix-state-indeterminate:active:text-dynamic-on-primary-pressed"
+    data-state="unchecked"
+    id="snapshot-3"
+    role="checkbox"
+    type="button"
+    value="on"
+  />
+  <label
+    class="typography-label-sm text-static-base flex flex-col gap-3 cursor-pointer"
+    for="snapshot-3"
+  >
+    Test checkbox
+    <div
+      class="text-static-subtle typography-body-sm"
+    >
+      This is a description
+    </div>
+  </label>
+</div>
+`;
+
+exports[`Checkbox Snapshots > matches snapshot for checked checkbox 1`] = `
+<div
+  class="flex w-fit gap-7"
+>
+  <button
+    aria-checked="true"
+    class="group relative flex border disabled:wds-disabled focus-visible:wds-focus-visible transition-colors duration-75 radix-state-unchecked:disabled:border-dynamic-secondary-disabled radix-state-unchecked:disabled:bg-static-alpha-subtle radix-state-checked:disabled:border-none radix-state-checked:disabled:bg-dynamic-primary-disabled radix-state-indeterminate:disabled:border-none radix-state-indeterminate:disabled:bg-dynamic-primary-disabled w-control-md h-control-md rounded-control-md outline-dynamic-primary-default disabled:text-dynamic-on-primary-disabled focus-visible:bg-static-highlight-base radix-state-unchecked:border-dynamic-secondary-default radix-state-unchecked:bg-static-highlight-base radix-state-unchecked:hover:border-dynamic-secondary-hover radix-state-unchecked:active:border-dynamic-secondary-pressed radix-state-checked:border-none radix-state-checked:bg-dynamic-primary-default radix-state-checked:hover:bg-dynamic-primary-hover radix-state-checked:hover:text-dynamic-on-primary-hover radix-state-checked:active:bg-dynamic-primary-pressed radix-state-checked:active:text-dynamic-on-primary-pressed radix-state-indeterminate:border-none radix-state-indeterminate:bg-dynamic-primary-default radix-state-indeterminate:hover:bg-dynamic-primary-hover radix-state-indeterminate:hover:text-dynamic-on-primary-hover radix-state-indeterminate:active:bg-dynamic-primary-pressed radix-state-indeterminate:active:text-dynamic-on-primary-pressed"
+    data-state="checked"
+    id="snapshot-6"
+    role="checkbox"
+    type="button"
+    value="on"
+  >
+    <span
+      class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2"
+      data-state="checked"
+      style="pointer-events: none;"
+    >
+      <svg
+        class="group-radix-state-indeterminate:hidden group-radix-state-unchecked:hidden text-dynamic-on-primary-default group-disabled:text-dynamic-on-primary-disabled"
+        fill="none"
+        height="1em"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="m10 15.17 9.192-9.191 1.414 1.414L10 17.999l-6.364-6.364 1.414-1.414z"
+          fill="currentColor"
+        />
+      </svg>
+      <div
+        class="group-radix-state-checked:hidden group-radix-state-unchecked:hidden h-[2px] bg-(--dynamic-text-on-primary-default) group-disabled:bg-(--dynamic-text-on-primary-disabled) w-[10px]"
+      />
+    </span>
+  </button>
+  <label
+    class="typography-label-sm text-static-base flex flex-col gap-3 cursor-pointer"
+    for="snapshot-6"
+  >
+    Checked checkbox
+  </label>
+</div>
+`;
+
+exports[`Checkbox Snapshots > matches snapshot for danger variant 1`] = `
+<div
+  class="flex w-fit gap-7"
+>
+  <button
+    aria-checked="false"
+    class="group relative flex border disabled:wds-disabled focus-visible:wds-focus-visible transition-colors duration-75 radix-state-unchecked:disabled:border-dynamic-secondary-disabled radix-state-unchecked:disabled:bg-static-alpha-subtle radix-state-checked:disabled:border-none radix-state-checked:disabled:bg-dynamic-primary-disabled radix-state-indeterminate:disabled:border-none radix-state-indeterminate:disabled:bg-dynamic-primary-disabled w-control-md h-control-md rounded-control-md outline-dynamic-danger-default disabled:text-dynamic-on-danger-disabled focus-visible:bg-static-highlight-base radix-state-unchecked:border-dynamic-danger-strong-default radix-state-unchecked:bg-static-highlight-base radix-state-unchecked:hover:border-dynamic-danger-strong-hover radix-state-unchecked:active:border-dynamic-danger-strong-pressed radix-state-checked:border-none radix-state-checked:bg-dynamic-danger-default radix-state-checked:text-dynamic-on-danger-default radix-state-checked:hover:bg-dynamic-danger-hover radix-state-checked:hover:text-dynamic-on-danger-hover radix-state-checked:active:bg-dynamic-danger-pressed radix-state-checked:active:text-dynamic-on-danger-pressed radix-state-indeterminate:border-none radix-state-indeterminate:bg-dynamic-danger-default radix-state-indeterminate:text-dynamic-on-danger-default radix-state-indeterminate:hover:bg-dynamic-danger-hover radix-state-indeterminate:hover:text-dynamic-on-danger-hover radix-state-indeterminate:active:bg-dynamic-danger-pressed radix-state-indeterminate:active:text-dynamic-on-danger-pressed"
+    data-state="unchecked"
+    id="snapshot-5"
+    role="checkbox"
+    type="button"
+    value="on"
+  />
+  <label
+    class="typography-label-sm text-static-base flex flex-col gap-3 cursor-pointer"
+    for="snapshot-5"
+  >
+    Danger checkbox
+  </label>
+</div>
+`;
+
+exports[`Checkbox Snapshots > matches snapshot for default checkbox 1`] = `
+<button
+  aria-checked="false"
+  class="group relative flex border disabled:wds-disabled focus-visible:wds-focus-visible transition-colors duration-75 radix-state-unchecked:disabled:border-dynamic-secondary-disabled radix-state-unchecked:disabled:bg-static-alpha-subtle radix-state-checked:disabled:border-none radix-state-checked:disabled:bg-dynamic-primary-disabled radix-state-indeterminate:disabled:border-none radix-state-indeterminate:disabled:bg-dynamic-primary-disabled w-control-md h-control-md rounded-control-md outline-dynamic-primary-default disabled:text-dynamic-on-primary-disabled focus-visible:bg-static-highlight-base radix-state-unchecked:border-dynamic-secondary-default radix-state-unchecked:bg-static-highlight-base radix-state-unchecked:hover:border-dynamic-secondary-hover radix-state-unchecked:active:border-dynamic-secondary-pressed radix-state-checked:border-none radix-state-checked:bg-dynamic-primary-default radix-state-checked:hover:bg-dynamic-primary-hover radix-state-checked:hover:text-dynamic-on-primary-hover radix-state-checked:active:bg-dynamic-primary-pressed radix-state-checked:active:text-dynamic-on-primary-pressed radix-state-indeterminate:border-none radix-state-indeterminate:bg-dynamic-primary-default radix-state-indeterminate:hover:bg-dynamic-primary-hover radix-state-indeterminate:hover:text-dynamic-on-primary-hover radix-state-indeterminate:active:bg-dynamic-primary-pressed radix-state-indeterminate:active:text-dynamic-on-primary-pressed"
+  data-state="unchecked"
+  id="snapshot-1"
+  role="checkbox"
+  type="button"
+  value="on"
+/>
+`;
+
+exports[`Checkbox Snapshots > matches snapshot for disabled checkbox 1`] = `
+<div
+  class="flex w-fit gap-7"
+>
+  <button
+    aria-checked="false"
+    class="group relative flex border disabled:wds-disabled focus-visible:wds-focus-visible transition-colors duration-75 radix-state-unchecked:disabled:border-dynamic-secondary-disabled radix-state-unchecked:disabled:bg-static-alpha-subtle radix-state-checked:disabled:border-none radix-state-checked:disabled:bg-dynamic-primary-disabled radix-state-indeterminate:disabled:border-none radix-state-indeterminate:disabled:bg-dynamic-primary-disabled w-control-md h-control-md rounded-control-md outline-dynamic-primary-default disabled:text-dynamic-on-primary-disabled focus-visible:bg-static-highlight-base radix-state-unchecked:border-dynamic-secondary-default radix-state-unchecked:bg-static-highlight-base radix-state-unchecked:hover:border-dynamic-secondary-hover radix-state-unchecked:active:border-dynamic-secondary-pressed radix-state-checked:border-none radix-state-checked:bg-dynamic-primary-default radix-state-checked:hover:bg-dynamic-primary-hover radix-state-checked:hover:text-dynamic-on-primary-hover radix-state-checked:active:bg-dynamic-primary-pressed radix-state-checked:active:text-dynamic-on-primary-pressed radix-state-indeterminate:border-none radix-state-indeterminate:bg-dynamic-primary-default radix-state-indeterminate:hover:bg-dynamic-primary-hover radix-state-indeterminate:hover:text-dynamic-on-primary-hover radix-state-indeterminate:active:bg-dynamic-primary-pressed radix-state-indeterminate:active:text-dynamic-on-primary-pressed"
+    data-disabled=""
+    data-state="unchecked"
+    disabled=""
+    id="snapshot-8"
+    role="checkbox"
+    type="button"
+    value="on"
+  />
+  <label
+    class="typography-label-sm flex flex-col gap-3 text-static-subtle pointer-events-none"
+    for="snapshot-8"
+  >
+    Disabled checkbox
+  </label>
+</div>
+`;
+
+exports[`Checkbox Snapshots > matches snapshot for disabled checkbox with Checkbox.Label 1`] = `
+<div
+  class="flex w-fit gap-7"
+>
+  <button
+    aria-checked="false"
+    class="group relative flex border disabled:wds-disabled focus-visible:wds-focus-visible transition-colors duration-75 radix-state-unchecked:disabled:border-dynamic-secondary-disabled radix-state-unchecked:disabled:bg-static-alpha-subtle radix-state-checked:disabled:border-none radix-state-checked:disabled:bg-dynamic-primary-disabled radix-state-indeterminate:disabled:border-none radix-state-indeterminate:disabled:bg-dynamic-primary-disabled w-control-md h-control-md rounded-control-md outline-dynamic-primary-default disabled:text-dynamic-on-primary-disabled focus-visible:bg-static-highlight-base radix-state-unchecked:border-dynamic-secondary-default radix-state-unchecked:bg-static-highlight-base radix-state-unchecked:hover:border-dynamic-secondary-hover radix-state-unchecked:active:border-dynamic-secondary-pressed radix-state-checked:border-none radix-state-checked:bg-dynamic-primary-default radix-state-checked:hover:bg-dynamic-primary-hover radix-state-checked:hover:text-dynamic-on-primary-hover radix-state-checked:active:bg-dynamic-primary-pressed radix-state-checked:active:text-dynamic-on-primary-pressed radix-state-indeterminate:border-none radix-state-indeterminate:bg-dynamic-primary-default radix-state-indeterminate:hover:bg-dynamic-primary-hover radix-state-indeterminate:hover:text-dynamic-on-primary-hover radix-state-indeterminate:active:bg-dynamic-primary-pressed radix-state-indeterminate:active:text-dynamic-on-primary-pressed"
+    data-disabled=""
+    data-state="unchecked"
+    disabled=""
+    id="snapshot-13"
+    role="checkbox"
+    type="button"
+    value="on"
+  />
+  <div
+    class="flex flex-col gap-3"
+  >
+    <label
+      class="typography-label-sm cursor-pointer text-static-subtle pointer-events-none"
+      for="snapshot-13"
+    >
+      Disabled checkbox
+    </label>
+  </div>
+</div>
+`;
+
+exports[`Checkbox Snapshots > matches snapshot for disabled checked checkbox 1`] = `
+<div
+  class="flex w-fit gap-7"
+>
+  <button
+    aria-checked="true"
+    class="group relative flex border disabled:wds-disabled focus-visible:wds-focus-visible transition-colors duration-75 radix-state-unchecked:disabled:border-dynamic-secondary-disabled radix-state-unchecked:disabled:bg-static-alpha-subtle radix-state-checked:disabled:border-none radix-state-checked:disabled:bg-dynamic-primary-disabled radix-state-indeterminate:disabled:border-none radix-state-indeterminate:disabled:bg-dynamic-primary-disabled w-control-md h-control-md rounded-control-md outline-dynamic-primary-default disabled:text-dynamic-on-primary-disabled focus-visible:bg-static-highlight-base radix-state-unchecked:border-dynamic-secondary-default radix-state-unchecked:bg-static-highlight-base radix-state-unchecked:hover:border-dynamic-secondary-hover radix-state-unchecked:active:border-dynamic-secondary-pressed radix-state-checked:border-none radix-state-checked:bg-dynamic-primary-default radix-state-checked:hover:bg-dynamic-primary-hover radix-state-checked:hover:text-dynamic-on-primary-hover radix-state-checked:active:bg-dynamic-primary-pressed radix-state-checked:active:text-dynamic-on-primary-pressed radix-state-indeterminate:border-none radix-state-indeterminate:bg-dynamic-primary-default radix-state-indeterminate:hover:bg-dynamic-primary-hover radix-state-indeterminate:hover:text-dynamic-on-primary-hover radix-state-indeterminate:active:bg-dynamic-primary-pressed radix-state-indeterminate:active:text-dynamic-on-primary-pressed"
+    data-disabled=""
+    data-state="checked"
+    disabled=""
+    id="snapshot-9"
+    role="checkbox"
+    type="button"
+    value="on"
+  >
+    <span
+      class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2"
+      data-disabled=""
+      data-state="checked"
+      style="pointer-events: none;"
+    >
+      <svg
+        class="group-radix-state-indeterminate:hidden group-radix-state-unchecked:hidden text-dynamic-on-primary-default group-disabled:text-dynamic-on-primary-disabled"
+        fill="none"
+        height="1em"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="m10 15.17 9.192-9.191 1.414 1.414L10 17.999l-6.364-6.364 1.414-1.414z"
+          fill="currentColor"
+        />
+      </svg>
+      <div
+        class="group-radix-state-checked:hidden group-radix-state-unchecked:hidden h-[2px] bg-(--dynamic-text-on-primary-default) group-disabled:bg-(--dynamic-text-on-primary-disabled) w-[10px]"
+      />
+    </span>
+  </button>
+  <label
+    class="typography-label-sm flex flex-col gap-3 text-static-subtle pointer-events-none"
+    for="snapshot-9"
+  >
+    Disabled checked
+  </label>
+</div>
+`;
+
+exports[`Checkbox Snapshots > matches snapshot for indeterminate checkbox 1`] = `
+<div
+  class="flex w-fit gap-7"
+>
+  <button
+    aria-checked="mixed"
+    class="group relative flex border disabled:wds-disabled focus-visible:wds-focus-visible transition-colors duration-75 radix-state-unchecked:disabled:border-dynamic-secondary-disabled radix-state-unchecked:disabled:bg-static-alpha-subtle radix-state-checked:disabled:border-none radix-state-checked:disabled:bg-dynamic-primary-disabled radix-state-indeterminate:disabled:border-none radix-state-indeterminate:disabled:bg-dynamic-primary-disabled w-control-md h-control-md rounded-control-md outline-dynamic-primary-default disabled:text-dynamic-on-primary-disabled focus-visible:bg-static-highlight-base radix-state-unchecked:border-dynamic-secondary-default radix-state-unchecked:bg-static-highlight-base radix-state-unchecked:hover:border-dynamic-secondary-hover radix-state-unchecked:active:border-dynamic-secondary-pressed radix-state-checked:border-none radix-state-checked:bg-dynamic-primary-default radix-state-checked:hover:bg-dynamic-primary-hover radix-state-checked:hover:text-dynamic-on-primary-hover radix-state-checked:active:bg-dynamic-primary-pressed radix-state-checked:active:text-dynamic-on-primary-pressed radix-state-indeterminate:border-none radix-state-indeterminate:bg-dynamic-primary-default radix-state-indeterminate:hover:bg-dynamic-primary-hover radix-state-indeterminate:hover:text-dynamic-on-primary-hover radix-state-indeterminate:active:bg-dynamic-primary-pressed radix-state-indeterminate:active:text-dynamic-on-primary-pressed"
+    data-state="indeterminate"
+    id="snapshot-7"
+    role="checkbox"
+    type="button"
+    value="on"
+  >
+    <span
+      class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2"
+      data-state="indeterminate"
+      style="pointer-events: none;"
+    >
+      <svg
+        class="group-radix-state-indeterminate:hidden group-radix-state-unchecked:hidden text-dynamic-on-primary-default group-disabled:text-dynamic-on-primary-disabled"
+        fill="none"
+        height="1em"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="m10 15.17 9.192-9.191 1.414 1.414L10 17.999l-6.364-6.364 1.414-1.414z"
+          fill="currentColor"
+        />
+      </svg>
+      <div
+        class="group-radix-state-checked:hidden group-radix-state-unchecked:hidden h-[2px] bg-(--dynamic-text-on-primary-default) group-disabled:bg-(--dynamic-text-on-primary-disabled) w-[10px]"
+      />
+    </span>
+  </button>
+  <label
+    class="typography-label-sm text-static-base flex flex-col gap-3 cursor-pointer"
+    for="snapshot-7"
+  >
+    Indeterminate checkbox
+  </label>
+</div>
+`;
+
+exports[`Checkbox Snapshots > matches snapshot for small checkbox 1`] = `
+<div
+  class="flex w-fit gap-7"
+>
+  <button
+    aria-checked="false"
+    class="group relative flex border disabled:wds-disabled focus-visible:wds-focus-visible transition-colors duration-75 radix-state-unchecked:disabled:border-dynamic-secondary-disabled radix-state-unchecked:disabled:bg-static-alpha-subtle radix-state-checked:disabled:border-none radix-state-checked:disabled:bg-dynamic-primary-disabled radix-state-indeterminate:disabled:border-none radix-state-indeterminate:disabled:bg-dynamic-primary-disabled w-control-sm h-control-sm rounded-control-sm outline-dynamic-primary-default disabled:text-dynamic-on-primary-disabled focus-visible:bg-static-highlight-base radix-state-unchecked:border-dynamic-secondary-default radix-state-unchecked:bg-static-highlight-base radix-state-unchecked:hover:border-dynamic-secondary-hover radix-state-unchecked:active:border-dynamic-secondary-pressed radix-state-checked:border-none radix-state-checked:bg-dynamic-primary-default radix-state-checked:hover:bg-dynamic-primary-hover radix-state-checked:hover:text-dynamic-on-primary-hover radix-state-checked:active:bg-dynamic-primary-pressed radix-state-checked:active:text-dynamic-on-primary-pressed radix-state-indeterminate:border-none radix-state-indeterminate:bg-dynamic-primary-default radix-state-indeterminate:hover:bg-dynamic-primary-hover radix-state-indeterminate:hover:text-dynamic-on-primary-hover radix-state-indeterminate:active:bg-dynamic-primary-pressed radix-state-indeterminate:active:text-dynamic-on-primary-pressed"
+    data-state="unchecked"
+    id="snapshot-4"
+    role="checkbox"
+    type="button"
+    value="on"
+  />
+  <label
+    class="typography-label-sm text-static-base flex flex-col gap-3 cursor-pointer"
+    for="snapshot-4"
+  >
+    Small checkbox
+  </label>
+</div>
+`;
+
+exports[`CheckboxGroup Snapshots > matches snapshot for horizontal group 1`] = `
+<div
+  class="flex gap-11"
+>
+  <div
+    class="flex w-fit gap-7"
+  >
+    <button
+      aria-checked="false"
+      class="group relative flex border disabled:wds-disabled focus-visible:wds-focus-visible transition-colors duration-75 radix-state-unchecked:disabled:border-dynamic-secondary-disabled radix-state-unchecked:disabled:bg-static-alpha-subtle radix-state-checked:disabled:border-none radix-state-checked:disabled:bg-dynamic-primary-disabled radix-state-indeterminate:disabled:border-none radix-state-indeterminate:disabled:bg-dynamic-primary-disabled w-control-md h-control-md rounded-control-md outline-dynamic-primary-default disabled:text-dynamic-on-primary-disabled focus-visible:bg-static-highlight-base radix-state-unchecked:border-dynamic-secondary-default radix-state-unchecked:bg-static-highlight-base radix-state-unchecked:hover:border-dynamic-secondary-hover radix-state-unchecked:active:border-dynamic-secondary-pressed radix-state-checked:border-none radix-state-checked:bg-dynamic-primary-default radix-state-checked:hover:bg-dynamic-primary-hover radix-state-checked:hover:text-dynamic-on-primary-hover radix-state-checked:active:bg-dynamic-primary-pressed radix-state-checked:active:text-dynamic-on-primary-pressed radix-state-indeterminate:border-none radix-state-indeterminate:bg-dynamic-primary-default radix-state-indeterminate:hover:bg-dynamic-primary-hover radix-state-indeterminate:hover:text-dynamic-on-primary-hover radix-state-indeterminate:active:bg-dynamic-primary-pressed radix-state-indeterminate:active:text-dynamic-on-primary-pressed"
+      data-state="unchecked"
+      id="group-2-1"
+      role="checkbox"
+      type="button"
+      value="on"
+    />
+    <label
+      class="typography-label-sm text-static-base flex flex-col gap-3 cursor-pointer"
+      for="group-2-1"
+    >
+      Option 1
+    </label>
+  </div>
+  <div
+    class="flex w-fit gap-7"
+  >
+    <button
+      aria-checked="false"
+      class="group relative flex border disabled:wds-disabled focus-visible:wds-focus-visible transition-colors duration-75 radix-state-unchecked:disabled:border-dynamic-secondary-disabled radix-state-unchecked:disabled:bg-static-alpha-subtle radix-state-checked:disabled:border-none radix-state-checked:disabled:bg-dynamic-primary-disabled radix-state-indeterminate:disabled:border-none radix-state-indeterminate:disabled:bg-dynamic-primary-disabled w-control-md h-control-md rounded-control-md outline-dynamic-primary-default disabled:text-dynamic-on-primary-disabled focus-visible:bg-static-highlight-base radix-state-unchecked:border-dynamic-secondary-default radix-state-unchecked:bg-static-highlight-base radix-state-unchecked:hover:border-dynamic-secondary-hover radix-state-unchecked:active:border-dynamic-secondary-pressed radix-state-checked:border-none radix-state-checked:bg-dynamic-primary-default radix-state-checked:hover:bg-dynamic-primary-hover radix-state-checked:hover:text-dynamic-on-primary-hover radix-state-checked:active:bg-dynamic-primary-pressed radix-state-checked:active:text-dynamic-on-primary-pressed radix-state-indeterminate:border-none radix-state-indeterminate:bg-dynamic-primary-default radix-state-indeterminate:hover:bg-dynamic-primary-hover radix-state-indeterminate:hover:text-dynamic-on-primary-hover radix-state-indeterminate:active:bg-dynamic-primary-pressed radix-state-indeterminate:active:text-dynamic-on-primary-pressed"
+      data-state="unchecked"
+      id="group-2-2"
+      role="checkbox"
+      type="button"
+      value="on"
+    />
+    <label
+      class="typography-label-sm text-static-base flex flex-col gap-3 cursor-pointer"
+      for="group-2-2"
+    >
+      Option 2
+    </label>
+  </div>
+  <div
+    class="flex w-fit gap-7"
+  >
+    <button
+      aria-checked="false"
+      class="group relative flex border disabled:wds-disabled focus-visible:wds-focus-visible transition-colors duration-75 radix-state-unchecked:disabled:border-dynamic-secondary-disabled radix-state-unchecked:disabled:bg-static-alpha-subtle radix-state-checked:disabled:border-none radix-state-checked:disabled:bg-dynamic-primary-disabled radix-state-indeterminate:disabled:border-none radix-state-indeterminate:disabled:bg-dynamic-primary-disabled w-control-md h-control-md rounded-control-md outline-dynamic-primary-default disabled:text-dynamic-on-primary-disabled focus-visible:bg-static-highlight-base radix-state-unchecked:border-dynamic-secondary-default radix-state-unchecked:bg-static-highlight-base radix-state-unchecked:hover:border-dynamic-secondary-hover radix-state-unchecked:active:border-dynamic-secondary-pressed radix-state-checked:border-none radix-state-checked:bg-dynamic-primary-default radix-state-checked:hover:bg-dynamic-primary-hover radix-state-checked:hover:text-dynamic-on-primary-hover radix-state-checked:active:bg-dynamic-primary-pressed radix-state-checked:active:text-dynamic-on-primary-pressed radix-state-indeterminate:border-none radix-state-indeterminate:bg-dynamic-primary-default radix-state-indeterminate:hover:bg-dynamic-primary-hover radix-state-indeterminate:hover:text-dynamic-on-primary-hover radix-state-indeterminate:active:bg-dynamic-primary-pressed radix-state-indeterminate:active:text-dynamic-on-primary-pressed"
+      data-state="unchecked"
+      id="group-2-3"
+      role="checkbox"
+      type="button"
+      value="on"
+    />
+    <label
+      class="typography-label-sm text-static-base flex flex-col gap-3 cursor-pointer"
+      for="group-2-3"
+    >
+      Option 3
+    </label>
+  </div>
+</div>
+`;
+
+exports[`CheckboxGroup Snapshots > matches snapshot for vertical group 1`] = `
+<div
+  class="flex flex-col gap-7"
+>
+  <div
+    class="flex w-fit gap-7"
+  >
+    <button
+      aria-checked="false"
+      class="group relative flex border disabled:wds-disabled focus-visible:wds-focus-visible transition-colors duration-75 radix-state-unchecked:disabled:border-dynamic-secondary-disabled radix-state-unchecked:disabled:bg-static-alpha-subtle radix-state-checked:disabled:border-none radix-state-checked:disabled:bg-dynamic-primary-disabled radix-state-indeterminate:disabled:border-none radix-state-indeterminate:disabled:bg-dynamic-primary-disabled w-control-md h-control-md rounded-control-md outline-dynamic-primary-default disabled:text-dynamic-on-primary-disabled focus-visible:bg-static-highlight-base radix-state-unchecked:border-dynamic-secondary-default radix-state-unchecked:bg-static-highlight-base radix-state-unchecked:hover:border-dynamic-secondary-hover radix-state-unchecked:active:border-dynamic-secondary-pressed radix-state-checked:border-none radix-state-checked:bg-dynamic-primary-default radix-state-checked:hover:bg-dynamic-primary-hover radix-state-checked:hover:text-dynamic-on-primary-hover radix-state-checked:active:bg-dynamic-primary-pressed radix-state-checked:active:text-dynamic-on-primary-pressed radix-state-indeterminate:border-none radix-state-indeterminate:bg-dynamic-primary-default radix-state-indeterminate:hover:bg-dynamic-primary-hover radix-state-indeterminate:hover:text-dynamic-on-primary-hover radix-state-indeterminate:active:bg-dynamic-primary-pressed radix-state-indeterminate:active:text-dynamic-on-primary-pressed"
+      data-state="unchecked"
+      id="group-1-1"
+      role="checkbox"
+      type="button"
+      value="on"
+    />
+    <label
+      class="typography-label-sm text-static-base flex flex-col gap-3 cursor-pointer"
+      for="group-1-1"
+    >
+      Option 1
+    </label>
+  </div>
+  <div
+    class="flex w-fit gap-7"
+  >
+    <button
+      aria-checked="false"
+      class="group relative flex border disabled:wds-disabled focus-visible:wds-focus-visible transition-colors duration-75 radix-state-unchecked:disabled:border-dynamic-secondary-disabled radix-state-unchecked:disabled:bg-static-alpha-subtle radix-state-checked:disabled:border-none radix-state-checked:disabled:bg-dynamic-primary-disabled radix-state-indeterminate:disabled:border-none radix-state-indeterminate:disabled:bg-dynamic-primary-disabled w-control-md h-control-md rounded-control-md outline-dynamic-primary-default disabled:text-dynamic-on-primary-disabled focus-visible:bg-static-highlight-base radix-state-unchecked:border-dynamic-secondary-default radix-state-unchecked:bg-static-highlight-base radix-state-unchecked:hover:border-dynamic-secondary-hover radix-state-unchecked:active:border-dynamic-secondary-pressed radix-state-checked:border-none radix-state-checked:bg-dynamic-primary-default radix-state-checked:hover:bg-dynamic-primary-hover radix-state-checked:hover:text-dynamic-on-primary-hover radix-state-checked:active:bg-dynamic-primary-pressed radix-state-checked:active:text-dynamic-on-primary-pressed radix-state-indeterminate:border-none radix-state-indeterminate:bg-dynamic-primary-default radix-state-indeterminate:hover:bg-dynamic-primary-hover radix-state-indeterminate:hover:text-dynamic-on-primary-hover radix-state-indeterminate:active:bg-dynamic-primary-pressed radix-state-indeterminate:active:text-dynamic-on-primary-pressed"
+      data-state="unchecked"
+      id="group-1-2"
+      role="checkbox"
+      type="button"
+      value="on"
+    />
+    <label
+      class="typography-label-sm text-static-base flex flex-col gap-3 cursor-pointer"
+      for="group-1-2"
+    >
+      Option 2
+    </label>
+  </div>
+  <div
+    class="flex w-fit gap-7"
+  >
+    <button
+      aria-checked="false"
+      class="group relative flex border disabled:wds-disabled focus-visible:wds-focus-visible transition-colors duration-75 radix-state-unchecked:disabled:border-dynamic-secondary-disabled radix-state-unchecked:disabled:bg-static-alpha-subtle radix-state-checked:disabled:border-none radix-state-checked:disabled:bg-dynamic-primary-disabled radix-state-indeterminate:disabled:border-none radix-state-indeterminate:disabled:bg-dynamic-primary-disabled w-control-md h-control-md rounded-control-md outline-dynamic-primary-default disabled:text-dynamic-on-primary-disabled focus-visible:bg-static-highlight-base radix-state-unchecked:border-dynamic-secondary-default radix-state-unchecked:bg-static-highlight-base radix-state-unchecked:hover:border-dynamic-secondary-hover radix-state-unchecked:active:border-dynamic-secondary-pressed radix-state-checked:border-none radix-state-checked:bg-dynamic-primary-default radix-state-checked:hover:bg-dynamic-primary-hover radix-state-checked:hover:text-dynamic-on-primary-hover radix-state-checked:active:bg-dynamic-primary-pressed radix-state-checked:active:text-dynamic-on-primary-pressed radix-state-indeterminate:border-none radix-state-indeterminate:bg-dynamic-primary-default radix-state-indeterminate:hover:bg-dynamic-primary-hover radix-state-indeterminate:hover:text-dynamic-on-primary-hover radix-state-indeterminate:active:bg-dynamic-primary-pressed radix-state-indeterminate:active:text-dynamic-on-primary-pressed"
+      data-state="unchecked"
+      id="group-1-3"
+      role="checkbox"
+      type="button"
+      value="on"
+    />
+    <label
+      class="typography-label-sm text-static-base flex flex-col gap-3 cursor-pointer"
+      for="group-1-3"
+    >
+      Option 3
+    </label>
+  </div>
+</div>
+`;

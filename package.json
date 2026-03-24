@@ -1,5 +1,5 @@
 {
-  "name": "widelab-workspace",
+  "name": "wideset-test-template",
   "private": true,
   "scripts": {
     "dev": "pnpm --filter starter dev",
@@ -8,5 +8,8 @@
   },
   "devDependencies": {
     "typescript": "^5.7.2"
+  },
+  "resolutions": {
+    "jackspeak": "2.1.1"
   }
 }

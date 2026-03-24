@@ -1,0 +1,380 @@
+@theme {
+  --dynamic-background-danger-default: var(--colors-red-600, rgb(218, 37, 45));
+  --dynamic-background-danger-disabled: var(--colors-neutral-150, rgb(214, 214, 214));
+  --dynamic-background-danger-hover: var(--colors-red-700, rgb(205, 7, 16));
+  --dynamic-background-danger-pressed: var(--colors-red-800, rgb(171, 6, 14));
+  --dynamic-background-danger-opacity-default: var(
+    --colors-red-opacity-600-4,
+    rgba(218, 37, 45, 0.04)
+  );
+  --dynamic-background-danger-opacity-hover: var(
+    --colors-red-opacity-600-8,
+    rgba(218, 37, 45, 0.08)
+  );
+  --dynamic-background-danger-opacity-pressed: var(
+    --colors-red-opacity-600-12,
+    rgba(218, 37, 45, 0.12)
+  );
+  --dynamic-background-danger-opacity-empty-default: var(
+    --colors-red-opacity-600-0,
+    rgba(218, 37, 45, 0)
+  );
+  --dynamic-background-danger-opacity-empty-hover: var(
+    --colors-red-opacity-600-4,
+    rgba(218, 37, 45, 0.04)
+  );
+  --dynamic-background-danger-opacity-empty-pressed: var(
+    --colors-red-opacity-600-8,
+    rgba(218, 37, 45, 0.08)
+  );
+  --dynamic-background-inverse-default: var(--colors-neutral-0, rgb(255, 255, 255));
+  --dynamic-background-inverse-disabled: var(--colors-neutral-600, rgb(112, 112, 112));
+  --dynamic-background-inverse-hover: var(--colors-neutral-100, rgb(237, 237, 237));
+  --dynamic-background-inverse-pressed: var(--colors-neutral-150, rgb(214, 214, 214));
+  --dynamic-background-inverse-opacity-default: var(
+    --colors-neutral-opacity-0-4,
+    rgba(255, 255, 255, 0.04)
+  );
+  --dynamic-background-inverse-opacity-hover: var(
+    --colors-neutral-opacity-0-8,
+    rgba(255, 255, 255, 0.08)
+  );
+  --dynamic-background-inverse-opacity-pressed: var(
+    --colors-neutral-opacity-0-12,
+    rgba(255, 255, 255, 0.12)
+  );
+  --dynamic-background-inverse-opacity-empty-default: var(
+    --colors-neutral-opacity-0-0,
+    rgba(255, 255, 255, 0)
+  );
+  --dynamic-background-inverse-opacity-empty-hover: var(
+    --colors-neutral-opacity-0-4,
+    rgba(255, 255, 255, 0.04)
+  );
+  --dynamic-background-inverse-opacity-empty-pressed: var(
+    --colors-neutral-opacity-0-8,
+    rgba(255, 255, 255, 0.08)
+  );
+  --dynamic-background-primary-default: var(--colors-brand-600, rgb(145, 58, 246));
+  --dynamic-background-primary-disabled: var(--colors-neutral-150, rgb(214, 214, 214));
+  --dynamic-background-primary-hover: var(--colors-brand-700, rgb(125, 22, 245));
+  --dynamic-background-primary-pressed: var(--colors-brand-800, rgb(107, 10, 219));
+  --dynamic-background-primary-opacity-default: var(
+    --colors-brand-opacity-600-8,
+    rgba(145, 58, 246, 0.08)
+  );
+  --dynamic-background-primary-opacity-hover: var(
+    --colors-brand-opacity-600-12,
+    rgba(145, 58, 246, 0.12)
+  );
+  --dynamic-background-primary-opacity-pressed: var(
+    --colors-brand-opacity-600-16,
+    rgba(145, 58, 246, 0.16)
+  );
+  --dynamic-background-primary-opacity-empty-default: var(
+    --colors-brand-opacity-600-0,
+    rgba(145, 58, 246, 0)
+  );
+  --dynamic-background-primary-opacity-empty-hover: var(
+    --colors-brand-opacity-600-4,
+    rgba(145, 58, 246, 0.04)
+  );
+  --dynamic-background-primary-opacity-empty-pressed: var(
+    --colors-brand-opacity-600-8,
+    rgba(145, 58, 246, 0.08)
+  );
+  --dynamic-background-secondary-default: var(--colors-neutral-1100, rgb(26, 26, 26));
+  --dynamic-background-secondary-disabled: var(--colors-neutral-150, rgb(214, 214, 214));
+  --dynamic-background-secondary-hover: var(--colors-neutral-1000, rgb(41, 41, 41));
+  --dynamic-background-secondary-pressed: var(--colors-neutral-900, rgb(61, 61, 61));
+  --dynamic-background-secondary-opacity-default: var(
+    --colors-neutral-opacity-1200-4,
+    rgba(0, 0, 0, 0.04)
+  );
+  --dynamic-background-secondary-opacity-hover: var(
+    --colors-neutral-opacity-1200-8,
+    rgba(0, 0, 0, 0.08)
+  );
+  --dynamic-background-secondary-opacity-pressed: var(
+    --colors-neutral-opacity-1200-12,
+    rgba(0, 0, 0, 0.12)
+  );
+  --dynamic-background-secondary-opacity-empty-default: var(
+    --colors-neutral-opacity-1200-0,
+    rgba(0, 0, 0, 0)
+  );
+  --dynamic-background-secondary-opacity-empty-hover: var(
+    --colors-neutral-opacity-1200-4,
+    rgba(0, 0, 0, 0.04)
+  );
+  --dynamic-background-secondary-opacity-empty-pressed: var(
+    --colors-neutral-opacity-1200-8,
+    rgba(0, 0, 0, 0.08)
+  );
+  --dynamic-border-danger-default: var(--colors-red-200, rgb(245, 195, 198));
+  --dynamic-border-danger-disabled: var(--colors-neutral-150, rgb(214, 214, 214));
+  --dynamic-border-danger-hover: var(--colors-red-300, rgb(238, 156, 160));
+  --dynamic-border-danger-pressed: var(--colors-red-400, rgb(231, 116, 122));
+  --dynamic-border-danger-elevated-default: var(--colors-red-600, rgb(218, 37, 45));
+  --dynamic-border-danger-elevated-disabled: var(--colors-neutral-150, rgb(214, 214, 214));
+  --dynamic-border-danger-elevated-hover: var(--colors-red-700, rgb(205, 7, 16));
+  --dynamic-border-danger-elevated-pressed: var(--colors-red-800, rgb(171, 6, 14));
+  --dynamic-border-inverse-default: var(--colors-neutral-600, rgb(112, 112, 112));
+  --dynamic-border-inverse-disabled: var(--colors-neutral-700, rgb(82, 82, 82));
+  --dynamic-border-inverse-hover: var(--colors-neutral-500, rgb(133, 133, 133));
+  --dynamic-border-inverse-pressed: var(--colors-neutral-400, rgb(153, 153, 153));
+  --dynamic-border-inverse-elevated-default: var(--colors-neutral-300, rgb(173, 173, 173));
+  --dynamic-border-inverse-elevated-disabled: var(--colors-neutral-700, rgb(82, 82, 82));
+  --dynamic-border-inverse-elevated-hover: var(--colors-neutral-200, rgb(194, 194, 194));
+  --dynamic-border-inverse-elevated-pressed: var(--colors-neutral-150, rgb(214, 214, 214));
+  --dynamic-border-primary-default: var(--colors-brand-200, rgb(227, 204, 253));
+  --dynamic-border-primary-disabled: var(--colors-neutral-150, rgb(214, 214, 214));
+  --dynamic-border-primary-hover: var(--colors-brand-300, rgb(206, 168, 251));
+  --dynamic-border-primary-pressed: var(--colors-brand-400, rgb(186, 131, 249));
+  --dynamic-border-primary-elevated-default: var(--colors-brand-600, rgb(145, 58, 246));
+  --dynamic-border-primary-elevated-disabled: var(--colors-neutral-150, rgb(214, 214, 214));
+  --dynamic-border-primary-elevated-hover: var(--colors-brand-700, rgb(125, 22, 245));
+  --dynamic-border-primary-elevated-pressed: var(--colors-brand-800, rgb(107, 10, 219));
+  --dynamic-border-secondary-default: var(--colors-neutral-150, rgb(214, 214, 214));
+  --dynamic-border-secondary-disabled: var(--colors-neutral-150, rgb(214, 214, 214));
+  --dynamic-border-secondary-hover: var(--colors-neutral-300, rgb(173, 173, 173));
+  --dynamic-border-secondary-pressed: var(--colors-neutral-400, rgb(153, 153, 153));
+  --dynamic-border-secondary-elevated-default: var(--colors-neutral-600, rgb(112, 112, 112));
+  --dynamic-border-secondary-elevated-disabled: var(--colors-neutral-150, rgb(214, 214, 214));
+  --dynamic-border-secondary-elevated-hover: var(--colors-neutral-700, rgb(82, 82, 82));
+  --dynamic-border-secondary-elevated-pressed: var(--colors-neutral-800, rgb(71, 71, 71));
+  --dynamic-text-danger-default: var(--colors-red-600, rgb(218, 37, 45));
+  --dynamic-text-danger-disabled: var(--colors-neutral-500, rgb(133, 133, 133));
+  --dynamic-text-danger-hover: var(--colors-red-700, rgb(205, 7, 16));
+  --dynamic-text-danger-pressed: var(--colors-red-800, rgb(171, 6, 14));
+  --dynamic-text-inverse-default: var(--colors-neutral-0, rgb(255, 255, 255));
+  --dynamic-text-inverse-disabled: var(--colors-neutral-200, rgb(194, 194, 194));
+  --dynamic-text-inverse-hover: var(--colors-neutral-100, rgb(237, 237, 237));
+  --dynamic-text-inverse-pressed: var(--colors-neutral-150, rgb(214, 214, 214));
+  --dynamic-text-on-danger-default: var(--colors-neutral-0, rgb(255, 255, 255));
+  --dynamic-text-on-danger-disabled: var(--colors-neutral-500, rgb(133, 133, 133));
+  --dynamic-text-on-danger-hover: var(--colors-neutral-0, rgb(255, 255, 255));
+  --dynamic-text-on-danger-pressed: var(--colors-neutral-0, rgb(255, 255, 255));
+  --dynamic-text-on-inverse-default: var(--colors-neutral-1100, rgb(26, 26, 26));
+  --dynamic-text-on-inverse-disabled: var(--colors-neutral-200, rgb(194, 194, 194));
+  --dynamic-text-on-inverse-hover: var(--colors-neutral-1100, rgb(26, 26, 26));
+  --dynamic-text-on-inverse-pressed: var(--colors-neutral-1100, rgb(26, 26, 26));
+  --dynamic-text-on-primary-default: var(--colors-neutral-0, rgb(255, 255, 255));
+  --dynamic-text-on-primary-disabled: var(--colors-neutral-500, rgb(133, 133, 133));
+  --dynamic-text-on-primary-hover: var(--colors-neutral-0, rgb(255, 255, 255));
+  --dynamic-text-on-primary-pressed: var(--colors-neutral-0, rgb(255, 255, 255));
+  --dynamic-text-on-secondary-default: var(--colors-neutral-0, rgb(255, 255, 255));
+  --dynamic-text-on-secondary-disabled: var(--colors-neutral-500, rgb(133, 133, 133));
+  --dynamic-text-on-secondary-hover: var(--colors-neutral-0, rgb(255, 255, 255));
+  --dynamic-text-on-secondary-pressed: var(--colors-neutral-0, rgb(255, 255, 255));
+  --dynamic-text-primary-default: var(--colors-brand-600, rgb(145, 58, 246));
+  --dynamic-text-primary-disabled: var(--colors-neutral-500, rgb(133, 133, 133));
+  --dynamic-text-primary-hover: var(--colors-brand-700, rgb(125, 22, 245));
+  --dynamic-text-primary-pressed: var(--colors-brand-800, rgb(107, 10, 219));
+  --dynamic-text-secondary-default: var(--colors-neutral-1100, rgb(26, 26, 26));
+  --dynamic-text-secondary-disabled: var(--colors-neutral-500, rgb(133, 133, 133));
+  --dynamic-text-secondary-hover: var(--colors-neutral-1000, rgb(41, 41, 41));
+  --dynamic-text-secondary-pressed: var(--colors-neutral-900, rgb(61, 61, 61));
+  --sentiment-background-info: var(--colors-blue-opacity-600-12, rgba(37, 103, 234, 0.12));
+  --sentiment-background-negative: var(--colors-red-opacity-600-12, rgba(218, 37, 45, 0.12));
+  --sentiment-background-neutral: var(--colors-neutral-opacity-1200-8, rgba(0, 0, 0, 0.08));
+  --sentiment-background-notice: var(--colors-yellow-opacity-700-12, rgba(241, 202, 47, 0.12));
+  --sentiment-background-positive: var(--colors-green-opacity-600-12, rgba(70, 181, 96, 0.12));
+  --sentiment-background-inverse-info: var(--colors-cyan-600, rgb(35, 139, 211));
+  --sentiment-background-inverse-negative: var(--colors-red-600, rgb(218, 37, 45));
+  --sentiment-background-inverse-neutral: var(--colors-neutral-800, rgb(71, 71, 71));
+  --sentiment-background-inverse-notice: var(--colors-yellow-700, rgb(241, 202, 47));
+  --sentiment-background-inverse-positive: var(--colors-green-600, rgb(70, 181, 96));
+  --sentiment-border-info: var(--colors-blue-600, rgb(37, 103, 234));
+  --sentiment-border-negative: var(--colors-red-600, rgb(218, 37, 45));
+  --sentiment-border-neutral: var(--colors-neutral-600, rgb(112, 112, 112));
+  --sentiment-border-notice: var(--colors-yellow-700, rgb(241, 202, 47));
+  --sentiment-border-positive: var(--colors-green-600, rgb(70, 181, 96));
+  --sentiment-text-info: var(--colors-blue-900, rgb(7, 52, 140));
+  --sentiment-text-negative: var(--colors-red-900, rgb(149, 4, 12));
+  --sentiment-text-neutral: var(--colors-neutral-900, rgb(61, 61, 61));
+  --sentiment-text-notice: var(--colors-yellow-1000, rgb(127, 106, 25));
+  --sentiment-text-positive: var(--colors-green-900, rgb(22, 124, 46));
+  --sentiment-text-inverse-info: var(--colors-neutral-0, rgb(255, 255, 255));
+  --sentiment-text-inverse-negative: var(--colors-neutral-0, rgb(255, 255, 255));
+  --sentiment-text-inverse-neutral: var(--colors-neutral-0, rgb(255, 255, 255));
+  --sentiment-text-inverse-notice: var(--colors-neutral-1100, rgb(26, 26, 26));
+  --sentiment-text-inverse-positive: var(--colors-neutral-0, rgb(255, 255, 255));
+  --static-background-base: var(--colors-neutral-0, rgb(255, 255, 255));
+  --static-background-strong: var(--colors-neutral-100, rgb(237, 237, 237));
+  --static-background-subtle: var(--colors-neutral-50, rgb(245, 245, 245));
+  --static-background-inverse-base: var(--colors-neutral-1050, rgb(31, 31, 31));
+  --static-background-inverse-strong: var(--colors-neutral-1100, rgb(26, 26, 26));
+  --static-background-inverse-subtle: var(--colors-neutral-1000, rgb(41, 41, 41));
+  --static-background-opacity-base: var(--colors-neutral-opacity-1200-8, rgba(0, 0, 0, 0.08));
+  --static-background-opacity-strong: var(--colors-neutral-opacity-1200-12, rgba(0, 0, 0, 0.12));
+  --static-background-opacity-subtle: var(--colors-neutral-opacity-1200-4, rgba(0, 0, 0, 0.04));
+  --static-background-opacity-inverse-base: var(
+    --colors-neutral-opacity-0-8,
+    rgba(255, 255, 255, 0.08)
+  );
+  --static-background-opacity-inverse-strong: var(
+    --colors-neutral-opacity-0-4,
+    rgba(255, 255, 255, 0.04)
+  );
+  --static-background-opacity-inverse-subtle: var(
+    --colors-neutral-opacity-0-12,
+    rgba(255, 255, 255, 0.12)
+  );
+  --static-border-base: var(--colors-neutral-opacity-1200-12, rgba(0, 0, 0, 0.12));
+  --static-border-strong: var(--colors-neutral-opacity-1200-16, rgba(0, 0, 0, 0.16));
+  --static-border-subtle: var(--colors-neutral-opacity-1200-8, rgba(0, 0, 0, 0.08));
+  --static-border-inverse-base: var(--colors-neutral-opacity-0-12, rgba(255, 255, 255, 0.12));
+  --static-border-inverse-strong: var(--colors-neutral-opacity-0-16, rgba(255, 255, 255, 0.16));
+  --static-border-inverse-subtle: var(--colors-neutral-opacity-0-8, rgba(255, 255, 255, 0.08));
+  --static-text-base: var(--colors-neutral-700, rgb(82, 82, 82));
+  --static-text-strong: var(--colors-neutral-1100, rgb(26, 26, 26));
+  --static-text-subtle: var(--colors-neutral-500, rgb(133, 133, 133));
+  --static-text-inverse-base: var(--colors-neutral-150, rgb(214, 214, 214));
+  --static-text-inverse-strong: var(--colors-neutral-0, rgb(255, 255, 255));
+  --static-text-inverse-subtle: var(--colors-neutral-300, rgb(173, 173, 173));
+  --visualization-categorical-1: var(--colors-pink-600, rgb(228, 46, 110));
+  --visualization-categorical-10: var(--colors-orange-600, rgb(244, 113, 43));
+  --visualization-categorical-11: var(--colors-brown-600, rgb(174, 113, 53));
+  --visualization-categorical-12: var(--colors-cold-grey-600, rgb(138, 147, 159));
+  --visualization-categorical-3: var(--colors-violet-600, rgb(196, 56, 243));
+  --visualization-categorical-4: var(--colors-indigo-600, rgb(72, 80, 230));
+  --visualization-categorical-5: var(--colors-blue-600, rgb(37, 103, 234));
+  --visualization-categorical-6: var(--colors-cyan-600, rgb(35, 139, 211));
+  --visualization-categorical-7: var(--colors-turquoise-600, rgb(55, 151, 140));
+  --visualization-categorical-8: var(--colors-lime-600, rgb(129, 199, 58));
+  --visualization-categorical-9: var(--colors-yellow-600, rgb(252, 216, 71));
+  --visualization-sequential-blue-1: var(--colors-blue-100, rgb(218, 229, 252));
+  --visualization-sequential-blue-10: var(--colors-blue-1000, rgb(5, 37, 101));
+  --visualization-sequential-blue-11: var(--colors-blue-1100, rgb(3, 23, 62));
+  --visualization-sequential-blue-2: var(--colors-blue-200, rgb(200, 217, 250));
+  --visualization-sequential-blue-3: var(--colors-blue-300, rgb(159, 188, 246));
+  --visualization-sequential-blue-4: var(--colors-blue-400, rgb(118, 160, 242));
+  --visualization-sequential-blue-5: var(--colors-blue-500, rgb(78, 132, 238));
+  --visualization-sequential-blue-6: var(--colors-blue-600, rgb(37, 103, 234));
+  --visualization-sequential-blue-7: var(--colors-blue-700, rgb(11, 81, 217));
+  --visualization-sequential-blue-8: var(--colors-blue-800, rgb(9, 66, 179));
+  --visualization-sequential-blue-9: var(--colors-blue-900, rgb(7, 52, 140));
+  --visualization-sequential-brown-1: var(--colors-brown-100, rgb(237, 223, 210));
+  --visualization-sequential-brown-10: var(--colors-brown-1000, rgb(100, 50, 0));
+  --visualization-sequential-brown-11: var(--colors-brown-1100, rgb(79, 39, 0));
+  --visualization-sequential-brown-2: var(--colors-brown-200, rgb(231, 212, 194));
+  --visualization-sequential-brown-3: var(--colors-brown-300, rgb(217, 188, 159));
+  --visualization-sequential-brown-4: var(--colors-brown-400, rgb(202, 163, 124));
+  --visualization-sequential-brown-5: var(--colors-brown-500, rgb(188, 138, 88));
+  --visualization-sequential-brown-6: var(--colors-brown-600, rgb(174, 113, 53));
+  --visualization-sequential-brown-7: var(--colors-brown-700, rgb(160, 89, 18));
+  --visualization-sequential-brown-8: var(--colors-brown-800, rgb(143, 71, 0));
+  --visualization-sequential-brown-9: var(--colors-brown-900, rgb(122, 60, 0));
+  --visualization-sequential-cold-grey-1: var(--colors-cold-grey-100, rgb(232, 234, 236));
+  --visualization-sequential-cold-grey-10: var(--colors-cold-grey-1000, rgb(65, 71, 79));
+  --visualization-sequential-cold-grey-11: var(--colors-cold-grey-1100, rgb(47, 52, 58));
+  --visualization-sequential-cold-grey-2: var(--colors-cold-grey-200, rgb(223, 225, 228));
+  --visualization-sequential-cold-grey-3: var(--colors-cold-grey-300, rgb(202, 206, 211));
+  --visualization-sequential-cold-grey-4: var(--colors-cold-grey-400, rgb(180, 186, 194));
+  --visualization-sequential-cold-grey-5: var(--colors-cold-grey-500, rgb(159, 167, 176));
+  --visualization-sequential-cold-grey-6: var(--colors-cold-grey-600, rgb(138, 147, 159));
+  --visualization-sequential-cold-grey-7: var(--colors-cold-grey-700, rgb(117, 128, 142));
+  --visualization-sequential-cold-grey-8: var(--colors-cold-grey-800, rgb(99, 109, 121));
+  --visualization-sequential-cold-grey-9: var(--colors-cold-grey-900, rgb(82, 90, 100));
+  --visualization-sequential-cyan-1: var(--colors-cyan-100, rgb(213, 233, 247));
+  --visualization-sequential-cyan-10: var(--colors-cyan-1000, rgb(0, 62, 105));
+  --visualization-sequential-cyan-11: var(--colors-cyan-1100, rgb(0, 43, 73));
+  --visualization-sequential-cyan-2: var(--colors-cyan-200, rgb(195, 223, 243));
+  --visualization-sequential-cyan-3: var(--colors-cyan-300, rgb(155, 202, 235));
+  --visualization-sequential-cyan-4: var(--colors-cyan-400, rgb(115, 181, 227));
+  --visualization-sequential-cyan-5: var(--colors-cyan-500, rgb(75, 160, 219));
+  --visualization-sequential-cyan-6: var(--colors-cyan-600, rgb(35, 139, 211));
+  --visualization-sequential-cyan-7: var(--colors-cyan-700, rgb(0, 119, 200));
+  --visualization-sequential-cyan-8: var(--colors-cyan-800, rgb(0, 100, 169));
+  --visualization-sequential-cyan-9: var(--colors-cyan-900, rgb(0, 81, 137));
+  --visualization-sequential-indigo-1: var(--colors-indigo-100, rgb(223, 224, 251));
+  --visualization-sequential-indigo-10: var(--colors-indigo-1000, rgb(18, 23, 130));
+  --visualization-sequential-indigo-11: var(--colors-indigo-1100, rgb(13, 17, 97));
+  --visualization-sequential-indigo-2: var(--colors-indigo-200, rgb(208, 210, 248));
+  --visualization-sequential-indigo-3: var(--colors-indigo-300, rgb(174, 177, 244));
+  --visualization-sequential-indigo-4: var(--colors-indigo-400, rgb(140, 145, 239));
+  --visualization-sequential-indigo-5: var(--colors-indigo-500, rgb(106, 112, 234));
+  --visualization-sequential-indigo-6: var(--colors-indigo-600, rgb(72, 80, 230));
+  --visualization-sequential-indigo-7: var(--colors-indigo-700, rgb(39, 48, 225));
+  --visualization-sequential-indigo-8: var(--colors-indigo-800, rgb(27, 35, 198));
+  --visualization-sequential-indigo-9: var(--colors-indigo-900, rgb(23, 29, 164));
+  --visualization-sequential-lime-1: var(--colors-lime-100, rgb(233, 245, 221));
+  --visualization-sequential-lime-10: var(--colors-lime-1000, rgb(53, 92, 14));
+  --visualization-sequential-lime-11: var(--colors-lime-1100, rgb(35, 61, 9));
+  --visualization-sequential-lime-2: var(--colors-lime-200, rgb(223, 241, 205));
+  --visualization-sequential-lime-3: var(--colors-lime-300, rgb(199, 230, 168));
+  --visualization-sequential-lime-4: var(--colors-lime-400, rgb(176, 220, 132));
+  --visualization-sequential-lime-5: var(--colors-lime-500, rgb(152, 210, 95));
+  --visualization-sequential-lime-6: var(--colors-lime-600, rgb(129, 199, 58));
+  --visualization-sequential-lime-7: var(--colors-lime-700, rgb(107, 185, 28));
+  --visualization-sequential-lime-8: var(--colors-lime-800, rgb(89, 154, 23));
+  --visualization-sequential-lime-9: var(--colors-lime-900, rgb(71, 123, 19));
+  --visualization-sequential-orange-1: var(--colors-orange-100, rgb(253, 222, 206));
+  --visualization-sequential-orange-10: var(--colors-orange-1000, rgb(127, 49, 7));
+  --visualization-sequential-orange-11: var(--colors-orange-1100, rgb(90, 35, 5));
+  --visualization-sequential-orange-2: var(--colors-orange-200, rgb(252, 211, 189));
+  --visualization-sequential-orange-3: var(--colors-orange-300, rgb(250, 187, 153));
+  --visualization-sequential-orange-4: var(--colors-orange-400, rgb(248, 162, 116));
+  --visualization-sequential-orange-5: var(--colors-orange-500, rgb(246, 138, 80));
+  --visualization-sequential-orange-6: var(--colors-orange-600, rgb(244, 113, 43));
+  --visualization-sequential-orange-7: var(--colors-orange-700, rgb(237, 91, 13));
+  --visualization-sequential-orange-8: var(--colors-orange-800, rgb(200, 77, 11));
+  --visualization-sequential-orange-9: var(--colors-orange-900, rgb(164, 63, 9));
+  --visualization-sequential-pink-1: var(--colors-pink-100, rgb(250, 219, 230));
+  --visualization-sequential-pink-10: var(--colors-pink-1000, rgb(126, 1, 45));
+  --visualization-sequential-pink-11: var(--colors-pink-1100, rgb(92, 1, 33));
+  --visualization-sequential-pink-2: var(--colors-pink-200, rgb(248, 201, 218));
+  --visualization-sequential-pink-3: var(--colors-pink-300, rgb(243, 162, 191));
+  --visualization-sequential-pink-4: var(--colors-pink-400, rgb(238, 124, 164));
+  --visualization-sequential-pink-5: var(--colors-pink-500, rgb(233, 85, 137));
+  --visualization-sequential-pink-6: var(--colors-pink-600, rgb(228, 46, 110));
+  --visualization-sequential-pink-7: var(--colors-pink-700, rgb(223, 8, 83));
+  --visualization-sequential-pink-8: var(--colors-pink-800, rgb(193, 2, 69));
+  --visualization-sequential-pink-9: var(--colors-pink-900, rgb(160, 1, 57));
+  --visualization-sequential-purple-1: var(--colors-purple-100, rgb(236, 220, 253));
+  --visualization-sequential-purple-10: var(--colors-purple-1000, rgb(71, 7, 146));
+  --visualization-sequential-purple-11: var(--colors-purple-1100, rgb(53, 5, 110));
+  --visualization-sequential-purple-12: var(--colors-purple-1100, rgb(53, 5, 110));
+  --visualization-sequential-purple-2: var(--colors-purple-200, rgb(227, 204, 253));
+  --visualization-sequential-purple-3: var(--colors-purple-300, rgb(206, 168, 251));
+  --visualization-sequential-purple-4: var(--colors-purple-400, rgb(186, 131, 249));
+  --visualization-sequential-purple-5: var(--colors-purple-500, rgb(166, 95, 248));
+  --visualization-sequential-purple-6: var(--colors-purple-600, rgb(145, 58, 246));
+  --visualization-sequential-purple-7: var(--colors-purple-700, rgb(125, 22, 245));
+  --visualization-sequential-purple-8: var(--colors-purple-800, rgb(107, 10, 219));
+  --visualization-sequential-purple-9: var(--colors-purple-900, rgb(89, 8, 182));
+  --visualization-sequential-turquoise-1: var(--colors-turquoise-100, rgb(206, 229, 227));
+  --visualization-sequential-turquoise-10: var(--colors-turquoise-1000, rgb(0, 84, 74));
+  --visualization-sequential-turquoise-11: var(--colors-turquoise-1100, rgb(0, 67, 60));
+  --visualization-sequential-turquoise-2: var(--colors-turquoise-200, rgb(191, 221, 218));
+  --visualization-sequential-turquoise-3: var(--colors-turquoise-300, rgb(157, 204, 198));
+  --visualization-sequential-turquoise-4: var(--colors-turquoise-400, rgb(123, 186, 179));
+  --visualization-sequential-turquoise-5: var(--colors-turquoise-500, rgb(89, 168, 159));
+  --visualization-sequential-turquoise-6: var(--colors-turquoise-600, rgb(55, 151, 140));
+  --visualization-sequential-turquoise-7: var(--colors-turquoise-700, rgb(21, 133, 120));
+  --visualization-sequential-turquoise-8: var(--colors-turquoise-800, rgb(0, 116, 103));
+  --visualization-sequential-turquoise-9: var(--colors-turquoise-900, rgb(0, 100, 88));
+  --visualization-sequential-violet-1: var(--colors-violet-100, rgb(245, 220, 253));
+  --visualization-sequential-violet-10: var(--colors-violet-1000, rgb(104, 8, 136));
+  --visualization-sequential-violet-11: var(--colors-violet-1100, rgb(76, 6, 100));
+  --visualization-sequential-violet-2: var(--colors-violet-200, rgb(240, 204, 252));
+  --visualization-sequential-violet-3: var(--colors-violet-300, rgb(229, 167, 250));
+  --visualization-sequential-violet-4: var(--colors-violet-400, rgb(218, 130, 248));
+  --visualization-sequential-violet-5: var(--colors-violet-500, rgb(207, 93, 246));
+  --visualization-sequential-violet-6: var(--colors-violet-600, rgb(196, 56, 243));
+  --visualization-sequential-violet-7: var(--colors-violet-700, rgb(186, 20, 241));
+  --visualization-sequential-violet-8: var(--colors-violet-800, rgb(160, 12, 210));
+  --visualization-sequential-violet-9: var(--colors-violet-900, rgb(132, 10, 173));
+  --visualization-sequential-yellow-1: var(--colors-yellow-100, rgb(254, 245, 209));
+  --visualization-sequential-yellow-10: var(--colors-yellow-1000, rgb(127, 106, 25));
+  --visualization-sequential-yellow-11: var(--colors-yellow-1100, rgb(88, 74, 17));
+  --visualization-sequential-yellow-2: var(--colors-yellow-200, rgb(254, 242, 195));
+  --visualization-sequential-yellow-3: var(--colors-yellow-300, rgb(254, 236, 164));
+  --visualization-sequential-yellow-4: var(--colors-yellow-400, rgb(253, 229, 133));
+  --visualization-sequential-yellow-5: var(--colors-yellow-500, rgb(253, 222, 102));
+  --visualization-sequential-yellow-6: var(--colors-yellow-600, rgb(252, 216, 71));
+  --visualization-sequential-yellow-7: var(--colors-yellow-700, rgb(241, 202, 47));
+  --visualization-sequential-yellow-8: var(--colors-yellow-800, rgb(203, 170, 39));
+  --visualization-sequential-yellow-9: var(--colors-yellow-900, rgb(165, 138, 32));
+}

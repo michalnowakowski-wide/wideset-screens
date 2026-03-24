@@ -1,0 +1,414 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`FilterButton Snapshots > Custom props > matches snapshot with custom label 1`] = `
+<button
+  aria-controls="radix-_r_2u_"
+  aria-expanded="false"
+  aria-haspopup="dialog"
+  class="rounded-control-large text-static-base bg-static-base placeholder:text-static-subtle outline-dynamic-primary-default/20 relative flex max-w-full items-center gap-3 overflow-hidden border text-nowrap focus-visible:border-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:select-none [&_svg]:size-9 [&_svg]:shrink-0 typography-label-sm h-forms-sm pr-5 pl-6 border-dynamic-primary-default hover:border-dynamic-primary-elevated-hover"
+  data-state="closed"
+  type="button"
+>
+  <span>
+    Items
+  </span>
+  <span
+    class="text-dynamic-primary-default typography-label-strong-md text-[length:inherit]"
+  >
+    option1
+  </span>
+  <svg
+    fill="none"
+    height="1em"
+    viewBox="0 0 24 24"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`FilterButton Snapshots > Custom props > matches snapshot with custom placeholder 1`] = `
+<button
+  aria-controls="radix-_r_2t_"
+  aria-expanded="false"
+  aria-haspopup="dialog"
+  class="rounded-control-large text-static-base border-dynamic-secondary-default bg-static-base placeholder:text-static-subtle hover:border-dynamic-secondary-hover outline-dynamic-primary-default/20 relative flex max-w-full items-center gap-3 overflow-hidden border text-nowrap focus-visible:border-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:select-none [&_svg]:size-9 [&_svg]:shrink-0 typography-label-sm h-forms-sm pr-5 pl-6"
+  data-state="closed"
+  type="button"
+>
+  <span>
+    Select items
+  </span>
+  <svg
+    fill="none"
+    height="1em"
+    viewBox="0 0 14 14"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`FilterButton Snapshots > Empty state > matches snapshot for size lg 1`] = `
+<button
+  aria-controls="radix-_r_2l_"
+  aria-expanded="false"
+  aria-haspopup="dialog"
+  class="rounded-control-large text-static-base border-dynamic-secondary-default bg-static-base placeholder:text-static-subtle hover:border-dynamic-secondary-hover outline-dynamic-primary-default/20 relative flex max-w-full items-center gap-3 overflow-hidden border text-nowrap focus-visible:border-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:select-none [&_svg]:size-9 [&_svg]:shrink-0 typography-label-md h-forms-lg pr-9 pl-10 [&_svg]:ml-5"
+  data-state="closed"
+  type="button"
+>
+  <span>
+    Filter
+  </span>
+  <svg
+    fill="none"
+    height="1em"
+    viewBox="0 0 14 14"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`FilterButton Snapshots > Empty state > matches snapshot for size lg disabled 1`] = `
+<button
+  aria-controls="radix-_r_2m_"
+  aria-expanded="false"
+  aria-haspopup="dialog"
+  class="rounded-control-large bg-static-base hover:border-dynamic-secondary-hover outline-dynamic-primary-default/20 relative flex max-w-full items-center gap-3 overflow-hidden border text-nowrap focus-visible:border-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:select-none [&_svg]:size-9 [&_svg]:shrink-0 typography-label-md h-forms-lg pr-9 pl-10 [&_svg]:ml-5 text-dynamic-primary-disabled placeholder:text-dynamic-primary-disabled border-dynamic-primary-disabled pointer-events-none"
+  data-state="closed"
+  type="button"
+>
+  <span>
+    Filter
+  </span>
+  <svg
+    fill="none"
+    height="1em"
+    viewBox="0 0 14 14"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`FilterButton Snapshots > Empty state > matches snapshot for size md 1`] = `
+<button
+  aria-controls="radix-_r_2j_"
+  aria-expanded="false"
+  aria-haspopup="dialog"
+  class="rounded-control-large text-static-base border-dynamic-secondary-default bg-static-base placeholder:text-static-subtle hover:border-dynamic-secondary-hover outline-dynamic-primary-default/20 relative flex max-w-full items-center gap-3 overflow-hidden border text-nowrap focus-visible:border-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:select-none [&_svg]:size-9 [&_svg]:shrink-0 typography-label-sm h-forms-md pr-7 pl-8 [&_svg]:ml-3"
+  data-state="closed"
+  type="button"
+>
+  <span>
+    Filter
+  </span>
+  <svg
+    fill="none"
+    height="1em"
+    viewBox="0 0 14 14"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`FilterButton Snapshots > Empty state > matches snapshot for size md disabled 1`] = `
+<button
+  aria-controls="radix-_r_2k_"
+  aria-expanded="false"
+  aria-haspopup="dialog"
+  class="rounded-control-large bg-static-base hover:border-dynamic-secondary-hover outline-dynamic-primary-default/20 relative flex max-w-full items-center gap-3 overflow-hidden border text-nowrap focus-visible:border-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:select-none [&_svg]:size-9 [&_svg]:shrink-0 typography-label-sm h-forms-md pr-7 pl-8 [&_svg]:ml-3 text-dynamic-primary-disabled placeholder:text-dynamic-primary-disabled border-dynamic-primary-disabled pointer-events-none"
+  data-state="closed"
+  type="button"
+>
+  <span>
+    Filter
+  </span>
+  <svg
+    fill="none"
+    height="1em"
+    viewBox="0 0 14 14"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`FilterButton Snapshots > Empty state > matches snapshot for size sm 1`] = `
+<button
+  aria-controls="radix-_r_2h_"
+  aria-expanded="false"
+  aria-haspopup="dialog"
+  class="rounded-control-large text-static-base border-dynamic-secondary-default bg-static-base placeholder:text-static-subtle hover:border-dynamic-secondary-hover outline-dynamic-primary-default/20 relative flex max-w-full items-center gap-3 overflow-hidden border text-nowrap focus-visible:border-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:select-none [&_svg]:size-9 [&_svg]:shrink-0 typography-label-sm h-forms-sm pr-5 pl-6"
+  data-state="closed"
+  type="button"
+>
+  <span>
+    Filter
+  </span>
+  <svg
+    fill="none"
+    height="1em"
+    viewBox="0 0 14 14"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`FilterButton Snapshots > Empty state > matches snapshot for size sm disabled 1`] = `
+<button
+  aria-controls="radix-_r_2i_"
+  aria-expanded="false"
+  aria-haspopup="dialog"
+  class="rounded-control-large bg-static-base hover:border-dynamic-secondary-hover outline-dynamic-primary-default/20 relative flex max-w-full items-center gap-3 overflow-hidden border text-nowrap focus-visible:border-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:select-none [&_svg]:size-9 [&_svg]:shrink-0 typography-label-sm h-forms-sm pr-5 pl-6 text-dynamic-primary-disabled placeholder:text-dynamic-primary-disabled border-dynamic-primary-disabled pointer-events-none"
+  data-state="closed"
+  type="button"
+>
+  <span>
+    Filter
+  </span>
+  <svg
+    fill="none"
+    height="1em"
+    viewBox="0 0 14 14"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M4.323 4.839 7 7.51l2.678-2.672.822.822-3.5 3.5-3.5-3.5z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`FilterButton Snapshots > Selected state > matches snapshot for size lg with multiple selections 1`] = `
+<button
+  aria-controls="radix-_r_2s_"
+  aria-expanded="false"
+  aria-haspopup="dialog"
+  class="rounded-control-large text-static-base bg-static-base placeholder:text-static-subtle outline-dynamic-primary-default/20 relative flex max-w-full items-center gap-3 overflow-hidden border text-nowrap focus-visible:border-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:select-none [&_svg]:size-9 [&_svg]:shrink-0 typography-label-md h-forms-lg pr-9 pl-10 [&_svg]:ml-5 border-dynamic-primary-default hover:border-dynamic-primary-elevated-hover"
+  data-state="closed"
+  type="button"
+>
+  <span>
+    Filter
+  </span>
+  <span
+    class="text-dynamic-primary-default typography-label-strong-md text-[length:inherit]"
+  >
+    option1, +1
+  </span>
+  <svg
+    fill="none"
+    height="1em"
+    viewBox="0 0 24 24"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`FilterButton Snapshots > Selected state > matches snapshot for size lg with single selection 1`] = `
+<button
+  aria-controls="radix-_r_2r_"
+  aria-expanded="false"
+  aria-haspopup="dialog"
+  class="rounded-control-large text-static-base bg-static-base placeholder:text-static-subtle outline-dynamic-primary-default/20 relative flex max-w-full items-center gap-3 overflow-hidden border text-nowrap focus-visible:border-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:select-none [&_svg]:size-9 [&_svg]:shrink-0 typography-label-md h-forms-lg pr-9 pl-10 [&_svg]:ml-5 border-dynamic-primary-default hover:border-dynamic-primary-elevated-hover"
+  data-state="closed"
+  type="button"
+>
+  <span>
+    Filter
+  </span>
+  <span
+    class="text-dynamic-primary-default typography-label-strong-md text-[length:inherit]"
+  >
+    option1
+  </span>
+  <svg
+    fill="none"
+    height="1em"
+    viewBox="0 0 24 24"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`FilterButton Snapshots > Selected state > matches snapshot for size md with multiple selections 1`] = `
+<button
+  aria-controls="radix-_r_2q_"
+  aria-expanded="false"
+  aria-haspopup="dialog"
+  class="rounded-control-large text-static-base bg-static-base placeholder:text-static-subtle outline-dynamic-primary-default/20 relative flex max-w-full items-center gap-3 overflow-hidden border text-nowrap focus-visible:border-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:select-none [&_svg]:size-9 [&_svg]:shrink-0 typography-label-sm h-forms-md pr-7 pl-8 [&_svg]:ml-3 border-dynamic-primary-default hover:border-dynamic-primary-elevated-hover"
+  data-state="closed"
+  type="button"
+>
+  <span>
+    Filter
+  </span>
+  <span
+    class="text-dynamic-primary-default typography-label-strong-md text-[length:inherit]"
+  >
+    option1, +1
+  </span>
+  <svg
+    fill="none"
+    height="1em"
+    viewBox="0 0 24 24"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`FilterButton Snapshots > Selected state > matches snapshot for size md with single selection 1`] = `
+<button
+  aria-controls="radix-_r_2p_"
+  aria-expanded="false"
+  aria-haspopup="dialog"
+  class="rounded-control-large text-static-base bg-static-base placeholder:text-static-subtle outline-dynamic-primary-default/20 relative flex max-w-full items-center gap-3 overflow-hidden border text-nowrap focus-visible:border-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:select-none [&_svg]:size-9 [&_svg]:shrink-0 typography-label-sm h-forms-md pr-7 pl-8 [&_svg]:ml-3 border-dynamic-primary-default hover:border-dynamic-primary-elevated-hover"
+  data-state="closed"
+  type="button"
+>
+  <span>
+    Filter
+  </span>
+  <span
+    class="text-dynamic-primary-default typography-label-strong-md text-[length:inherit]"
+  >
+    option1
+  </span>
+  <svg
+    fill="none"
+    height="1em"
+    viewBox="0 0 24 24"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`FilterButton Snapshots > Selected state > matches snapshot for size sm with multiple selections 1`] = `
+<button
+  aria-controls="radix-_r_2o_"
+  aria-expanded="false"
+  aria-haspopup="dialog"
+  class="rounded-control-large text-static-base bg-static-base placeholder:text-static-subtle outline-dynamic-primary-default/20 relative flex max-w-full items-center gap-3 overflow-hidden border text-nowrap focus-visible:border-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:select-none [&_svg]:size-9 [&_svg]:shrink-0 typography-label-sm h-forms-sm pr-5 pl-6 border-dynamic-primary-default hover:border-dynamic-primary-elevated-hover"
+  data-state="closed"
+  type="button"
+>
+  <span>
+    Filter
+  </span>
+  <span
+    class="text-dynamic-primary-default typography-label-strong-md text-[length:inherit]"
+  >
+    option1, +1
+  </span>
+  <svg
+    fill="none"
+    height="1em"
+    viewBox="0 0 24 24"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;
+
+exports[`FilterButton Snapshots > Selected state > matches snapshot for size sm with single selection 1`] = `
+<button
+  aria-controls="radix-_r_2n_"
+  aria-expanded="false"
+  aria-haspopup="dialog"
+  class="rounded-control-large text-static-base bg-static-base placeholder:text-static-subtle outline-dynamic-primary-default/20 relative flex max-w-full items-center gap-3 overflow-hidden border text-nowrap focus-visible:border-dynamic-primary-default focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:select-none [&_svg]:size-9 [&_svg]:shrink-0 typography-label-sm h-forms-sm pr-5 pl-6 border-dynamic-primary-default hover:border-dynamic-primary-elevated-hover"
+  data-state="closed"
+  type="button"
+>
+  <span>
+    Filter
+  </span>
+  <span
+    class="text-dynamic-primary-default typography-label-strong-md text-[length:inherit]"
+  >
+    option1
+  </span>
+  <svg
+    fill="none"
+    height="1em"
+    viewBox="0 0 24 24"
+    width="1em"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+      fill="currentColor"
+    />
+  </svg>
+</button>
+`;

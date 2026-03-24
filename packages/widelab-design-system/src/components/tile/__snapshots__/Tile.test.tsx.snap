@@ -1,0 +1,115 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Tile Snapshots > should match snapshot for disabled tile 1`] = `
+<div
+  aria-disabled="true"
+  class="bg-static-highlight-base rounded-container-sm flex min-h-20 gap-7 border px-9 py-7 is-disabled group border-dynamic-secondary-disabled pointer-events-none"
+  tabindex="-1"
+>
+  <div
+    class="flex flex-1 flex-col gap-3"
+  >
+    <p
+      class="text-static-strong typography-label-strong-sm group-[.is-disabled]:text-static-subtle"
+    >
+      Disabled Tile
+    </p>
+    <p
+      class="typography-body-sm text-static-subtle"
+    >
+      This tile is disabled
+    </p>
+  </div>
+  Content
+</div>
+`;
+
+exports[`Tile Snapshots > should match snapshot for selected tile 1`] = `
+<div
+  aria-selected="true"
+  class="bg-static-highlight-base rounded-container-sm flex min-h-20 gap-7 border px-9 py-7 border-dynamic-primary-strong-default outline-dynamic-primary-default/20 outline-2"
+  data-testid="tile"
+  tabindex="-1"
+>
+  Content
+</div>
+`;
+
+exports[`Tile Snapshots > should match snapshot for tile with title, description, and icon 1`] = `
+<div
+  class="bg-static-highlight-base rounded-container-sm flex min-h-20 gap-7 border px-9 py-7 border-dynamic-secondary-default"
+  tabindex="-1"
+>
+  <div
+    class="flex size-11 items-center justify-center"
+  >
+    <svg
+      class="text-dynamic-secondary-default size-11"
+      fill="none"
+      height="1em"
+      viewBox="0 0 16 16"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M6 4.474c-.26.26-.26.68 0 .94L8.587 8 6 10.587a.664.664 0 1 0 .94.94L10 8.467c.26-.26.26-.68 0-.94l-3.06-3.06a.67.67 0 0 0-.94.007"
+        fill="currentColor"
+      />
+    </svg>
+  </div>
+  <div
+    class="flex flex-1 flex-col gap-3"
+  >
+    <p
+      class="text-static-strong typography-label-strong-sm group-[.is-disabled]:text-static-subtle"
+    >
+      Title
+    </p>
+    <p
+      class="typography-body-sm text-static-subtle"
+    >
+      Description
+    </p>
+  </div>
+  Content
+</div>
+`;
+
+exports[`Tile Snapshots > should match snapshot with full compound structure 1`] = `
+<div
+  class="bg-static-highlight-base rounded-container-sm flex min-h-20 gap-7 border px-9 py-7 border-dynamic-secondary-default"
+  tabindex="-1"
+>
+  <div
+    class="flex size-11 items-center justify-center"
+  >
+    <svg
+      class="text-dynamic-secondary-default size-11"
+      fill="none"
+      height="1em"
+      viewBox="0 0 16 16"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M6 4.474c-.26.26-.26.68 0 .94L8.587 8 6 10.587a.664.664 0 1 0 .94.94L10 8.467c.26-.26.26-.68 0-.94l-3.06-3.06a.67.67 0 0 0-.94.007"
+        fill="currentColor"
+      />
+    </svg>
+  </div>
+  <div
+    class="flex-1"
+  >
+    <p
+      class="text-static-strong typography-label-strong-sm group-[.is-disabled]:text-static-subtle"
+    >
+      Title
+    </p>
+    <p
+      class="typography-body-sm text-static-subtle"
+    >
+      Description
+    </p>
+  </div>
+</div>
+`;

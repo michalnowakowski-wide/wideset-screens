@@ -1,0 +1,597 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Tabs Snapshots > matches snapshot for disabled tab item 1`] = `
+<div
+  class="text-static-base flex flex-col"
+  data-orientation="horizontal"
+  dir="ltr"
+>
+  <div
+    aria-orientation="horizontal"
+    class="flex w-fit gap-12"
+    data-orientation="horizontal"
+    role="tablist"
+    style="outline: none;"
+    tabindex="0"
+  >
+    <button
+      aria-controls="radix-_r_2e_-content-tab1"
+      aria-selected="true"
+      class="text-static-base focus-visible:wds-focus-visible outline-dynamic-primary-default box-border flex cursor-pointer items-center justify-center gap-5 transition-colors disabled:text-static-subtle disabled:pointer-events-none disabled:cursor-not-allowed -mb-[1px] border-b-2 border-b-transparent hover:border-dynamic-secondary-hover aria-[selected=true]:border-dynamic-secondary-strong-default typography-label-strong-sm py-5"
+      data-orientation="horizontal"
+      data-radix-collection-item=""
+      data-state="active"
+      id="radix-_r_2e_-trigger-tab1"
+      role="tab"
+      tabindex="-1"
+      type="button"
+    >
+      <span>
+        Tab 1
+      </span>
+    </button>
+    <button
+      aria-controls="radix-_r_2e_-content-tab2"
+      aria-selected="false"
+      class="text-static-base focus-visible:wds-focus-visible outline-dynamic-primary-default box-border flex cursor-pointer items-center justify-center gap-5 transition-colors disabled:text-static-subtle disabled:pointer-events-none disabled:cursor-not-allowed -mb-[1px] border-b-2 border-b-transparent hover:border-dynamic-secondary-hover aria-[selected=true]:border-dynamic-secondary-strong-default typography-label-strong-sm py-5"
+      data-disabled=""
+      data-orientation="horizontal"
+      data-radix-collection-item=""
+      data-state="inactive"
+      disabled=""
+      id="radix-_r_2e_-trigger-tab2"
+      role="tab"
+      tabindex="-1"
+      type="button"
+    >
+      <span>
+        Tab 2
+      </span>
+    </button>
+  </div>
+</div>
+`;
+
+exports[`Tabs Snapshots > matches snapshot for disabled tabs 1`] = `
+<div
+  class="text-static-base flex flex-col"
+  data-orientation="horizontal"
+  dir="ltr"
+>
+  <div
+    aria-orientation="horizontal"
+    class="flex w-fit gap-12"
+    data-orientation="horizontal"
+    role="tablist"
+    style="outline: none;"
+    tabindex="-1"
+  >
+    <button
+      aria-controls="radix-_r_2h_-content-tab1"
+      aria-selected="true"
+      class="text-static-base focus-visible:wds-focus-visible outline-dynamic-primary-default box-border flex cursor-pointer items-center justify-center gap-5 transition-colors disabled:text-static-subtle disabled:pointer-events-none disabled:cursor-not-allowed -mb-[1px] border-b-2 border-b-transparent hover:border-dynamic-secondary-hover aria-[selected=true]:border-dynamic-secondary-strong-default typography-label-strong-sm py-5"
+      data-disabled=""
+      data-orientation="horizontal"
+      data-radix-collection-item=""
+      data-state="active"
+      disabled=""
+      id="radix-_r_2h_-trigger-tab1"
+      role="tab"
+      tabindex="-1"
+      type="button"
+    >
+      <span>
+        Tab 1
+      </span>
+    </button>
+    <button
+      aria-controls="radix-_r_2h_-content-tab2"
+      aria-selected="false"
+      class="text-static-base focus-visible:wds-focus-visible outline-dynamic-primary-default box-border flex cursor-pointer items-center justify-center gap-5 transition-colors disabled:text-static-subtle disabled:pointer-events-none disabled:cursor-not-allowed -mb-[1px] border-b-2 border-b-transparent hover:border-dynamic-secondary-hover aria-[selected=true]:border-dynamic-secondary-strong-default typography-label-strong-sm py-5"
+      data-disabled=""
+      data-orientation="horizontal"
+      data-radix-collection-item=""
+      data-state="inactive"
+      disabled=""
+      id="radix-_r_2h_-trigger-tab2"
+      role="tab"
+      tabindex="-1"
+      type="button"
+    >
+      <span>
+        Tab 2
+      </span>
+    </button>
+  </div>
+</div>
+`;
+
+exports[`Tabs Snapshots > matches snapshot for fullWidth type > Tabs with regular type and lg size 1`] = `
+<div
+  class="text-static-base flex flex-col w-full flex-1 justify-stretch"
+  data-orientation="horizontal"
+  dir="ltr"
+>
+  <div
+    aria-orientation="horizontal"
+    class="flex w-full justify-stretch"
+    data-orientation="horizontal"
+    role="tablist"
+    style="outline: none;"
+    tabindex="0"
+  >
+    <button
+      aria-controls="radix-_r_1t_-content-tab1"
+      aria-selected="true"
+      class="text-static-base focus-visible:wds-focus-visible outline-dynamic-primary-default box-border flex cursor-pointer items-center justify-center gap-5 transition-colors disabled:text-static-subtle disabled:pointer-events-none disabled:cursor-not-allowed -mb-[1px] flex-1 border-b-2 border-b-transparent hover:border-dynamic-secondary-hover aria-[selected=true]:border-dynamic-secondary-strong-default typography-label-strong-md py-7"
+      data-orientation="horizontal"
+      data-radix-collection-item=""
+      data-state="active"
+      id="radix-_r_1t_-trigger-tab1"
+      role="tab"
+      tabindex="-1"
+      type="button"
+    >
+      <span>
+        Tab 1
+      </span>
+    </button>
+    <button
+      aria-controls="radix-_r_1t_-content-tab2"
+      aria-selected="false"
+      class="text-static-base focus-visible:wds-focus-visible outline-dynamic-primary-default box-border flex cursor-pointer items-center justify-center gap-5 transition-colors disabled:text-static-subtle disabled:pointer-events-none disabled:cursor-not-allowed -mb-[1px] flex-1 border-b-2 border-b-transparent hover:border-dynamic-secondary-hover aria-[selected=true]:border-dynamic-secondary-strong-default typography-label-strong-md py-7"
+      data-orientation="horizontal"
+      data-radix-collection-item=""
+      data-state="inactive"
+      id="radix-_r_1t_-trigger-tab2"
+      role="tab"
+      tabindex="-1"
+      type="button"
+    >
+      <span>
+        Tab 2
+      </span>
+    </button>
+  </div>
+</div>
+`;
+
+exports[`Tabs Snapshots > matches snapshot for fullWidth type > Tabs with regular type and sm size 1`] = `
+<div
+  class="text-static-base flex flex-col w-full flex-1 justify-stretch"
+  data-orientation="horizontal"
+  dir="ltr"
+>
+  <div
+    aria-orientation="horizontal"
+    class="flex w-full justify-stretch"
+    data-orientation="horizontal"
+    role="tablist"
+    style="outline: none;"
+    tabindex="0"
+  >
+    <button
+      aria-controls="radix-_r_1q_-content-tab1"
+      aria-selected="true"
+      class="text-static-base focus-visible:wds-focus-visible outline-dynamic-primary-default box-border flex cursor-pointer items-center justify-center gap-5 transition-colors disabled:text-static-subtle disabled:pointer-events-none disabled:cursor-not-allowed -mb-[1px] flex-1 border-b-2 border-b-transparent hover:border-dynamic-secondary-hover aria-[selected=true]:border-dynamic-secondary-strong-default typography-label-strong-sm py-5"
+      data-orientation="horizontal"
+      data-radix-collection-item=""
+      data-state="active"
+      id="radix-_r_1q_-trigger-tab1"
+      role="tab"
+      tabindex="-1"
+      type="button"
+    >
+      <span>
+        Tab 1
+      </span>
+    </button>
+    <button
+      aria-controls="radix-_r_1q_-content-tab2"
+      aria-selected="false"
+      class="text-static-base focus-visible:wds-focus-visible outline-dynamic-primary-default box-border flex cursor-pointer items-center justify-center gap-5 transition-colors disabled:text-static-subtle disabled:pointer-events-none disabled:cursor-not-allowed -mb-[1px] flex-1 border-b-2 border-b-transparent hover:border-dynamic-secondary-hover aria-[selected=true]:border-dynamic-secondary-strong-default typography-label-strong-sm py-5"
+      data-orientation="horizontal"
+      data-radix-collection-item=""
+      data-state="inactive"
+      id="radix-_r_1q_-trigger-tab2"
+      role="tab"
+      tabindex="-1"
+      type="button"
+    >
+      <span>
+        Tab 2
+      </span>
+    </button>
+  </div>
+</div>
+`;
+
+exports[`Tabs Snapshots > matches snapshot for pill type > Tabs with regular type and lg size 1`] = `
+<div
+  class="text-static-base flex flex-col"
+  data-orientation="horizontal"
+  dir="ltr"
+>
+  <div
+    aria-orientation="horizontal"
+    class="flex w-fit gap-5"
+    data-orientation="horizontal"
+    role="tablist"
+    style="outline: none;"
+    tabindex="0"
+  >
+    <button
+      aria-controls="radix-_r_23_-content-tab1"
+      aria-selected="true"
+      class="text-static-base focus-visible:wds-focus-visible outline-dynamic-primary-default box-border flex cursor-pointer items-center justify-center gap-5 transition-colors disabled:text-static-subtle disabled:pointer-events-none disabled:cursor-not-allowed rounded-control-full border-dynamic-secondary-default border-1 hover:border-dynamic-secondary-hover aria-[selected=true]:not-focus-visible:bg-dynamic-primary-alpha-strong-default aria-[selected=true]:text-dynamic-primary-default aria-[selected=true]:border-transparent focus-visible:border-transparent typography-label-strong-md px-9 py-4"
+      data-orientation="horizontal"
+      data-radix-collection-item=""
+      data-state="active"
+      id="radix-_r_23_-trigger-tab1"
+      role="tab"
+      tabindex="-1"
+      type="button"
+    >
+      <span>
+        Tab 1
+      </span>
+    </button>
+    <button
+      aria-controls="radix-_r_23_-content-tab2"
+      aria-selected="false"
+      class="text-static-base focus-visible:wds-focus-visible outline-dynamic-primary-default box-border flex cursor-pointer items-center justify-center gap-5 transition-colors disabled:text-static-subtle disabled:pointer-events-none disabled:cursor-not-allowed rounded-control-full border-dynamic-secondary-default border-1 hover:border-dynamic-secondary-hover aria-[selected=true]:not-focus-visible:bg-dynamic-primary-alpha-strong-default aria-[selected=true]:text-dynamic-primary-default aria-[selected=true]:border-transparent focus-visible:border-transparent typography-label-strong-md px-9 py-4"
+      data-orientation="horizontal"
+      data-radix-collection-item=""
+      data-state="inactive"
+      id="radix-_r_23_-trigger-tab2"
+      role="tab"
+      tabindex="-1"
+      type="button"
+    >
+      <span>
+        Tab 2
+      </span>
+    </button>
+  </div>
+</div>
+`;
+
+exports[`Tabs Snapshots > matches snapshot for pill type > Tabs with regular type and sm size 1`] = `
+<div
+  class="text-static-base flex flex-col"
+  data-orientation="horizontal"
+  dir="ltr"
+>
+  <div
+    aria-orientation="horizontal"
+    class="flex w-fit gap-5"
+    data-orientation="horizontal"
+    role="tablist"
+    style="outline: none;"
+    tabindex="0"
+  >
+    <button
+      aria-controls="radix-_r_20_-content-tab1"
+      aria-selected="true"
+      class="text-static-base focus-visible:wds-focus-visible outline-dynamic-primary-default box-border flex cursor-pointer items-center justify-center gap-5 transition-colors disabled:text-static-subtle disabled:pointer-events-none disabled:cursor-not-allowed rounded-control-full border-dynamic-secondary-default border-1 hover:border-dynamic-secondary-hover aria-[selected=true]:not-focus-visible:bg-dynamic-primary-alpha-strong-default aria-[selected=true]:text-dynamic-primary-default aria-[selected=true]:border-transparent focus-visible:border-transparent typography-label-strong-sm px-5 py-3"
+      data-orientation="horizontal"
+      data-radix-collection-item=""
+      data-state="active"
+      id="radix-_r_20_-trigger-tab1"
+      role="tab"
+      tabindex="-1"
+      type="button"
+    >
+      <span>
+        Tab 1
+      </span>
+    </button>
+    <button
+      aria-controls="radix-_r_20_-content-tab2"
+      aria-selected="false"
+      class="text-static-base focus-visible:wds-focus-visible outline-dynamic-primary-default box-border flex cursor-pointer items-center justify-center gap-5 transition-colors disabled:text-static-subtle disabled:pointer-events-none disabled:cursor-not-allowed rounded-control-full border-dynamic-secondary-default border-1 hover:border-dynamic-secondary-hover aria-[selected=true]:not-focus-visible:bg-dynamic-primary-alpha-strong-default aria-[selected=true]:text-dynamic-primary-default aria-[selected=true]:border-transparent focus-visible:border-transparent typography-label-strong-sm px-5 py-3"
+      data-orientation="horizontal"
+      data-radix-collection-item=""
+      data-state="inactive"
+      id="radix-_r_20_-trigger-tab2"
+      role="tab"
+      tabindex="-1"
+      type="button"
+    >
+      <span>
+        Tab 2
+      </span>
+    </button>
+  </div>
+</div>
+`;
+
+exports[`Tabs Snapshots > matches snapshot for regular type > Tabs with regular type and lg size 1`] = `
+<div
+  class="text-static-base flex flex-col"
+  data-orientation="horizontal"
+  dir="ltr"
+>
+  <div
+    aria-orientation="horizontal"
+    class="flex w-fit gap-12"
+    data-orientation="horizontal"
+    role="tablist"
+    style="outline: none;"
+    tabindex="0"
+  >
+    <button
+      aria-controls="radix-_r_1n_-content-tab1"
+      aria-selected="true"
+      class="text-static-base focus-visible:wds-focus-visible outline-dynamic-primary-default box-border flex cursor-pointer items-center justify-center gap-5 transition-colors disabled:text-static-subtle disabled:pointer-events-none disabled:cursor-not-allowed -mb-[1px] border-b-2 border-b-transparent hover:border-dynamic-secondary-hover aria-[selected=true]:border-dynamic-secondary-strong-default typography-label-strong-md py-7"
+      data-orientation="horizontal"
+      data-radix-collection-item=""
+      data-state="active"
+      id="radix-_r_1n_-trigger-tab1"
+      role="tab"
+      tabindex="-1"
+      type="button"
+    >
+      <span>
+        Tab 1
+      </span>
+    </button>
+    <button
+      aria-controls="radix-_r_1n_-content-tab2"
+      aria-selected="false"
+      class="text-static-base focus-visible:wds-focus-visible outline-dynamic-primary-default box-border flex cursor-pointer items-center justify-center gap-5 transition-colors disabled:text-static-subtle disabled:pointer-events-none disabled:cursor-not-allowed -mb-[1px] border-b-2 border-b-transparent hover:border-dynamic-secondary-hover aria-[selected=true]:border-dynamic-secondary-strong-default typography-label-strong-md py-7"
+      data-orientation="horizontal"
+      data-radix-collection-item=""
+      data-state="inactive"
+      id="radix-_r_1n_-trigger-tab2"
+      role="tab"
+      tabindex="-1"
+      type="button"
+    >
+      <span>
+        Tab 2
+      </span>
+    </button>
+  </div>
+</div>
+`;
+
+exports[`Tabs Snapshots > matches snapshot for regular type > Tabs with regular type and sm size 1`] = `
+<div
+  class="text-static-base flex flex-col"
+  data-orientation="horizontal"
+  dir="ltr"
+>
+  <div
+    aria-orientation="horizontal"
+    class="flex w-fit gap-12"
+    data-orientation="horizontal"
+    role="tablist"
+    style="outline: none;"
+    tabindex="0"
+  >
+    <button
+      aria-controls="radix-_r_1k_-content-tab1"
+      aria-selected="true"
+      class="text-static-base focus-visible:wds-focus-visible outline-dynamic-primary-default box-border flex cursor-pointer items-center justify-center gap-5 transition-colors disabled:text-static-subtle disabled:pointer-events-none disabled:cursor-not-allowed -mb-[1px] border-b-2 border-b-transparent hover:border-dynamic-secondary-hover aria-[selected=true]:border-dynamic-secondary-strong-default typography-label-strong-sm py-5"
+      data-orientation="horizontal"
+      data-radix-collection-item=""
+      data-state="active"
+      id="radix-_r_1k_-trigger-tab1"
+      role="tab"
+      tabindex="-1"
+      type="button"
+    >
+      <span>
+        Tab 1
+      </span>
+    </button>
+    <button
+      aria-controls="radix-_r_1k_-content-tab2"
+      aria-selected="false"
+      class="text-static-base focus-visible:wds-focus-visible outline-dynamic-primary-default box-border flex cursor-pointer items-center justify-center gap-5 transition-colors disabled:text-static-subtle disabled:pointer-events-none disabled:cursor-not-allowed -mb-[1px] border-b-2 border-b-transparent hover:border-dynamic-secondary-hover aria-[selected=true]:border-dynamic-secondary-strong-default typography-label-strong-sm py-5"
+      data-orientation="horizontal"
+      data-radix-collection-item=""
+      data-state="inactive"
+      id="radix-_r_1k_-trigger-tab2"
+      role="tab"
+      tabindex="-1"
+      type="button"
+    >
+      <span>
+        Tab 2
+      </span>
+    </button>
+  </div>
+</div>
+`;
+
+exports[`Tabs Snapshots > matches snapshot for tabs with custom children 1`] = `
+<div
+  class="text-static-base flex flex-col"
+  data-orientation="horizontal"
+  dir="ltr"
+>
+  <div
+    aria-orientation="horizontal"
+    class="flex w-fit gap-12"
+    data-orientation="horizontal"
+    role="tablist"
+    style="outline: none;"
+    tabindex="0"
+  >
+    <button
+      aria-controls="radix-_r_2k_-content-tab1"
+      aria-selected="true"
+      class="text-static-base focus-visible:wds-focus-visible outline-dynamic-primary-default box-border flex cursor-pointer items-center justify-center gap-5 transition-colors disabled:text-static-subtle disabled:pointer-events-none disabled:cursor-not-allowed -mb-[1px] border-b-2 border-b-transparent hover:border-dynamic-secondary-hover aria-[selected=true]:border-dynamic-secondary-strong-default typography-label-strong-sm py-5"
+      data-orientation="horizontal"
+      data-radix-collection-item=""
+      data-state="active"
+      id="radix-_r_2k_-trigger-tab1"
+      role="tab"
+      tabindex="-1"
+      type="button"
+    >
+      <div
+        class="custom-tab-content"
+      >
+        <span>
+          Custom
+        </span>
+        <span>
+          Tab
+        </span>
+      </div>
+    </button>
+  </div>
+</div>
+`;
+
+exports[`Tabs Snapshots > matches snapshot for tabs with divider 1`] = `
+<div
+  class="text-static-base flex flex-col"
+  data-orientation="horizontal"
+  dir="ltr"
+>
+  <div
+    aria-orientation="horizontal"
+    class="flex w-fit gap-12 border-dynamic-subtle border-b"
+    data-orientation="horizontal"
+    role="tablist"
+    style="outline: none;"
+    tabindex="0"
+  >
+    <button
+      aria-controls="radix-_r_26_-content-tab1"
+      aria-selected="true"
+      class="text-static-base focus-visible:wds-focus-visible outline-dynamic-primary-default box-border flex cursor-pointer items-center justify-center gap-5 transition-colors disabled:text-static-subtle disabled:pointer-events-none disabled:cursor-not-allowed -mb-[1px] border-b-2 border-b-transparent hover:border-dynamic-secondary-hover aria-[selected=true]:border-dynamic-secondary-strong-default typography-label-strong-sm py-5"
+      data-orientation="horizontal"
+      data-radix-collection-item=""
+      data-state="active"
+      id="radix-_r_26_-trigger-tab1"
+      role="tab"
+      tabindex="-1"
+      type="button"
+    >
+      <span>
+        Tab 1
+      </span>
+    </button>
+    <button
+      aria-controls="radix-_r_26_-content-tab2"
+      aria-selected="false"
+      class="text-static-base focus-visible:wds-focus-visible outline-dynamic-primary-default box-border flex cursor-pointer items-center justify-center gap-5 transition-colors disabled:text-static-subtle disabled:pointer-events-none disabled:cursor-not-allowed -mb-[1px] border-b-2 border-b-transparent hover:border-dynamic-secondary-hover aria-[selected=true]:border-dynamic-secondary-strong-default typography-label-strong-sm py-5"
+      data-orientation="horizontal"
+      data-radix-collection-item=""
+      data-state="inactive"
+      id="radix-_r_26_-trigger-tab2"
+      role="tab"
+      tabindex="-1"
+      type="button"
+    >
+      <span>
+        Tab 2
+      </span>
+    </button>
+  </div>
+</div>
+`;
+
+exports[`Tabs Snapshots > matches snapshot for tabs with icon and count 1`] = `
+<div
+  class="text-static-base flex flex-col"
+  data-orientation="horizontal"
+  dir="ltr"
+>
+  <div
+    aria-orientation="horizontal"
+    class="flex w-fit gap-12"
+    data-orientation="horizontal"
+    role="tablist"
+    style="outline: none;"
+    tabindex="0"
+  >
+    <button
+      aria-controls="radix-_r_2c_-content-tab1"
+      aria-selected="true"
+      class="text-static-base focus-visible:wds-focus-visible outline-dynamic-primary-default box-border flex cursor-pointer items-center justify-center gap-5 transition-colors disabled:text-static-subtle disabled:pointer-events-none disabled:cursor-not-allowed -mb-[1px] border-b-2 border-b-transparent hover:border-dynamic-secondary-hover aria-[selected=true]:border-dynamic-secondary-strong-default typography-label-strong-sm py-5"
+      data-orientation="horizontal"
+      data-radix-collection-item=""
+      data-state="active"
+      id="radix-_r_2c_-trigger-tab1"
+      role="tab"
+      tabindex="-1"
+      type="button"
+    >
+      <svg
+        class="size-9 text-static-base"
+        data-testid="mock-icon"
+      >
+        <circle
+          cx="12"
+          cy="12"
+          r="10"
+        />
+      </svg>
+      <span>
+        Tab with Icon and Count
+      </span>
+      <div
+        class="inline-flex shrink-0 items-center justify-center outline-offset-2 outline-black focus-visible:outline-2 typography-caption-strong-md h-11 min-w-11 gap-2 p-1 px-4 rounded-control-md bg-semantic-neutral text-semantic-on-subtle-neutral ml-2"
+      >
+        42
+      </div>
+    </button>
+  </div>
+</div>
+`;
+
+exports[`Tabs Snapshots > matches snapshot for tabs without divider 1`] = `
+<div
+  class="text-static-base flex flex-col"
+  data-orientation="horizontal"
+  dir="ltr"
+>
+  <div
+    aria-orientation="horizontal"
+    class="flex w-fit gap-12"
+    data-orientation="horizontal"
+    role="tablist"
+    style="outline: none;"
+    tabindex="0"
+  >
+    <button
+      aria-controls="radix-_r_29_-content-tab1"
+      aria-selected="true"
+      class="text-static-base focus-visible:wds-focus-visible outline-dynamic-primary-default box-border flex cursor-pointer items-center justify-center gap-5 transition-colors disabled:text-static-subtle disabled:pointer-events-none disabled:cursor-not-allowed -mb-[1px] border-b-2 border-b-transparent hover:border-dynamic-secondary-hover aria-[selected=true]:border-dynamic-secondary-strong-default typography-label-strong-sm py-5"
+      data-orientation="horizontal"
+      data-radix-collection-item=""
+      data-state="active"
+      id="radix-_r_29_-trigger-tab1"
+      role="tab"
+      tabindex="-1"
+      type="button"
+    >
+      <span>
+        Tab 1
+      </span>
+    </button>
+    <button
+      aria-controls="radix-_r_29_-content-tab2"
+      aria-selected="false"
+      class="text-static-base focus-visible:wds-focus-visible outline-dynamic-primary-default box-border flex cursor-pointer items-center justify-center gap-5 transition-colors disabled:text-static-subtle disabled:pointer-events-none disabled:cursor-not-allowed -mb-[1px] border-b-2 border-b-transparent hover:border-dynamic-secondary-hover aria-[selected=true]:border-dynamic-secondary-strong-default typography-label-strong-sm py-5"
+      data-orientation="horizontal"
+      data-radix-collection-item=""
+      data-state="inactive"
+      id="radix-_r_29_-trigger-tab2"
+      role="tab"
+      tabindex="-1"
+      type="button"
+    >
+      <span>
+        Tab 2
+      </span>
+    </button>
+  </div>
+</div>
+`;

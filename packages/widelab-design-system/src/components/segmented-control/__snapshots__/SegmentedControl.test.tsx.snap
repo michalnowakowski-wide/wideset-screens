@@ -1,0 +1,844 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`SegmentedControl Snapshots > Disabled state > matches snapshot for disabled control 1`] = `
+<div
+  class="rounded-control-large bg-static-alpha-base p-2 inline-flex h-forms-md"
+  dir="ltr"
+  role="group"
+  style="outline: none;"
+  tabindex="-1"
+>
+  <button
+    aria-checked="true"
+    class="typography-label-strong-sm bg-dynamic-secondary-opacity-empty-default text-dynamic-secondary-default flex cursor-pointer items-center justify-center rounded-lg p-2 focus-visible:wds-focus-visible outline-dynamic-primary-default hover:bg-dynamic-background-secondary-opacity-empty-hover active:bg-dynamic-secondary-opacity-empty-pressed disabled:text-dynamic-secondary-disabled data-[state=on]:bg-static-highlight-base focus-visible:outline-offset-0 disabled:pointer-events-none data-[state=on]:shadow-md typography-label-strong-sm rounded-control-md min-w-15 px-9 py-4"
+    data-disabled=""
+    data-radix-collection-item=""
+    data-state="on"
+    disabled=""
+    role="radio"
+    tabindex="-1"
+    type="button"
+  >
+    Item 1
+  </button>
+  <button
+    aria-checked="false"
+    class="typography-label-strong-sm bg-dynamic-secondary-opacity-empty-default text-dynamic-secondary-default flex cursor-pointer items-center justify-center rounded-lg p-2 focus-visible:wds-focus-visible outline-dynamic-primary-default hover:bg-dynamic-background-secondary-opacity-empty-hover active:bg-dynamic-secondary-opacity-empty-pressed disabled:text-dynamic-secondary-disabled data-[state=on]:bg-static-highlight-base focus-visible:outline-offset-0 disabled:pointer-events-none data-[state=on]:shadow-md typography-label-strong-sm rounded-control-md min-w-15 px-9 py-4"
+    data-disabled=""
+    data-radix-collection-item=""
+    data-state="off"
+    disabled=""
+    role="radio"
+    tabindex="-1"
+    type="button"
+  >
+    Item 2
+  </button>
+</div>
+`;
+
+exports[`SegmentedControl Snapshots > Disabled state > matches snapshot for disabled item 1`] = `
+<div
+  class="rounded-control-large bg-static-alpha-base p-2 inline-flex h-forms-md"
+  dir="ltr"
+  role="group"
+  style="outline: none;"
+  tabindex="0"
+>
+  <button
+    aria-checked="true"
+    class="typography-label-strong-sm bg-dynamic-secondary-opacity-empty-default text-dynamic-secondary-default flex cursor-pointer items-center justify-center rounded-lg p-2 focus-visible:wds-focus-visible outline-dynamic-primary-default hover:bg-dynamic-background-secondary-opacity-empty-hover active:bg-dynamic-secondary-opacity-empty-pressed disabled:text-dynamic-secondary-disabled data-[state=on]:bg-static-highlight-base focus-visible:outline-offset-0 disabled:pointer-events-none data-[state=on]:shadow-md typography-label-strong-sm rounded-control-md min-w-15 px-9 py-4"
+    data-radix-collection-item=""
+    data-state="on"
+    role="radio"
+    tabindex="-1"
+    type="button"
+  >
+    Item 1
+  </button>
+  <button
+    aria-checked="false"
+    class="typography-label-strong-sm bg-dynamic-secondary-opacity-empty-default text-dynamic-secondary-default flex cursor-pointer items-center justify-center rounded-lg p-2 focus-visible:wds-focus-visible outline-dynamic-primary-default hover:bg-dynamic-background-secondary-opacity-empty-hover active:bg-dynamic-secondary-opacity-empty-pressed disabled:text-dynamic-secondary-disabled data-[state=on]:bg-static-highlight-base focus-visible:outline-offset-0 disabled:pointer-events-none data-[state=on]:shadow-md typography-label-strong-sm rounded-control-md min-w-15 px-9 py-4"
+    data-disabled=""
+    data-radix-collection-item=""
+    data-state="off"
+    disabled=""
+    role="radio"
+    tabindex="-1"
+    type="button"
+  >
+    Item 2
+  </button>
+</div>
+`;
+
+exports[`SegmentedControl Snapshots > Layout variants > matches snapshot for variant fullWidth 1`] = `
+<div
+  class="rounded-control-large bg-static-alpha-base p-2 flex w-full h-forms-md"
+  dir="ltr"
+  role="group"
+  style="outline: none;"
+  tabindex="0"
+>
+  <button
+    aria-checked="true"
+    class="typography-label-strong-sm bg-dynamic-secondary-opacity-empty-default text-dynamic-secondary-default flex cursor-pointer items-center justify-center rounded-lg p-2 focus-visible:wds-focus-visible outline-dynamic-primary-default hover:bg-dynamic-background-secondary-opacity-empty-hover active:bg-dynamic-secondary-opacity-empty-pressed disabled:text-dynamic-secondary-disabled data-[state=on]:bg-static-highlight-base focus-visible:outline-offset-0 disabled:pointer-events-none data-[state=on]:shadow-md typography-label-strong-sm rounded-control-md min-w-15 px-9 py-4 flex-1"
+    data-radix-collection-item=""
+    data-state="on"
+    role="radio"
+    tabindex="-1"
+    type="button"
+  >
+    Item 1
+  </button>
+  <button
+    aria-checked="false"
+    class="typography-label-strong-sm bg-dynamic-secondary-opacity-empty-default text-dynamic-secondary-default flex cursor-pointer items-center justify-center rounded-lg p-2 focus-visible:wds-focus-visible outline-dynamic-primary-default hover:bg-dynamic-background-secondary-opacity-empty-hover active:bg-dynamic-secondary-opacity-empty-pressed disabled:text-dynamic-secondary-disabled data-[state=on]:bg-static-highlight-base focus-visible:outline-offset-0 disabled:pointer-events-none data-[state=on]:shadow-md typography-label-strong-sm rounded-control-md min-w-15 px-9 py-4 flex-1"
+    data-radix-collection-item=""
+    data-state="off"
+    role="radio"
+    tabindex="-1"
+    type="button"
+  >
+    Item 2
+  </button>
+</div>
+`;
+
+exports[`SegmentedControl Snapshots > Layout variants > matches snapshot for variant regular 1`] = `
+<div
+  class="rounded-control-large bg-static-alpha-base p-2 inline-flex h-forms-md"
+  dir="ltr"
+  role="group"
+  style="outline: none;"
+  tabindex="0"
+>
+  <button
+    aria-checked="true"
+    class="typography-label-strong-sm bg-dynamic-secondary-opacity-empty-default text-dynamic-secondary-default flex cursor-pointer items-center justify-center rounded-lg p-2 focus-visible:wds-focus-visible outline-dynamic-primary-default hover:bg-dynamic-background-secondary-opacity-empty-hover active:bg-dynamic-secondary-opacity-empty-pressed disabled:text-dynamic-secondary-disabled data-[state=on]:bg-static-highlight-base focus-visible:outline-offset-0 disabled:pointer-events-none data-[state=on]:shadow-md typography-label-strong-sm rounded-control-md min-w-15 px-9 py-4"
+    data-radix-collection-item=""
+    data-state="on"
+    role="radio"
+    tabindex="-1"
+    type="button"
+  >
+    Item 1
+  </button>
+  <button
+    aria-checked="false"
+    class="typography-label-strong-sm bg-dynamic-secondary-opacity-empty-default text-dynamic-secondary-default flex cursor-pointer items-center justify-center rounded-lg p-2 focus-visible:wds-focus-visible outline-dynamic-primary-default hover:bg-dynamic-background-secondary-opacity-empty-hover active:bg-dynamic-secondary-opacity-empty-pressed disabled:text-dynamic-secondary-disabled data-[state=on]:bg-static-highlight-base focus-visible:outline-offset-0 disabled:pointer-events-none data-[state=on]:shadow-md typography-label-strong-sm rounded-control-md min-w-15 px-9 py-4"
+    data-radix-collection-item=""
+    data-state="off"
+    role="radio"
+    tabindex="-1"
+    type="button"
+  >
+    Item 2
+  </button>
+</div>
+`;
+
+exports[`SegmentedControl Snapshots > Size and variant combinations > matches snapshot for size lg and variant fullWidth 1`] = `
+<div
+  class="rounded-control-large bg-static-alpha-base p-2 flex w-full h-forms-lg"
+  dir="ltr"
+  role="group"
+  style="outline: none;"
+  tabindex="0"
+>
+  <button
+    aria-checked="true"
+    class="typography-label-strong-sm bg-dynamic-secondary-opacity-empty-default text-dynamic-secondary-default flex cursor-pointer items-center justify-center rounded-lg p-2 focus-visible:wds-focus-visible outline-dynamic-primary-default hover:bg-dynamic-background-secondary-opacity-empty-hover active:bg-dynamic-secondary-opacity-empty-pressed disabled:text-dynamic-secondary-disabled data-[state=on]:bg-static-highlight-base focus-visible:outline-offset-0 disabled:pointer-events-none data-[state=on]:shadow-md typography-label-strong-md rounded-control-lg min-w-17 px-11 py-6 flex-1"
+    data-radix-collection-item=""
+    data-state="on"
+    role="radio"
+    tabindex="-1"
+    type="button"
+  >
+    Item 1
+  </button>
+  <button
+    aria-checked="false"
+    class="typography-label-strong-sm bg-dynamic-secondary-opacity-empty-default text-dynamic-secondary-default flex cursor-pointer items-center justify-center rounded-lg p-2 focus-visible:wds-focus-visible outline-dynamic-primary-default hover:bg-dynamic-background-secondary-opacity-empty-hover active:bg-dynamic-secondary-opacity-empty-pressed disabled:text-dynamic-secondary-disabled data-[state=on]:bg-static-highlight-base focus-visible:outline-offset-0 disabled:pointer-events-none data-[state=on]:shadow-md typography-label-strong-md rounded-control-lg min-w-17 px-11 py-6 flex-1"
+    data-radix-collection-item=""
+    data-state="off"
+    role="radio"
+    tabindex="-1"
+    type="button"
+  >
+    Item 2
+  </button>
+  <button
+    aria-checked="false"
+    class="typography-label-strong-sm bg-dynamic-secondary-opacity-empty-default text-dynamic-secondary-default flex cursor-pointer items-center justify-center rounded-lg p-2 focus-visible:wds-focus-visible outline-dynamic-primary-default hover:bg-dynamic-background-secondary-opacity-empty-hover active:bg-dynamic-secondary-opacity-empty-pressed disabled:text-dynamic-secondary-disabled data-[state=on]:bg-static-highlight-base focus-visible:outline-offset-0 disabled:pointer-events-none data-[state=on]:shadow-md typography-label-strong-md rounded-control-lg min-w-17 px-11 py-6 flex-1"
+    data-radix-collection-item=""
+    data-state="off"
+    role="radio"
+    tabindex="-1"
+    type="button"
+  >
+    Item 3
+  </button>
+</div>
+`;
+
+exports[`SegmentedControl Snapshots > Size and variant combinations > matches snapshot for size lg and variant regular 1`] = `
+<div
+  class="rounded-control-large bg-static-alpha-base p-2 inline-flex h-forms-lg"
+  dir="ltr"
+  role="group"
+  style="outline: none;"
+  tabindex="0"
+>
+  <button
+    aria-checked="true"
+    class="typography-label-strong-sm bg-dynamic-secondary-opacity-empty-default text-dynamic-secondary-default flex cursor-pointer items-center justify-center rounded-lg p-2 focus-visible:wds-focus-visible outline-dynamic-primary-default hover:bg-dynamic-background-secondary-opacity-empty-hover active:bg-dynamic-secondary-opacity-empty-pressed disabled:text-dynamic-secondary-disabled data-[state=on]:bg-static-highlight-base focus-visible:outline-offset-0 disabled:pointer-events-none data-[state=on]:shadow-md typography-label-strong-md rounded-control-lg min-w-17 px-11 py-6"
+    data-radix-collection-item=""
+    data-state="on"
+    role="radio"
+    tabindex="-1"
+    type="button"
+  >
+    Item 1
+  </button>
+  <button
+    aria-checked="false"
+    class="typography-label-strong-sm bg-dynamic-secondary-opacity-empty-default text-dynamic-secondary-default flex cursor-pointer items-center justify-center rounded-lg p-2 focus-visible:wds-focus-visible outline-dynamic-primary-default hover:bg-dynamic-background-secondary-opacity-empty-hover active:bg-dynamic-secondary-opacity-empty-pressed disabled:text-dynamic-secondary-disabled data-[state=on]:bg-static-highlight-base focus-visible:outline-offset-0 disabled:pointer-events-none data-[state=on]:shadow-md typography-label-strong-md rounded-control-lg min-w-17 px-11 py-6"
+    data-radix-collection-item=""
+    data-state="off"
+    role="radio"
+    tabindex="-1"
+    type="button"
+  >
+    Item 2
+  </button>
+  <button
+    aria-checked="false"
+    class="typography-label-strong-sm bg-dynamic-secondary-opacity-empty-default text-dynamic-secondary-default flex cursor-pointer items-center justify-center rounded-lg p-2 focus-visible:wds-focus-visible outline-dynamic-primary-default hover:bg-dynamic-background-secondary-opacity-empty-hover active:bg-dynamic-secondary-opacity-empty-pressed disabled:text-dynamic-secondary-disabled data-[state=on]:bg-static-highlight-base focus-visible:outline-offset-0 disabled:pointer-events-none data-[state=on]:shadow-md typography-label-strong-md rounded-control-lg min-w-17 px-11 py-6"
+    data-radix-collection-item=""
+    data-state="off"
+    role="radio"
+    tabindex="-1"
+    type="button"
+  >
+    Item 3
+  </button>
+</div>
+`;
+
+exports[`SegmentedControl Snapshots > Size and variant combinations > matches snapshot for size md and variant fullWidth 1`] = `
+<div
+  class="rounded-control-large bg-static-alpha-base p-2 flex w-full h-forms-md"
+  dir="ltr"
+  role="group"
+  style="outline: none;"
+  tabindex="0"
+>
+  <button
+    aria-checked="true"
+    class="typography-label-strong-sm bg-dynamic-secondary-opacity-empty-default text-dynamic-secondary-default flex cursor-pointer items-center justify-center rounded-lg p-2 focus-visible:wds-focus-visible outline-dynamic-primary-default hover:bg-dynamic-background-secondary-opacity-empty-hover active:bg-dynamic-secondary-opacity-empty-pressed disabled:text-dynamic-secondary-disabled data-[state=on]:bg-static-highlight-base focus-visible:outline-offset-0 disabled:pointer-events-none data-[state=on]:shadow-md typography-label-strong-sm rounded-control-md min-w-15 px-9 py-4 flex-1"
+    data-radix-collection-item=""
+    data-state="on"
+    role="radio"
+    tabindex="-1"
+    type="button"
+  >
+    Item 1
+  </button>
+  <button
+    aria-checked="false"
+    class="typography-label-strong-sm bg-dynamic-secondary-opacity-empty-default text-dynamic-secondary-default flex cursor-pointer items-center justify-center rounded-lg p-2 focus-visible:wds-focus-visible outline-dynamic-primary-default hover:bg-dynamic-background-secondary-opacity-empty-hover active:bg-dynamic-secondary-opacity-empty-pressed disabled:text-dynamic-secondary-disabled data-[state=on]:bg-static-highlight-base focus-visible:outline-offset-0 disabled:pointer-events-none data-[state=on]:shadow-md typography-label-strong-sm rounded-control-md min-w-15 px-9 py-4 flex-1"
+    data-radix-collection-item=""
+    data-state="off"
+    role="radio"
+    tabindex="-1"
+    type="button"
+  >
+    Item 2
+  </button>
+  <button
+    aria-checked="false"
+    class="typography-label-strong-sm bg-dynamic-secondary-opacity-empty-default text-dynamic-secondary-default flex cursor-pointer items-center justify-center rounded-lg p-2 focus-visible:wds-focus-visible outline-dynamic-primary-default hover:bg-dynamic-background-secondary-opacity-empty-hover active:bg-dynamic-secondary-opacity-empty-pressed disabled:text-dynamic-secondary-disabled data-[state=on]:bg-static-highlight-base focus-visible:outline-offset-0 disabled:pointer-events-none data-[state=on]:shadow-md typography-label-strong-sm rounded-control-md min-w-15 px-9 py-4 flex-1"
+    data-radix-collection-item=""
+    data-state="off"
+    role="radio"
+    tabindex="-1"
+    type="button"
+  >
+    Item 3
+  </button>
+</div>
+`;
+
+exports[`SegmentedControl Snapshots > Size and variant combinations > matches snapshot for size md and variant regular 1`] = `
+<div
+  class="rounded-control-large bg-static-alpha-base p-2 inline-flex h-forms-md"
+  dir="ltr"
+  role="group"
+  style="outline: none;"
+  tabindex="0"
+>
+  <button
+    aria-checked="true"
+    class="typography-label-strong-sm bg-dynamic-secondary-opacity-empty-default text-dynamic-secondary-default flex cursor-pointer items-center justify-center rounded-lg p-2 focus-visible:wds-focus-visible outline-dynamic-primary-default hover:bg-dynamic-background-secondary-opacity-empty-hover active:bg-dynamic-secondary-opacity-empty-pressed disabled:text-dynamic-secondary-disabled data-[state=on]:bg-static-highlight-base focus-visible:outline-offset-0 disabled:pointer-events-none data-[state=on]:shadow-md typography-label-strong-sm rounded-control-md min-w-15 px-9 py-4"
+    data-radix-collection-item=""
+    data-state="on"
+    role="radio"
+    tabindex="-1"
+    type="button"
+  >
+    Item 1
+  </button>
+  <button
+    aria-checked="false"
+    class="typography-label-strong-sm bg-dynamic-secondary-opacity-empty-default text-dynamic-secondary-default flex cursor-pointer items-center justify-center rounded-lg p-2 focus-visible:wds-focus-visible outline-dynamic-primary-default hover:bg-dynamic-background-secondary-opacity-empty-hover active:bg-dynamic-secondary-opacity-empty-pressed disabled:text-dynamic-secondary-disabled data-[state=on]:bg-static-highlight-base focus-visible:outline-offset-0 disabled:pointer-events-none data-[state=on]:shadow-md typography-label-strong-sm rounded-control-md min-w-15 px-9 py-4"
+    data-radix-collection-item=""
+    data-state="off"
+    role="radio"
+    tabindex="-1"
+    type="button"
+  >
+    Item 2
+  </button>
+  <button
+    aria-checked="false"
+    class="typography-label-strong-sm bg-dynamic-secondary-opacity-empty-default text-dynamic-secondary-default flex cursor-pointer items-center justify-center rounded-lg p-2 focus-visible:wds-focus-visible outline-dynamic-primary-default hover:bg-dynamic-background-secondary-opacity-empty-hover active:bg-dynamic-secondary-opacity-empty-pressed disabled:text-dynamic-secondary-disabled data-[state=on]:bg-static-highlight-base focus-visible:outline-offset-0 disabled:pointer-events-none data-[state=on]:shadow-md typography-label-strong-sm rounded-control-md min-w-15 px-9 py-4"
+    data-radix-collection-item=""
+    data-state="off"
+    role="radio"
+    tabindex="-1"
+    type="button"
+  >
+    Item 3
+  </button>
+</div>
+`;
+
+exports[`SegmentedControl Snapshots > Size and variant combinations > matches snapshot for size sm and variant fullWidth 1`] = `
+<div
+  class="rounded-control-large bg-static-alpha-base p-2 flex w-full h-forms-sm"
+  dir="ltr"
+  role="group"
+  style="outline: none;"
+  tabindex="0"
+>
+  <button
+    aria-checked="true"
+    class="typography-label-strong-sm bg-dynamic-secondary-opacity-empty-default text-dynamic-secondary-default flex cursor-pointer items-center justify-center rounded-lg p-2 focus-visible:wds-focus-visible outline-dynamic-primary-default hover:bg-dynamic-background-secondary-opacity-empty-hover active:bg-dynamic-secondary-opacity-empty-pressed disabled:text-dynamic-secondary-disabled data-[state=on]:bg-static-highlight-base focus-visible:outline-offset-0 disabled:pointer-events-none data-[state=on]:shadow-md typography-label-strong-sm rounded-control-md min-w-13 px-7 py-3 flex-1"
+    data-radix-collection-item=""
+    data-state="on"
+    role="radio"
+    tabindex="-1"
+    type="button"
+  >
+    Item 1
+  </button>
+  <button
+    aria-checked="false"
+    class="typography-label-strong-sm bg-dynamic-secondary-opacity-empty-default text-dynamic-secondary-default flex cursor-pointer items-center justify-center rounded-lg p-2 focus-visible:wds-focus-visible outline-dynamic-primary-default hover:bg-dynamic-background-secondary-opacity-empty-hover active:bg-dynamic-secondary-opacity-empty-pressed disabled:text-dynamic-secondary-disabled data-[state=on]:bg-static-highlight-base focus-visible:outline-offset-0 disabled:pointer-events-none data-[state=on]:shadow-md typography-label-strong-sm rounded-control-md min-w-13 px-7 py-3 flex-1"
+    data-radix-collection-item=""
+    data-state="off"
+    role="radio"
+    tabindex="-1"
+    type="button"
+  >
+    Item 2
+  </button>
+  <button
+    aria-checked="false"
+    class="typography-label-strong-sm bg-dynamic-secondary-opacity-empty-default text-dynamic-secondary-default flex cursor-pointer items-center justify-center rounded-lg p-2 focus-visible:wds-focus-visible outline-dynamic-primary-default hover:bg-dynamic-background-secondary-opacity-empty-hover active:bg-dynamic-secondary-opacity-empty-pressed disabled:text-dynamic-secondary-disabled data-[state=on]:bg-static-highlight-base focus-visible:outline-offset-0 disabled:pointer-events-none data-[state=on]:shadow-md typography-label-strong-sm rounded-control-md min-w-13 px-7 py-3 flex-1"
+    data-radix-collection-item=""
+    data-state="off"
+    role="radio"
+    tabindex="-1"
+    type="button"
+  >
+    Item 3
+  </button>
+</div>
+`;
+
+exports[`SegmentedControl Snapshots > Size and variant combinations > matches snapshot for size sm and variant regular 1`] = `
+<div
+  class="rounded-control-large bg-static-alpha-base p-2 inline-flex h-forms-sm"
+  dir="ltr"
+  role="group"
+  style="outline: none;"
+  tabindex="0"
+>
+  <button
+    aria-checked="true"
+    class="typography-label-strong-sm bg-dynamic-secondary-opacity-empty-default text-dynamic-secondary-default flex cursor-pointer items-center justify-center rounded-lg p-2 focus-visible:wds-focus-visible outline-dynamic-primary-default hover:bg-dynamic-background-secondary-opacity-empty-hover active:bg-dynamic-secondary-opacity-empty-pressed disabled:text-dynamic-secondary-disabled data-[state=on]:bg-static-highlight-base focus-visible:outline-offset-0 disabled:pointer-events-none data-[state=on]:shadow-md typography-label-strong-sm rounded-control-md min-w-13 px-7 py-3"
+    data-radix-collection-item=""
+    data-state="on"
+    role="radio"
+    tabindex="-1"
+    type="button"
+  >
+    Item 1
+  </button>
+  <button
+    aria-checked="false"
+    class="typography-label-strong-sm bg-dynamic-secondary-opacity-empty-default text-dynamic-secondary-default flex cursor-pointer items-center justify-center rounded-lg p-2 focus-visible:wds-focus-visible outline-dynamic-primary-default hover:bg-dynamic-background-secondary-opacity-empty-hover active:bg-dynamic-secondary-opacity-empty-pressed disabled:text-dynamic-secondary-disabled data-[state=on]:bg-static-highlight-base focus-visible:outline-offset-0 disabled:pointer-events-none data-[state=on]:shadow-md typography-label-strong-sm rounded-control-md min-w-13 px-7 py-3"
+    data-radix-collection-item=""
+    data-state="off"
+    role="radio"
+    tabindex="-1"
+    type="button"
+  >
+    Item 2
+  </button>
+  <button
+    aria-checked="false"
+    class="typography-label-strong-sm bg-dynamic-secondary-opacity-empty-default text-dynamic-secondary-default flex cursor-pointer items-center justify-center rounded-lg p-2 focus-visible:wds-focus-visible outline-dynamic-primary-default hover:bg-dynamic-background-secondary-opacity-empty-hover active:bg-dynamic-secondary-opacity-empty-pressed disabled:text-dynamic-secondary-disabled data-[state=on]:bg-static-highlight-base focus-visible:outline-offset-0 disabled:pointer-events-none data-[state=on]:shadow-md typography-label-strong-sm rounded-control-md min-w-13 px-7 py-3"
+    data-radix-collection-item=""
+    data-state="off"
+    role="radio"
+    tabindex="-1"
+    type="button"
+  >
+    Item 3
+  </button>
+</div>
+`;
+
+exports[`SegmentedControl Snapshots > Size variants > matches snapshot for size lg 1`] = `
+<div
+  class="rounded-control-large bg-static-alpha-base p-2 inline-flex h-forms-lg"
+  dir="ltr"
+  role="group"
+  style="outline: none;"
+  tabindex="0"
+>
+  <button
+    aria-checked="true"
+    class="typography-label-strong-sm bg-dynamic-secondary-opacity-empty-default text-dynamic-secondary-default flex cursor-pointer items-center justify-center rounded-lg p-2 focus-visible:wds-focus-visible outline-dynamic-primary-default hover:bg-dynamic-background-secondary-opacity-empty-hover active:bg-dynamic-secondary-opacity-empty-pressed disabled:text-dynamic-secondary-disabled data-[state=on]:bg-static-highlight-base focus-visible:outline-offset-0 disabled:pointer-events-none data-[state=on]:shadow-md typography-label-strong-md rounded-control-lg min-w-17 px-11 py-6"
+    data-radix-collection-item=""
+    data-state="on"
+    role="radio"
+    tabindex="-1"
+    type="button"
+  >
+    Item 1
+  </button>
+  <button
+    aria-checked="false"
+    class="typography-label-strong-sm bg-dynamic-secondary-opacity-empty-default text-dynamic-secondary-default flex cursor-pointer items-center justify-center rounded-lg p-2 focus-visible:wds-focus-visible outline-dynamic-primary-default hover:bg-dynamic-background-secondary-opacity-empty-hover active:bg-dynamic-secondary-opacity-empty-pressed disabled:text-dynamic-secondary-disabled data-[state=on]:bg-static-highlight-base focus-visible:outline-offset-0 disabled:pointer-events-none data-[state=on]:shadow-md typography-label-strong-md rounded-control-lg min-w-17 px-11 py-6"
+    data-radix-collection-item=""
+    data-state="off"
+    role="radio"
+    tabindex="-1"
+    type="button"
+  >
+    Item 2
+  </button>
+</div>
+`;
+
+exports[`SegmentedControl Snapshots > Size variants > matches snapshot for size md 1`] = `
+<div
+  class="rounded-control-large bg-static-alpha-base p-2 inline-flex h-forms-md"
+  dir="ltr"
+  role="group"
+  style="outline: none;"
+  tabindex="0"
+>
+  <button
+    aria-checked="true"
+    class="typography-label-strong-sm bg-dynamic-secondary-opacity-empty-default text-dynamic-secondary-default flex cursor-pointer items-center justify-center rounded-lg p-2 focus-visible:wds-focus-visible outline-dynamic-primary-default hover:bg-dynamic-background-secondary-opacity-empty-hover active:bg-dynamic-secondary-opacity-empty-pressed disabled:text-dynamic-secondary-disabled data-[state=on]:bg-static-highlight-base focus-visible:outline-offset-0 disabled:pointer-events-none data-[state=on]:shadow-md typography-label-strong-sm rounded-control-md min-w-15 px-9 py-4"
+    data-radix-collection-item=""
+    data-state="on"
+    role="radio"
+    tabindex="-1"
+    type="button"
+  >
+    Item 1
+  </button>
+  <button
+    aria-checked="false"
+    class="typography-label-strong-sm bg-dynamic-secondary-opacity-empty-default text-dynamic-secondary-default flex cursor-pointer items-center justify-center rounded-lg p-2 focus-visible:wds-focus-visible outline-dynamic-primary-default hover:bg-dynamic-background-secondary-opacity-empty-hover active:bg-dynamic-secondary-opacity-empty-pressed disabled:text-dynamic-secondary-disabled data-[state=on]:bg-static-highlight-base focus-visible:outline-offset-0 disabled:pointer-events-none data-[state=on]:shadow-md typography-label-strong-sm rounded-control-md min-w-15 px-9 py-4"
+    data-radix-collection-item=""
+    data-state="off"
+    role="radio"
+    tabindex="-1"
+    type="button"
+  >
+    Item 2
+  </button>
+</div>
+`;
+
+exports[`SegmentedControl Snapshots > Size variants > matches snapshot for size sm 1`] = `
+<div
+  class="rounded-control-large bg-static-alpha-base p-2 inline-flex h-forms-sm"
+  dir="ltr"
+  role="group"
+  style="outline: none;"
+  tabindex="0"
+>
+  <button
+    aria-checked="true"
+    class="typography-label-strong-sm bg-dynamic-secondary-opacity-empty-default text-dynamic-secondary-default flex cursor-pointer items-center justify-center rounded-lg p-2 focus-visible:wds-focus-visible outline-dynamic-primary-default hover:bg-dynamic-background-secondary-opacity-empty-hover active:bg-dynamic-secondary-opacity-empty-pressed disabled:text-dynamic-secondary-disabled data-[state=on]:bg-static-highlight-base focus-visible:outline-offset-0 disabled:pointer-events-none data-[state=on]:shadow-md typography-label-strong-sm rounded-control-md min-w-13 px-7 py-3"
+    data-radix-collection-item=""
+    data-state="on"
+    role="radio"
+    tabindex="-1"
+    type="button"
+  >
+    Item 1
+  </button>
+  <button
+    aria-checked="false"
+    class="typography-label-strong-sm bg-dynamic-secondary-opacity-empty-default text-dynamic-secondary-default flex cursor-pointer items-center justify-center rounded-lg p-2 focus-visible:wds-focus-visible outline-dynamic-primary-default hover:bg-dynamic-background-secondary-opacity-empty-hover active:bg-dynamic-secondary-opacity-empty-pressed disabled:text-dynamic-secondary-disabled data-[state=on]:bg-static-highlight-base focus-visible:outline-offset-0 disabled:pointer-events-none data-[state=on]:shadow-md typography-label-strong-sm rounded-control-md min-w-13 px-7 py-3"
+    data-radix-collection-item=""
+    data-state="off"
+    role="radio"
+    tabindex="-1"
+    type="button"
+  >
+    Item 2
+  </button>
+</div>
+`;
+
+exports[`SegmentedControl Snapshots > With icons > matches snapshot for Icon subcomponent with size lg 1`] = `
+<div
+  class="rounded-control-large bg-static-alpha-base p-2 inline-flex h-forms-lg"
+  dir="ltr"
+  role="group"
+  style="outline: none;"
+  tabindex="0"
+>
+  <button
+    aria-checked="true"
+    class="typography-label-strong-sm bg-dynamic-secondary-opacity-empty-default text-dynamic-secondary-default flex cursor-pointer items-center justify-center rounded-lg p-2 focus-visible:wds-focus-visible outline-dynamic-primary-default hover:bg-dynamic-background-secondary-opacity-empty-hover active:bg-dynamic-secondary-opacity-empty-pressed disabled:text-dynamic-secondary-disabled data-[state=on]:bg-static-highlight-base focus-visible:outline-offset-0 disabled:pointer-events-none data-[state=on]:shadow-md typography-label-strong-md rounded-control-lg min-w-17 px-11 py-6"
+    data-radix-collection-item=""
+    data-state="on"
+    role="radio"
+    tabindex="-1"
+    type="button"
+  >
+    <svg
+      class="mx-auto shrink-0 size-11"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"
+        fill="currentColor"
+      />
+    </svg>
+  </button>
+  <button
+    aria-checked="false"
+    class="typography-label-strong-sm bg-dynamic-secondary-opacity-empty-default text-dynamic-secondary-default flex cursor-pointer items-center justify-center rounded-lg p-2 focus-visible:wds-focus-visible outline-dynamic-primary-default hover:bg-dynamic-background-secondary-opacity-empty-hover active:bg-dynamic-secondary-opacity-empty-pressed disabled:text-dynamic-secondary-disabled data-[state=on]:bg-static-highlight-base focus-visible:outline-offset-0 disabled:pointer-events-none data-[state=on]:shadow-md typography-label-strong-md rounded-control-lg min-w-17 px-11 py-6"
+    data-radix-collection-item=""
+    data-state="off"
+    role="radio"
+    tabindex="-1"
+    type="button"
+  >
+    <svg
+      class="mx-auto shrink-0 size-11"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+        fill="currentColor"
+      />
+    </svg>
+  </button>
+</div>
+`;
+
+exports[`SegmentedControl Snapshots > With icons > matches snapshot for Icon subcomponent with size md 1`] = `
+<div
+  class="rounded-control-large bg-static-alpha-base p-2 inline-flex h-forms-md"
+  dir="ltr"
+  role="group"
+  style="outline: none;"
+  tabindex="0"
+>
+  <button
+    aria-checked="true"
+    class="typography-label-strong-sm bg-dynamic-secondary-opacity-empty-default text-dynamic-secondary-default flex cursor-pointer items-center justify-center rounded-lg p-2 focus-visible:wds-focus-visible outline-dynamic-primary-default hover:bg-dynamic-background-secondary-opacity-empty-hover active:bg-dynamic-secondary-opacity-empty-pressed disabled:text-dynamic-secondary-disabled data-[state=on]:bg-static-highlight-base focus-visible:outline-offset-0 disabled:pointer-events-none data-[state=on]:shadow-md typography-label-strong-sm rounded-control-md min-w-15 px-9 py-4"
+    data-radix-collection-item=""
+    data-state="on"
+    role="radio"
+    tabindex="-1"
+    type="button"
+  >
+    <svg
+      class="mx-auto shrink-0 size-9"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"
+        fill="currentColor"
+      />
+    </svg>
+  </button>
+  <button
+    aria-checked="false"
+    class="typography-label-strong-sm bg-dynamic-secondary-opacity-empty-default text-dynamic-secondary-default flex cursor-pointer items-center justify-center rounded-lg p-2 focus-visible:wds-focus-visible outline-dynamic-primary-default hover:bg-dynamic-background-secondary-opacity-empty-hover active:bg-dynamic-secondary-opacity-empty-pressed disabled:text-dynamic-secondary-disabled data-[state=on]:bg-static-highlight-base focus-visible:outline-offset-0 disabled:pointer-events-none data-[state=on]:shadow-md typography-label-strong-sm rounded-control-md min-w-15 px-9 py-4"
+    data-radix-collection-item=""
+    data-state="off"
+    role="radio"
+    tabindex="-1"
+    type="button"
+  >
+    <svg
+      class="mx-auto shrink-0 size-9"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+        fill="currentColor"
+      />
+    </svg>
+  </button>
+</div>
+`;
+
+exports[`SegmentedControl Snapshots > With icons > matches snapshot for Icon subcomponent with size sm 1`] = `
+<div
+  class="rounded-control-large bg-static-alpha-base p-2 inline-flex h-forms-sm"
+  dir="ltr"
+  role="group"
+  style="outline: none;"
+  tabindex="0"
+>
+  <button
+    aria-checked="true"
+    class="typography-label-strong-sm bg-dynamic-secondary-opacity-empty-default text-dynamic-secondary-default flex cursor-pointer items-center justify-center rounded-lg p-2 focus-visible:wds-focus-visible outline-dynamic-primary-default hover:bg-dynamic-background-secondary-opacity-empty-hover active:bg-dynamic-secondary-opacity-empty-pressed disabled:text-dynamic-secondary-disabled data-[state=on]:bg-static-highlight-base focus-visible:outline-offset-0 disabled:pointer-events-none data-[state=on]:shadow-md typography-label-strong-sm rounded-control-md min-w-13 px-7 py-3"
+    data-radix-collection-item=""
+    data-state="on"
+    role="radio"
+    tabindex="-1"
+    type="button"
+  >
+    <svg
+      class="mx-auto shrink-0 size-9"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"
+        fill="currentColor"
+      />
+    </svg>
+  </button>
+  <button
+    aria-checked="false"
+    class="typography-label-strong-sm bg-dynamic-secondary-opacity-empty-default text-dynamic-secondary-default flex cursor-pointer items-center justify-center rounded-lg p-2 focus-visible:wds-focus-visible outline-dynamic-primary-default hover:bg-dynamic-background-secondary-opacity-empty-hover active:bg-dynamic-secondary-opacity-empty-pressed disabled:text-dynamic-secondary-disabled data-[state=on]:bg-static-highlight-base focus-visible:outline-offset-0 disabled:pointer-events-none data-[state=on]:shadow-md typography-label-strong-sm rounded-control-md min-w-13 px-7 py-3"
+    data-radix-collection-item=""
+    data-state="off"
+    role="radio"
+    tabindex="-1"
+    type="button"
+  >
+    <svg
+      class="mx-auto shrink-0 size-9"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+        fill="currentColor"
+      />
+    </svg>
+  </button>
+</div>
+`;
+
+exports[`SegmentedControl Snapshots > With icons > matches snapshot for icon items with size lg 1`] = `
+<div
+  class="rounded-control-large bg-static-alpha-base p-2 inline-flex h-forms-lg"
+  dir="ltr"
+  role="group"
+  style="outline: none;"
+  tabindex="0"
+>
+  <button
+    aria-checked="true"
+    class="typography-label-strong-sm bg-dynamic-secondary-opacity-empty-default text-dynamic-secondary-default flex cursor-pointer items-center justify-center rounded-lg p-2 focus-visible:wds-focus-visible outline-dynamic-primary-default hover:bg-dynamic-background-secondary-opacity-empty-hover active:bg-dynamic-secondary-opacity-empty-pressed disabled:text-dynamic-secondary-disabled data-[state=on]:bg-static-highlight-base focus-visible:outline-offset-0 disabled:pointer-events-none data-[state=on]:shadow-md typography-label-strong-md rounded-control-lg min-w-17 px-11 py-6"
+    data-radix-collection-item=""
+    data-state="on"
+    role="radio"
+    tabindex="-1"
+    type="button"
+  >
+    <svg
+      class="mx-auto shrink-0 size-11"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"
+        fill="currentColor"
+      />
+    </svg>
+  </button>
+  <button
+    aria-checked="false"
+    class="typography-label-strong-sm bg-dynamic-secondary-opacity-empty-default text-dynamic-secondary-default flex cursor-pointer items-center justify-center rounded-lg p-2 focus-visible:wds-focus-visible outline-dynamic-primary-default hover:bg-dynamic-background-secondary-opacity-empty-hover active:bg-dynamic-secondary-opacity-empty-pressed disabled:text-dynamic-secondary-disabled data-[state=on]:bg-static-highlight-base focus-visible:outline-offset-0 disabled:pointer-events-none data-[state=on]:shadow-md typography-label-strong-md rounded-control-lg min-w-17 px-11 py-6"
+    data-radix-collection-item=""
+    data-state="off"
+    role="radio"
+    tabindex="-1"
+    type="button"
+  >
+    <svg
+      class="mx-auto shrink-0 size-11"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+        fill="currentColor"
+      />
+    </svg>
+  </button>
+</div>
+`;
+
+exports[`SegmentedControl Snapshots > With icons > matches snapshot for icon items with size md 1`] = `
+<div
+  class="rounded-control-large bg-static-alpha-base p-2 inline-flex h-forms-md"
+  dir="ltr"
+  role="group"
+  style="outline: none;"
+  tabindex="0"
+>
+  <button
+    aria-checked="true"
+    class="typography-label-strong-sm bg-dynamic-secondary-opacity-empty-default text-dynamic-secondary-default flex cursor-pointer items-center justify-center rounded-lg p-2 focus-visible:wds-focus-visible outline-dynamic-primary-default hover:bg-dynamic-background-secondary-opacity-empty-hover active:bg-dynamic-secondary-opacity-empty-pressed disabled:text-dynamic-secondary-disabled data-[state=on]:bg-static-highlight-base focus-visible:outline-offset-0 disabled:pointer-events-none data-[state=on]:shadow-md typography-label-strong-sm rounded-control-md min-w-15 px-9 py-4"
+    data-radix-collection-item=""
+    data-state="on"
+    role="radio"
+    tabindex="-1"
+    type="button"
+  >
+    <svg
+      class="mx-auto shrink-0 size-9"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"
+        fill="currentColor"
+      />
+    </svg>
+  </button>
+  <button
+    aria-checked="false"
+    class="typography-label-strong-sm bg-dynamic-secondary-opacity-empty-default text-dynamic-secondary-default flex cursor-pointer items-center justify-center rounded-lg p-2 focus-visible:wds-focus-visible outline-dynamic-primary-default hover:bg-dynamic-background-secondary-opacity-empty-hover active:bg-dynamic-secondary-opacity-empty-pressed disabled:text-dynamic-secondary-disabled data-[state=on]:bg-static-highlight-base focus-visible:outline-offset-0 disabled:pointer-events-none data-[state=on]:shadow-md typography-label-strong-sm rounded-control-md min-w-15 px-9 py-4"
+    data-radix-collection-item=""
+    data-state="off"
+    role="radio"
+    tabindex="-1"
+    type="button"
+  >
+    <svg
+      class="mx-auto shrink-0 size-9"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+        fill="currentColor"
+      />
+    </svg>
+  </button>
+</div>
+`;
+
+exports[`SegmentedControl Snapshots > With icons > matches snapshot for icon items with size sm 1`] = `
+<div
+  class="rounded-control-large bg-static-alpha-base p-2 inline-flex h-forms-sm"
+  dir="ltr"
+  role="group"
+  style="outline: none;"
+  tabindex="0"
+>
+  <button
+    aria-checked="true"
+    class="typography-label-strong-sm bg-dynamic-secondary-opacity-empty-default text-dynamic-secondary-default flex cursor-pointer items-center justify-center rounded-lg p-2 focus-visible:wds-focus-visible outline-dynamic-primary-default hover:bg-dynamic-background-secondary-opacity-empty-hover active:bg-dynamic-secondary-opacity-empty-pressed disabled:text-dynamic-secondary-disabled data-[state=on]:bg-static-highlight-base focus-visible:outline-offset-0 disabled:pointer-events-none data-[state=on]:shadow-md typography-label-strong-sm rounded-control-md min-w-13 px-7 py-3"
+    data-radix-collection-item=""
+    data-state="on"
+    role="radio"
+    tabindex="-1"
+    type="button"
+  >
+    <svg
+      class="mx-auto shrink-0 size-9"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"
+        fill="currentColor"
+      />
+    </svg>
+  </button>
+  <button
+    aria-checked="false"
+    class="typography-label-strong-sm bg-dynamic-secondary-opacity-empty-default text-dynamic-secondary-default flex cursor-pointer items-center justify-center rounded-lg p-2 focus-visible:wds-focus-visible outline-dynamic-primary-default hover:bg-dynamic-background-secondary-opacity-empty-hover active:bg-dynamic-secondary-opacity-empty-pressed disabled:text-dynamic-secondary-disabled data-[state=on]:bg-static-highlight-base focus-visible:outline-offset-0 disabled:pointer-events-none data-[state=on]:shadow-md typography-label-strong-sm rounded-control-md min-w-13 px-7 py-3"
+    data-radix-collection-item=""
+    data-state="off"
+    role="radio"
+    tabindex="-1"
+    type="button"
+  >
+    <svg
+      class="mx-auto shrink-0 size-9"
+      fill="none"
+      height="1em"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+        fill="currentColor"
+      />
+    </svg>
+  </button>
+</div>
+`;

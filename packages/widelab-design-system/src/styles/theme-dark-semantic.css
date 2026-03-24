@@ -1,0 +1,807 @@
+@layer base {
+  .dark {
+    --background-color-dynamic-danger-default: var(--dynamic-fill-danger-default);
+    --outline-color-dynamic-danger-default: var(--dynamic-fill-danger-default);
+    --fill-dynamic-danger-default: var(--dynamic-fill-danger-default);
+    --background-color-dynamic-danger-disabled: var(--dynamic-fill-danger-disabled);
+    --outline-color-dynamic-danger-disabled: var(--dynamic-fill-danger-disabled);
+    --fill-dynamic-danger-disabled: var(--dynamic-fill-danger-disabled);
+    --background-color-dynamic-danger-hover: var(--dynamic-fill-danger-hover);
+    --outline-color-dynamic-danger-hover: var(--dynamic-fill-danger-hover);
+    --fill-dynamic-danger-hover: var(--dynamic-fill-danger-hover);
+    --background-color-dynamic-danger-pressed: var(--dynamic-fill-danger-pressed);
+    --outline-color-dynamic-danger-pressed: var(--dynamic-fill-danger-pressed);
+    --fill-dynamic-danger-pressed: var(--dynamic-fill-danger-pressed);
+    --background-color-dynamic-danger-alpha-default: var(--dynamic-fill-danger-alpha-default);
+    --outline-color-dynamic-danger-alpha-default: var(--dynamic-fill-danger-alpha-default);
+    --fill-dynamic-danger-alpha-default: var(--dynamic-fill-danger-alpha-default);
+    --background-color-dynamic-danger-alpha-hover: var(--dynamic-fill-danger-alpha-hover);
+    --outline-color-dynamic-danger-alpha-hover: var(--dynamic-fill-danger-alpha-hover);
+    --fill-dynamic-danger-alpha-hover: var(--dynamic-fill-danger-alpha-hover);
+    --background-color-dynamic-danger-alpha-pressed: var(--dynamic-fill-danger-alpha-pressed);
+    --outline-color-dynamic-danger-alpha-pressed: var(--dynamic-fill-danger-alpha-pressed);
+    --fill-dynamic-danger-alpha-pressed: var(--dynamic-fill-danger-alpha-pressed);
+    --background-color-dynamic-danger-alpha-strong-default: var(
+      --dynamic-fill-danger-alpha-strong-default
+    );
+    --outline-color-dynamic-danger-alpha-strong-default: var(
+      --dynamic-fill-danger-alpha-strong-default
+    );
+    --fill-dynamic-danger-alpha-strong-default: var(--dynamic-fill-danger-alpha-strong-default);
+    --background-color-dynamic-danger-alpha-strong-hover: var(
+      --dynamic-fill-danger-alpha-strong-hover
+    );
+    --outline-color-dynamic-danger-alpha-strong-hover: var(
+      --dynamic-fill-danger-alpha-strong-hover
+    );
+    --fill-dynamic-danger-alpha-strong-hover: var(--dynamic-fill-danger-alpha-strong-hover);
+    --background-color-dynamic-danger-alpha-strong-pressed: var(
+      --dynamic-fill-danger-alpha-strong-pressed
+    );
+    --outline-color-dynamic-danger-alpha-strong-pressed: var(
+      --dynamic-fill-danger-alpha-strong-pressed
+    );
+    --fill-dynamic-danger-alpha-strong-pressed: var(--dynamic-fill-danger-alpha-strong-pressed);
+    --background-color-dynamic-inverse-default: var(--dynamic-fill-inverse-default);
+    --outline-color-dynamic-inverse-default: var(--dynamic-fill-inverse-default);
+    --fill-dynamic-inverse-default: var(--dynamic-fill-inverse-default);
+    --background-color-dynamic-inverse-disabled: var(--dynamic-fill-inverse-disabled);
+    --outline-color-dynamic-inverse-disabled: var(--dynamic-fill-inverse-disabled);
+    --fill-dynamic-inverse-disabled: var(--dynamic-fill-inverse-disabled);
+    --background-color-dynamic-inverse-hover: var(--dynamic-fill-inverse-hover);
+    --outline-color-dynamic-inverse-hover: var(--dynamic-fill-inverse-hover);
+    --fill-dynamic-inverse-hover: var(--dynamic-fill-inverse-hover);
+    --background-color-dynamic-inverse-pressed: var(--dynamic-fill-inverse-pressed);
+    --outline-color-dynamic-inverse-pressed: var(--dynamic-fill-inverse-pressed);
+    --fill-dynamic-inverse-pressed: var(--dynamic-fill-inverse-pressed);
+    --background-color-dynamic-inverse-alpha-default: var(--dynamic-fill-inverse-alpha-default);
+    --outline-color-dynamic-inverse-alpha-default: var(--dynamic-fill-inverse-alpha-default);
+    --fill-dynamic-inverse-alpha-default: var(--dynamic-fill-inverse-alpha-default);
+    --background-color-dynamic-inverse-alpha-hover: var(--dynamic-fill-inverse-alpha-hover);
+    --outline-color-dynamic-inverse-alpha-hover: var(--dynamic-fill-inverse-alpha-hover);
+    --fill-dynamic-inverse-alpha-hover: var(--dynamic-fill-inverse-alpha-hover);
+    --background-color-dynamic-inverse-alpha-pressed: var(--dynamic-fill-inverse-alpha-pressed);
+    --outline-color-dynamic-inverse-alpha-pressed: var(--dynamic-fill-inverse-alpha-pressed);
+    --fill-dynamic-inverse-alpha-pressed: var(--dynamic-fill-inverse-alpha-pressed);
+    --background-color-dynamic-inverse-alpha-strong-default: var(
+      --dynamic-fill-inverse-alpha-strong-default
+    );
+    --outline-color-dynamic-inverse-alpha-strong-default: var(
+      --dynamic-fill-inverse-alpha-strong-default
+    );
+    --fill-dynamic-inverse-alpha-strong-default: var(--dynamic-fill-inverse-alpha-strong-default);
+    --background-color-dynamic-inverse-alpha-strong-hover: var(
+      --dynamic-fill-inverse-alpha-strong-hover
+    );
+    --outline-color-dynamic-inverse-alpha-strong-hover: var(
+      --dynamic-fill-inverse-alpha-strong-hover
+    );
+    --fill-dynamic-inverse-alpha-strong-hover: var(--dynamic-fill-inverse-alpha-strong-hover);
+    --background-color-dynamic-inverse-alpha-strong-pressed: var(
+      --dynamic-fill-inverse-alpha-strong-pressed
+    );
+    --outline-color-dynamic-inverse-alpha-strong-pressed: var(
+      --dynamic-fill-inverse-alpha-strong-pressed
+    );
+    --fill-dynamic-inverse-alpha-strong-pressed: var(--dynamic-fill-inverse-alpha-strong-pressed);
+    --background-color-dynamic-primary-default: var(--dynamic-fill-primary-default);
+    --outline-color-dynamic-primary-default: var(--dynamic-fill-primary-default);
+    --fill-dynamic-primary-default: var(--dynamic-fill-primary-default);
+    --background-color-dynamic-primary-disabled: var(--dynamic-fill-primary-disabled);
+    --outline-color-dynamic-primary-disabled: var(--dynamic-fill-primary-disabled);
+    --fill-dynamic-primary-disabled: var(--dynamic-fill-primary-disabled);
+    --background-color-dynamic-primary-hover: var(--dynamic-fill-primary-hover);
+    --outline-color-dynamic-primary-hover: var(--dynamic-fill-primary-hover);
+    --fill-dynamic-primary-hover: var(--dynamic-fill-primary-hover);
+    --background-color-dynamic-primary-pressed: var(--dynamic-fill-primary-pressed);
+    --outline-color-dynamic-primary-pressed: var(--dynamic-fill-primary-pressed);
+    --fill-dynamic-primary-pressed: var(--dynamic-fill-primary-pressed);
+    --background-color-dynamic-primary-alpha-default: var(--dynamic-fill-primary-alpha-default);
+    --outline-color-dynamic-primary-alpha-default: var(--dynamic-fill-primary-alpha-default);
+    --fill-dynamic-primary-alpha-default: var(--dynamic-fill-primary-alpha-default);
+    --background-color-dynamic-primary-alpha-hover: var(--dynamic-fill-primary-alpha-hover);
+    --outline-color-dynamic-primary-alpha-hover: var(--dynamic-fill-primary-alpha-hover);
+    --fill-dynamic-primary-alpha-hover: var(--dynamic-fill-primary-alpha-hover);
+    --background-color-dynamic-primary-alpha-pressed: var(--dynamic-fill-primary-alpha-pressed);
+    --outline-color-dynamic-primary-alpha-pressed: var(--dynamic-fill-primary-alpha-pressed);
+    --fill-dynamic-primary-alpha-pressed: var(--dynamic-fill-primary-alpha-pressed);
+    --background-color-dynamic-primary-alpha-strong-default: var(
+      --dynamic-fill-primary-alpha-strong-default
+    );
+    --outline-color-dynamic-primary-alpha-strong-default: var(
+      --dynamic-fill-primary-alpha-strong-default
+    );
+    --fill-dynamic-primary-alpha-strong-default: var(--dynamic-fill-primary-alpha-strong-default);
+    --background-color-dynamic-primary-alpha-strong-hover: var(
+      --dynamic-fill-primary-alpha-strong-hover
+    );
+    --outline-color-dynamic-primary-alpha-strong-hover: var(
+      --dynamic-fill-primary-alpha-strong-hover
+    );
+    --fill-dynamic-primary-alpha-strong-hover: var(--dynamic-fill-primary-alpha-strong-hover);
+    --background-color-dynamic-primary-alpha-strong-pressed: var(
+      --dynamic-fill-primary-alpha-strong-pressed
+    );
+    --outline-color-dynamic-primary-alpha-strong-pressed: var(
+      --dynamic-fill-primary-alpha-strong-pressed
+    );
+    --fill-dynamic-primary-alpha-strong-pressed: var(--dynamic-fill-primary-alpha-strong-pressed);
+    --background-color-dynamic-secondary-default: var(--dynamic-fill-secondary-default);
+    --outline-color-dynamic-secondary-default: var(--dynamic-fill-secondary-default);
+    --fill-dynamic-secondary-default: var(--dynamic-fill-secondary-default);
+    --background-color-dynamic-secondary-disabled: var(--dynamic-fill-secondary-disabled);
+    --outline-color-dynamic-secondary-disabled: var(--dynamic-fill-secondary-disabled);
+    --fill-dynamic-secondary-disabled: var(--dynamic-fill-secondary-disabled);
+    --background-color-dynamic-secondary-hover: var(--dynamic-fill-secondary-hover);
+    --outline-color-dynamic-secondary-hover: var(--dynamic-fill-secondary-hover);
+    --fill-dynamic-secondary-hover: var(--dynamic-fill-secondary-hover);
+    --background-color-dynamic-secondary-pressed: var(--dynamic-fill-secondary-pressed);
+    --outline-color-dynamic-secondary-pressed: var(--dynamic-fill-secondary-pressed);
+    --fill-dynamic-secondary-pressed: var(--dynamic-fill-secondary-pressed);
+    --background-color-dynamic-secondary-alpha-default: var(--dynamic-fill-secondary-alpha-default);
+    --outline-color-dynamic-secondary-alpha-default: var(--dynamic-fill-secondary-alpha-default);
+    --fill-dynamic-secondary-alpha-default: var(--dynamic-fill-secondary-alpha-default);
+    --background-color-dynamic-secondary-alpha-hover: var(--dynamic-fill-secondary-alpha-hover);
+    --outline-color-dynamic-secondary-alpha-hover: var(--dynamic-fill-secondary-alpha-hover);
+    --fill-dynamic-secondary-alpha-hover: var(--dynamic-fill-secondary-alpha-hover);
+    --background-color-dynamic-secondary-alpha-pressed: var(--dynamic-fill-secondary-alpha-pressed);
+    --outline-color-dynamic-secondary-alpha-pressed: var(--dynamic-fill-secondary-alpha-pressed);
+    --fill-dynamic-secondary-alpha-pressed: var(--dynamic-fill-secondary-alpha-pressed);
+    --background-color-dynamic-secondary-alpha-strong-default: var(
+      --dynamic-fill-secondary-alpha-strong-default
+    );
+    --outline-color-dynamic-secondary-alpha-strong-default: var(
+      --dynamic-fill-secondary-alpha-strong-default
+    );
+    --fill-dynamic-secondary-alpha-strong-default: var(
+      --dynamic-fill-secondary-alpha-strong-default
+    );
+    --background-color-dynamic-secondary-alpha-strong-hover: var(
+      --dynamic-fill-secondary-alpha-strong-hover
+    );
+    --outline-color-dynamic-secondary-alpha-strong-hover: var(
+      --dynamic-fill-secondary-alpha-strong-hover
+    );
+    --fill-dynamic-secondary-alpha-strong-hover: var(--dynamic-fill-secondary-alpha-strong-hover);
+    --background-color-dynamic-secondary-alpha-strong-pressed: var(
+      --dynamic-fill-secondary-alpha-strong-pressed
+    );
+    --outline-color-dynamic-secondary-alpha-strong-pressed: var(
+      --dynamic-fill-secondary-alpha-strong-pressed
+    );
+    --fill-dynamic-secondary-alpha-strong-pressed: var(
+      --dynamic-fill-secondary-alpha-strong-pressed
+    );
+    --background-color-dynamic-success-default: var(--dynamic-fill-success-default);
+    --outline-color-dynamic-success-default: var(--dynamic-fill-success-default);
+    --fill-dynamic-success-default: var(--dynamic-fill-success-default);
+    --background-color-dynamic-success-disabled: var(--dynamic-fill-success-disabled);
+    --outline-color-dynamic-success-disabled: var(--dynamic-fill-success-disabled);
+    --fill-dynamic-success-disabled: var(--dynamic-fill-success-disabled);
+    --background-color-dynamic-success-hover: var(--dynamic-fill-success-hover);
+    --outline-color-dynamic-success-hover: var(--dynamic-fill-success-hover);
+    --fill-dynamic-success-hover: var(--dynamic-fill-success-hover);
+    --background-color-dynamic-success-pressed: var(--dynamic-fill-success-pressed);
+    --outline-color-dynamic-success-pressed: var(--dynamic-fill-success-pressed);
+    --fill-dynamic-success-pressed: var(--dynamic-fill-success-pressed);
+    --background-color-dynamic-success-alpha-default: var(--dynamic-fill-success-alpha-default);
+    --outline-color-dynamic-success-alpha-default: var(--dynamic-fill-success-alpha-default);
+    --fill-dynamic-success-alpha-default: var(--dynamic-fill-success-alpha-default);
+    --background-color-dynamic-success-alpha-hover: var(--dynamic-fill-success-alpha-hover);
+    --outline-color-dynamic-success-alpha-hover: var(--dynamic-fill-success-alpha-hover);
+    --fill-dynamic-success-alpha-hover: var(--dynamic-fill-success-alpha-hover);
+    --background-color-dynamic-success-alpha-pressed: var(--dynamic-fill-success-alpha-pressed);
+    --outline-color-dynamic-success-alpha-pressed: var(--dynamic-fill-success-alpha-pressed);
+    --fill-dynamic-success-alpha-pressed: var(--dynamic-fill-success-alpha-pressed);
+    --background-color-dynamic-success-alpha-strong-default: var(
+      --dynamic-fill-success-alpha-strong-default
+    );
+    --outline-color-dynamic-success-alpha-strong-default: var(
+      --dynamic-fill-success-alpha-strong-default
+    );
+    --fill-dynamic-success-alpha-strong-default: var(--dynamic-fill-success-alpha-strong-default);
+    --background-color-dynamic-success-alpha-strong-hover: var(
+      --dynamic-fill-success-alpha-strong-hover
+    );
+    --outline-color-dynamic-success-alpha-strong-hover: var(
+      --dynamic-fill-success-alpha-strong-hover
+    );
+    --fill-dynamic-success-alpha-strong-hover: var(--dynamic-fill-success-alpha-strong-hover);
+    --background-color-dynamic-success-alpha-strong-pressed: var(
+      --dynamic-fill-success-alpha-strong-pressed
+    );
+    --outline-color-dynamic-success-alpha-strong-pressed: var(
+      --dynamic-fill-success-alpha-strong-pressed
+    );
+    --fill-dynamic-success-alpha-strong-pressed: var(--dynamic-fill-success-alpha-strong-pressed);
+    --background-color-dynamic-tertiary-default: var(--dynamic-fill-tertiary-default);
+    --outline-color-dynamic-tertiary-default: var(--dynamic-fill-tertiary-default);
+    --fill-dynamic-tertiary-default: var(--dynamic-fill-tertiary-default);
+    --background-color-dynamic-tertiary-disabled: var(--dynamic-fill-tertiary-disabled);
+    --outline-color-dynamic-tertiary-disabled: var(--dynamic-fill-tertiary-disabled);
+    --fill-dynamic-tertiary-disabled: var(--dynamic-fill-tertiary-disabled);
+    --background-color-dynamic-tertiary-hover: var(--dynamic-fill-tertiary-hover);
+    --outline-color-dynamic-tertiary-hover: var(--dynamic-fill-tertiary-hover);
+    --fill-dynamic-tertiary-hover: var(--dynamic-fill-tertiary-hover);
+    --background-color-dynamic-tertiary-pressed: var(--dynamic-fill-tertiary-pressed);
+    --outline-color-dynamic-tertiary-pressed: var(--dynamic-fill-tertiary-pressed);
+    --fill-dynamic-tertiary-pressed: var(--dynamic-fill-tertiary-pressed);
+    --background-color-dynamic-tertiary-alpha-default: var(--dynamic-fill-tertiary-alpha-default);
+    --outline-color-dynamic-tertiary-alpha-default: var(--dynamic-fill-tertiary-alpha-default);
+    --fill-dynamic-tertiary-alpha-default: var(--dynamic-fill-tertiary-alpha-default);
+    --background-color-dynamic-tertiary-alpha-hover: var(--dynamic-fill-tertiary-alpha-hover);
+    --outline-color-dynamic-tertiary-alpha-hover: var(--dynamic-fill-tertiary-alpha-hover);
+    --fill-dynamic-tertiary-alpha-hover: var(--dynamic-fill-tertiary-alpha-hover);
+    --background-color-dynamic-tertiary-alpha-pressed: var(--dynamic-fill-tertiary-alpha-pressed);
+    --outline-color-dynamic-tertiary-alpha-pressed: var(--dynamic-fill-tertiary-alpha-pressed);
+    --fill-dynamic-tertiary-alpha-pressed: var(--dynamic-fill-tertiary-alpha-pressed);
+    --background-color-dynamic-tertiary-alpha-strong-default: var(
+      --dynamic-fill-tertiary-alpha-strong-default
+    );
+    --outline-color-dynamic-tertiary-alpha-strong-default: var(
+      --dynamic-fill-tertiary-alpha-strong-default
+    );
+    --fill-dynamic-tertiary-alpha-strong-default: var(--dynamic-fill-tertiary-alpha-strong-default);
+    --background-color-dynamic-tertiary-alpha-strong-hover: var(
+      --dynamic-fill-tertiary-alpha-strong-hover
+    );
+    --outline-color-dynamic-tertiary-alpha-strong-hover: var(
+      --dynamic-fill-tertiary-alpha-strong-hover
+    );
+    --fill-dynamic-tertiary-alpha-strong-hover: var(--dynamic-fill-tertiary-alpha-strong-hover);
+    --background-color-dynamic-tertiary-alpha-strong-pressed: var(
+      --dynamic-fill-tertiary-alpha-strong-pressed
+    );
+    --outline-color-dynamic-tertiary-alpha-strong-pressed: var(
+      --dynamic-fill-tertiary-alpha-strong-pressed
+    );
+    --fill-dynamic-tertiary-alpha-strong-pressed: var(--dynamic-fill-tertiary-alpha-strong-pressed);
+    --border-color-dynamic-danger-default: var(--dynamic-stroke-danger-default);
+    --border-color-dynamic-danger-disabled: var(--dynamic-stroke-danger-disabled);
+    --border-color-dynamic-danger-hover: var(--dynamic-stroke-danger-hover);
+    --border-color-dynamic-danger-pressed: var(--dynamic-stroke-danger-pressed);
+    --border-color-dynamic-danger-strong-default: var(--dynamic-stroke-danger-strong-default);
+    --outline-color-dynamic-danger-strong-default: var(--dynamic-stroke-danger-strong-default);
+    --border-color-dynamic-danger-strong-disabled: var(--dynamic-stroke-danger-strong-disabled);
+    --outline-color-dynamic-danger-strong-disabled: var(--dynamic-stroke-danger-strong-disabled);
+    --border-color-dynamic-danger-strong-hover: var(--dynamic-stroke-danger-strong-hover);
+    --outline-color-dynamic-danger-strong-hover: var(--dynamic-stroke-danger-strong-hover);
+    --border-color-dynamic-danger-strong-pressed: var(--dynamic-stroke-danger-strong-pressed);
+    --outline-color-dynamic-danger-strong-pressed: var(--dynamic-stroke-danger-strong-pressed);
+    --border-color-dynamic-inverse-default: var(--dynamic-stroke-inverse-default);
+    --border-color-dynamic-inverse-disabled: var(--dynamic-stroke-inverse-disabled);
+    --border-color-dynamic-inverse-hover: var(--dynamic-stroke-inverse-hover);
+    --border-color-dynamic-inverse-pressed: var(--dynamic-stroke-inverse-pressed);
+    --border-color-dynamic-inverse-strong-default: var(--dynamic-stroke-inverse-strong-default);
+    --outline-color-dynamic-inverse-strong-default: var(--dynamic-stroke-inverse-strong-default);
+    --border-color-dynamic-inverse-strong-disabled: var(--dynamic-stroke-inverse-strong-disabled);
+    --outline-color-dynamic-inverse-strong-disabled: var(--dynamic-stroke-inverse-strong-disabled);
+    --border-color-dynamic-inverse-strong-hover: var(--dynamic-stroke-inverse-strong-hover);
+    --outline-color-dynamic-inverse-strong-hover: var(--dynamic-stroke-inverse-strong-hover);
+    --border-color-dynamic-inverse-strong-pressed: var(--dynamic-stroke-inverse-strong-pressed);
+    --outline-color-dynamic-inverse-strong-pressed: var(--dynamic-stroke-inverse-strong-pressed);
+    --border-color-dynamic-primary-default: var(--dynamic-stroke-primary-default);
+    --border-color-dynamic-primary-disabled: var(--dynamic-stroke-primary-disabled);
+    --border-color-dynamic-primary-hover: var(--dynamic-stroke-primary-hover);
+    --border-color-dynamic-primary-pressed: var(--dynamic-stroke-primary-pressed);
+    --border-color-dynamic-primary-strong-default: var(--dynamic-stroke-primary-strong-default);
+    --outline-color-dynamic-primary-strong-default: var(--dynamic-stroke-primary-strong-default);
+    --border-color-dynamic-primary-strong-disabled: var(--dynamic-stroke-primary-strong-disabled);
+    --outline-color-dynamic-primary-strong-disabled: var(--dynamic-stroke-primary-strong-disabled);
+    --border-color-dynamic-primary-strong-hover: var(--dynamic-stroke-primary-strong-hover);
+    --outline-color-dynamic-primary-strong-hover: var(--dynamic-stroke-primary-strong-hover);
+    --border-color-dynamic-primary-strong-pressed: var(--dynamic-stroke-primary-strong-pressed);
+    --outline-color-dynamic-primary-strong-pressed: var(--dynamic-stroke-primary-strong-pressed);
+    --border-color-dynamic-secondary-default: var(--dynamic-stroke-secondary-default);
+    --border-color-dynamic-secondary-disabled: var(--dynamic-stroke-secondary-disabled);
+    --border-color-dynamic-secondary-hover: var(--dynamic-stroke-secondary-hover);
+    --border-color-dynamic-secondary-pressed: var(--dynamic-stroke-secondary-pressed);
+    --border-color-dynamic-secondary-strong-default: var(--dynamic-stroke-secondary-strong-default);
+    --outline-color-dynamic-secondary-strong-default: var(
+      --dynamic-stroke-secondary-strong-default
+    );
+    --border-color-dynamic-secondary-strong-disabled: var(
+      --dynamic-stroke-secondary-strong-disabled
+    );
+    --outline-color-dynamic-secondary-strong-disabled: var(
+      --dynamic-stroke-secondary-strong-disabled
+    );
+    --border-color-dynamic-secondary-strong-hover: var(--dynamic-stroke-secondary-strong-hover);
+    --outline-color-dynamic-secondary-strong-hover: var(--dynamic-stroke-secondary-strong-hover);
+    --border-color-dynamic-secondary-strong-pressed: var(--dynamic-stroke-secondary-strong-pressed);
+    --outline-color-dynamic-secondary-strong-pressed: var(
+      --dynamic-stroke-secondary-strong-pressed
+    );
+    --border-color-dynamic-success-default: var(--dynamic-stroke-success-default);
+    --border-color-dynamic-success-disabled: var(--dynamic-stroke-success-disabled);
+    --border-color-dynamic-success-hover: var(--dynamic-stroke-success-hover);
+    --border-color-dynamic-success-pressed: var(--dynamic-stroke-success-pressed);
+    --border-color-dynamic-success-strong-default: var(--dynamic-stroke-success-strong-default);
+    --outline-color-dynamic-success-strong-default: var(--dynamic-stroke-success-strong-default);
+    --border-color-dynamic-success-strong-disabled: var(--dynamic-stroke-success-strong-disabled);
+    --outline-color-dynamic-success-strong-disabled: var(--dynamic-stroke-success-strong-disabled);
+    --border-color-dynamic-success-strong-hover: var(--dynamic-stroke-success-strong-hover);
+    --outline-color-dynamic-success-strong-hover: var(--dynamic-stroke-success-strong-hover);
+    --border-color-dynamic-success-strong-pressed: var(--dynamic-stroke-success-strong-pressed);
+    --outline-color-dynamic-success-strong-pressed: var(--dynamic-stroke-success-strong-pressed);
+    --text-color-dynamic-danger-default: var(--dynamic-text-danger-default);
+    --decoration-dynamic-danger-default: var(--dynamic-text-danger-default);
+    --stroke-dynamic-danger-default: var(--dynamic-text-danger-default);
+    --text-color-dynamic-danger-disabled: var(--dynamic-text-danger-disabled);
+    --decoration-dynamic-danger-disabled: var(--dynamic-text-danger-disabled);
+    --stroke-dynamic-danger-disabled: var(--dynamic-text-danger-disabled);
+    --text-color-dynamic-danger-hover: var(--dynamic-text-danger-hover);
+    --decoration-dynamic-danger-hover: var(--dynamic-text-danger-hover);
+    --stroke-dynamic-danger-hover: var(--dynamic-text-danger-hover);
+    --text-color-dynamic-danger-pressed: var(--dynamic-text-danger-pressed);
+    --decoration-dynamic-danger-pressed: var(--dynamic-text-danger-pressed);
+    --stroke-dynamic-danger-pressed: var(--dynamic-text-danger-pressed);
+    --text-color-dynamic-inverse-default: var(--dynamic-text-inverse-default);
+    --decoration-dynamic-inverse-default: var(--dynamic-text-inverse-default);
+    --stroke-dynamic-inverse-default: var(--dynamic-text-inverse-default);
+    --text-color-dynamic-inverse-disabled: var(--dynamic-text-inverse-disabled);
+    --decoration-dynamic-inverse-disabled: var(--dynamic-text-inverse-disabled);
+    --stroke-dynamic-inverse-disabled: var(--dynamic-text-inverse-disabled);
+    --text-color-dynamic-inverse-hover: var(--dynamic-text-inverse-hover);
+    --decoration-dynamic-inverse-hover: var(--dynamic-text-inverse-hover);
+    --stroke-dynamic-inverse-hover: var(--dynamic-text-inverse-hover);
+    --text-color-dynamic-inverse-pressed: var(--dynamic-text-inverse-pressed);
+    --decoration-dynamic-inverse-pressed: var(--dynamic-text-inverse-pressed);
+    --stroke-dynamic-inverse-pressed: var(--dynamic-text-inverse-pressed);
+    --text-color-dynamic-on-danger-default: var(--dynamic-text-on-danger-default);
+    --decoration-dynamic-on-danger-default: var(--dynamic-text-on-danger-default);
+    --fill-dynamic-on-danger-default: var(--dynamic-text-on-danger-default);
+    --stroke-dynamic-on-danger-default: var(--dynamic-text-on-danger-default);
+    --text-color-dynamic-on-danger-disabled: var(--dynamic-text-on-danger-disabled);
+    --decoration-dynamic-on-danger-disabled: var(--dynamic-text-on-danger-disabled);
+    --fill-dynamic-on-danger-disabled: var(--dynamic-text-on-danger-disabled);
+    --stroke-dynamic-on-danger-disabled: var(--dynamic-text-on-danger-disabled);
+    --text-color-dynamic-on-danger-hover: var(--dynamic-text-on-danger-hover);
+    --decoration-dynamic-on-danger-hover: var(--dynamic-text-on-danger-hover);
+    --fill-dynamic-on-danger-hover: var(--dynamic-text-on-danger-hover);
+    --stroke-dynamic-on-danger-hover: var(--dynamic-text-on-danger-hover);
+    --text-color-dynamic-on-danger-pressed: var(--dynamic-text-on-danger-pressed);
+    --decoration-dynamic-on-danger-pressed: var(--dynamic-text-on-danger-pressed);
+    --fill-dynamic-on-danger-pressed: var(--dynamic-text-on-danger-pressed);
+    --stroke-dynamic-on-danger-pressed: var(--dynamic-text-on-danger-pressed);
+    --text-color-dynamic-on-inverse-default: var(--dynamic-text-on-inverse-default);
+    --decoration-dynamic-on-inverse-default: var(--dynamic-text-on-inverse-default);
+    --fill-dynamic-on-inverse-default: var(--dynamic-text-on-inverse-default);
+    --stroke-dynamic-on-inverse-default: var(--dynamic-text-on-inverse-default);
+    --text-color-dynamic-on-inverse-disabled: var(--dynamic-text-on-inverse-disabled);
+    --decoration-dynamic-on-inverse-disabled: var(--dynamic-text-on-inverse-disabled);
+    --fill-dynamic-on-inverse-disabled: var(--dynamic-text-on-inverse-disabled);
+    --stroke-dynamic-on-inverse-disabled: var(--dynamic-text-on-inverse-disabled);
+    --text-color-dynamic-on-inverse-hover: var(--dynamic-text-on-inverse-hover);
+    --decoration-dynamic-on-inverse-hover: var(--dynamic-text-on-inverse-hover);
+    --fill-dynamic-on-inverse-hover: var(--dynamic-text-on-inverse-hover);
+    --stroke-dynamic-on-inverse-hover: var(--dynamic-text-on-inverse-hover);
+    --text-color-dynamic-on-inverse-pressed: var(--dynamic-text-on-inverse-pressed);
+    --decoration-dynamic-on-inverse-pressed: var(--dynamic-text-on-inverse-pressed);
+    --fill-dynamic-on-inverse-pressed: var(--dynamic-text-on-inverse-pressed);
+    --stroke-dynamic-on-inverse-pressed: var(--dynamic-text-on-inverse-pressed);
+    --text-color-dynamic-on-primary-default: var(--dynamic-text-on-primary-default);
+    --decoration-dynamic-on-primary-default: var(--dynamic-text-on-primary-default);
+    --fill-dynamic-on-primary-default: var(--dynamic-text-on-primary-default);
+    --stroke-dynamic-on-primary-default: var(--dynamic-text-on-primary-default);
+    --text-color-dynamic-on-primary-disabled: var(--dynamic-text-on-primary-disabled);
+    --decoration-dynamic-on-primary-disabled: var(--dynamic-text-on-primary-disabled);
+    --fill-dynamic-on-primary-disabled: var(--dynamic-text-on-primary-disabled);
+    --stroke-dynamic-on-primary-disabled: var(--dynamic-text-on-primary-disabled);
+    --text-color-dynamic-on-primary-hover: var(--dynamic-text-on-primary-hover);
+    --decoration-dynamic-on-primary-hover: var(--dynamic-text-on-primary-hover);
+    --fill-dynamic-on-primary-hover: var(--dynamic-text-on-primary-hover);
+    --stroke-dynamic-on-primary-hover: var(--dynamic-text-on-primary-hover);
+    --text-color-dynamic-on-primary-pressed: var(--dynamic-text-on-primary-pressed);
+    --decoration-dynamic-on-primary-pressed: var(--dynamic-text-on-primary-pressed);
+    --fill-dynamic-on-primary-pressed: var(--dynamic-text-on-primary-pressed);
+    --stroke-dynamic-on-primary-pressed: var(--dynamic-text-on-primary-pressed);
+    --text-color-dynamic-on-secondary-default: var(--dynamic-text-on-secondary-default);
+    --decoration-dynamic-on-secondary-default: var(--dynamic-text-on-secondary-default);
+    --fill-dynamic-on-secondary-default: var(--dynamic-text-on-secondary-default);
+    --stroke-dynamic-on-secondary-default: var(--dynamic-text-on-secondary-default);
+    --text-color-dynamic-on-secondary-disabled: var(--dynamic-text-on-secondary-disabled);
+    --decoration-dynamic-on-secondary-disabled: var(--dynamic-text-on-secondary-disabled);
+    --fill-dynamic-on-secondary-disabled: var(--dynamic-text-on-secondary-disabled);
+    --stroke-dynamic-on-secondary-disabled: var(--dynamic-text-on-secondary-disabled);
+    --text-color-dynamic-on-secondary-hover: var(--dynamic-text-on-secondary-hover);
+    --decoration-dynamic-on-secondary-hover: var(--dynamic-text-on-secondary-hover);
+    --fill-dynamic-on-secondary-hover: var(--dynamic-text-on-secondary-hover);
+    --stroke-dynamic-on-secondary-hover: var(--dynamic-text-on-secondary-hover);
+    --text-color-dynamic-on-secondary-pressed: var(--dynamic-text-on-secondary-pressed);
+    --decoration-dynamic-on-secondary-pressed: var(--dynamic-text-on-secondary-pressed);
+    --fill-dynamic-on-secondary-pressed: var(--dynamic-text-on-secondary-pressed);
+    --stroke-dynamic-on-secondary-pressed: var(--dynamic-text-on-secondary-pressed);
+    --text-color-dynamic-on-success-default: var(--dynamic-text-on-success-default);
+    --decoration-dynamic-on-success-default: var(--dynamic-text-on-success-default);
+    --fill-dynamic-on-success-default: var(--dynamic-text-on-success-default);
+    --stroke-dynamic-on-success-default: var(--dynamic-text-on-success-default);
+    --text-color-dynamic-on-success-disabled: var(--dynamic-text-on-success-disabled);
+    --decoration-dynamic-on-success-disabled: var(--dynamic-text-on-success-disabled);
+    --fill-dynamic-on-success-disabled: var(--dynamic-text-on-success-disabled);
+    --stroke-dynamic-on-success-disabled: var(--dynamic-text-on-success-disabled);
+    --text-color-dynamic-on-success-hover: var(--dynamic-text-on-success-hover);
+    --decoration-dynamic-on-success-hover: var(--dynamic-text-on-success-hover);
+    --fill-dynamic-on-success-hover: var(--dynamic-text-on-success-hover);
+    --stroke-dynamic-on-success-hover: var(--dynamic-text-on-success-hover);
+    --text-color-dynamic-on-success-pressed: var(--dynamic-text-on-success-pressed);
+    --decoration-dynamic-on-success-pressed: var(--dynamic-text-on-success-pressed);
+    --fill-dynamic-on-success-pressed: var(--dynamic-text-on-success-pressed);
+    --stroke-dynamic-on-success-pressed: var(--dynamic-text-on-success-pressed);
+    --text-color-dynamic-primary-default: var(--dynamic-text-primary-default);
+    --decoration-dynamic-primary-default: var(--dynamic-text-primary-default);
+    --stroke-dynamic-primary-default: var(--dynamic-text-primary-default);
+    --text-color-dynamic-primary-disabled: var(--dynamic-text-primary-disabled);
+    --decoration-dynamic-primary-disabled: var(--dynamic-text-primary-disabled);
+    --stroke-dynamic-primary-disabled: var(--dynamic-text-primary-disabled);
+    --text-color-dynamic-primary-hover: var(--dynamic-text-primary-hover);
+    --decoration-dynamic-primary-hover: var(--dynamic-text-primary-hover);
+    --stroke-dynamic-primary-hover: var(--dynamic-text-primary-hover);
+    --text-color-dynamic-primary-pressed: var(--dynamic-text-primary-pressed);
+    --decoration-dynamic-primary-pressed: var(--dynamic-text-primary-pressed);
+    --stroke-dynamic-primary-pressed: var(--dynamic-text-primary-pressed);
+    --text-color-dynamic-secondary-default: var(--dynamic-text-secondary-default);
+    --decoration-dynamic-secondary-default: var(--dynamic-text-secondary-default);
+    --stroke-dynamic-secondary-default: var(--dynamic-text-secondary-default);
+    --text-color-dynamic-secondary-disabled: var(--dynamic-text-secondary-disabled);
+    --decoration-dynamic-secondary-disabled: var(--dynamic-text-secondary-disabled);
+    --stroke-dynamic-secondary-disabled: var(--dynamic-text-secondary-disabled);
+    --text-color-dynamic-secondary-hover: var(--dynamic-text-secondary-hover);
+    --decoration-dynamic-secondary-hover: var(--dynamic-text-secondary-hover);
+    --stroke-dynamic-secondary-hover: var(--dynamic-text-secondary-hover);
+    --text-color-dynamic-secondary-pressed: var(--dynamic-text-secondary-pressed);
+    --decoration-dynamic-secondary-pressed: var(--dynamic-text-secondary-pressed);
+    --stroke-dynamic-secondary-pressed: var(--dynamic-text-secondary-pressed);
+    --text-color-dynamic-success-default: var(--dynamic-text-success-default);
+    --decoration-dynamic-success-default: var(--dynamic-text-success-default);
+    --stroke-dynamic-success-default: var(--dynamic-text-success-default);
+    --text-color-dynamic-success-disabled: var(--dynamic-text-success-disabled);
+    --decoration-dynamic-success-disabled: var(--dynamic-text-success-disabled);
+    --stroke-dynamic-success-disabled: var(--dynamic-text-success-disabled);
+    --text-color-dynamic-success-hover: var(--dynamic-text-success-hover);
+    --decoration-dynamic-success-hover: var(--dynamic-text-success-hover);
+    --stroke-dynamic-success-hover: var(--dynamic-text-success-hover);
+    --text-color-dynamic-success-pressed: var(--dynamic-text-success-pressed);
+    --decoration-dynamic-success-pressed: var(--dynamic-text-success-pressed);
+    --stroke-dynamic-success-pressed: var(--dynamic-text-success-pressed);
+    --background-color-non-semantic-blue-strong: var(--non-semantic-fill-blue-strong);
+    --outline-color-non-semantic-blue-strong: var(--non-semantic-fill-blue-strong);
+    --background-color-non-semantic-blue-subtle: var(--non-semantic-fill-blue-subtle);
+    --outline-color-non-semantic-blue-subtle: var(--non-semantic-fill-blue-subtle);
+    --background-color-non-semantic-brand-strong: var(--non-semantic-fill-brand-strong);
+    --outline-color-non-semantic-brand-strong: var(--non-semantic-fill-brand-strong);
+    --background-color-non-semantic-brand-subtle: var(--non-semantic-fill-brand-subtle);
+    --outline-color-non-semantic-brand-subtle: var(--non-semantic-fill-brand-subtle);
+    --background-color-non-semantic-cyan-strong: var(--non-semantic-fill-cyan-strong);
+    --outline-color-non-semantic-cyan-strong: var(--non-semantic-fill-cyan-strong);
+    --background-color-non-semantic-cyan-subtle: var(--non-semantic-fill-cyan-subtle);
+    --outline-color-non-semantic-cyan-subtle: var(--non-semantic-fill-cyan-subtle);
+    --background-color-non-semantic-green-strong: var(--non-semantic-fill-green-strong);
+    --outline-color-non-semantic-green-strong: var(--non-semantic-fill-green-strong);
+    --background-color-non-semantic-green-subtle: var(--non-semantic-fill-green-subtle);
+    --outline-color-non-semantic-green-subtle: var(--non-semantic-fill-green-subtle);
+    --background-color-non-semantic-indigo-strong: var(--non-semantic-fill-indigo-strong);
+    --outline-color-non-semantic-indigo-strong: var(--non-semantic-fill-indigo-strong);
+    --background-color-non-semantic-indigo-subtle: var(--non-semantic-fill-indigo-subtle);
+    --outline-color-non-semantic-indigo-subtle: var(--non-semantic-fill-indigo-subtle);
+    --background-color-non-semantic-lime-strong: var(--non-semantic-fill-lime-strong);
+    --outline-color-non-semantic-lime-strong: var(--non-semantic-fill-lime-strong);
+    --background-color-non-semantic-lime-subtle: var(--non-semantic-fill-lime-subtle);
+    --outline-color-non-semantic-lime-subtle: var(--non-semantic-fill-lime-subtle);
+    --background-color-non-semantic-orange-strong: var(--non-semantic-fill-orange-strong);
+    --outline-color-non-semantic-orange-strong: var(--non-semantic-fill-orange-strong);
+    --background-color-non-semantic-orange-subtle: var(--non-semantic-fill-orange-subtle);
+    --outline-color-non-semantic-orange-subtle: var(--non-semantic-fill-orange-subtle);
+    --background-color-non-semantic-pink-strong: var(--non-semantic-fill-pink-strong);
+    --outline-color-non-semantic-pink-strong: var(--non-semantic-fill-pink-strong);
+    --background-color-non-semantic-pink-subtle: var(--non-semantic-fill-pink-subtle);
+    --outline-color-non-semantic-pink-subtle: var(--non-semantic-fill-pink-subtle);
+    --background-color-non-semantic-purple-strong: var(--non-semantic-fill-purple-strong);
+    --outline-color-non-semantic-purple-strong: var(--non-semantic-fill-purple-strong);
+    --background-color-non-semantic-purple-subtle: var(--non-semantic-fill-purple-subtle);
+    --outline-color-non-semantic-purple-subtle: var(--non-semantic-fill-purple-subtle);
+    --background-color-non-semantic-red-strong: var(--non-semantic-fill-red-strong);
+    --outline-color-non-semantic-red-strong: var(--non-semantic-fill-red-strong);
+    --background-color-non-semantic-red-subtle: var(--non-semantic-fill-red-subtle);
+    --outline-color-non-semantic-red-subtle: var(--non-semantic-fill-red-subtle);
+    --background-color-non-semantic-teal-strong: var(--non-semantic-fill-teal-strong);
+    --outline-color-non-semantic-teal-strong: var(--non-semantic-fill-teal-strong);
+    --background-color-non-semantic-teal-subtle: var(--non-semantic-fill-teal-subtle);
+    --outline-color-non-semantic-teal-subtle: var(--non-semantic-fill-teal-subtle);
+    --background-color-non-semantic-violet-strong: var(--non-semantic-fill-violet-strong);
+    --outline-color-non-semantic-violet-strong: var(--non-semantic-fill-violet-strong);
+    --background-color-non-semantic-violet-subtle: var(--non-semantic-fill-violet-subtle);
+    --outline-color-non-semantic-violet-subtle: var(--non-semantic-fill-violet-subtle);
+    --background-color-non-semantic-yellow-strong: var(--non-semantic-fill-yellow-strong);
+    --outline-color-non-semantic-yellow-strong: var(--non-semantic-fill-yellow-strong);
+    --background-color-non-semantic-yellow-subtle: var(--non-semantic-fill-yellow-subtle);
+    --outline-color-non-semantic-yellow-subtle: var(--non-semantic-fill-yellow-subtle);
+    --border-color-non-semantic-blue-default: var(--non-semantic-stroke-blue-default);
+    --outline-color-non-semantic-blue-default: var(--non-semantic-stroke-blue-default);
+    --border-color-non-semantic-brand-default: var(--non-semantic-stroke-brand-default);
+    --outline-color-non-semantic-brand-default: var(--non-semantic-stroke-brand-default);
+    --border-color-non-semantic-cyan-default: var(--non-semantic-stroke-cyan-default);
+    --outline-color-non-semantic-cyan-default: var(--non-semantic-stroke-cyan-default);
+    --border-color-non-semantic-green-default: var(--non-semantic-stroke-green-default);
+    --outline-color-non-semantic-green-default: var(--non-semantic-stroke-green-default);
+    --border-color-non-semantic-indigo-default: var(--non-semantic-stroke-indigo-default);
+    --outline-color-non-semantic-indigo-default: var(--non-semantic-stroke-indigo-default);
+    --border-color-non-semantic-lime-default: var(--non-semantic-stroke-lime-default);
+    --outline-color-non-semantic-lime-default: var(--non-semantic-stroke-lime-default);
+    --border-color-non-semantic-orange-default: var(--non-semantic-stroke-orange-default);
+    --outline-color-non-semantic-orange-default: var(--non-semantic-stroke-orange-default);
+    --border-color-non-semantic-pink-default: var(--non-semantic-stroke-pink-default);
+    --outline-color-non-semantic-pink-default: var(--non-semantic-stroke-pink-default);
+    --border-color-non-semantic-purple-default: var(--non-semantic-stroke-purple-default);
+    --outline-color-non-semantic-purple-default: var(--non-semantic-stroke-purple-default);
+    --border-color-non-semantic-red-default: var(--non-semantic-stroke-red-default);
+    --outline-color-non-semantic-red-default: var(--non-semantic-stroke-red-default);
+    --border-color-non-semantic-teal-default: var(--non-semantic-stroke-teal-default);
+    --outline-color-non-semantic-teal-default: var(--non-semantic-stroke-teal-default);
+    --border-color-non-semantic-violet-default: var(--non-semantic-stroke-violet-default);
+    --outline-color-non-semantic-violet-default: var(--non-semantic-stroke-violet-default);
+    --border-color-non-semantic-yellow-default: var(--non-semantic-stroke-yellow-default);
+    --outline-color-non-semantic-yellow-default: var(--non-semantic-stroke-yellow-default);
+    --text-color-non-semantic-blue-on-strong: var(--non-semantic-text-blue-on-strong);
+    --decoration-non-semantic-blue-on-strong: var(--non-semantic-text-blue-on-strong);
+    --fill-non-semantic-blue-on-strong: var(--non-semantic-text-blue-on-strong);
+    --stroke-non-semantic-blue-on-strong: var(--non-semantic-text-blue-on-strong);
+    --text-color-non-semantic-blue-on-subtle: var(--non-semantic-text-blue-on-subtle);
+    --decoration-non-semantic-blue-on-subtle: var(--non-semantic-text-blue-on-subtle);
+    --fill-non-semantic-blue-on-subtle: var(--non-semantic-text-blue-on-subtle);
+    --stroke-non-semantic-blue-on-subtle: var(--non-semantic-text-blue-on-subtle);
+    --text-color-non-semantic-brand-on-strong: var(--non-semantic-text-brand-on-strong);
+    --decoration-non-semantic-brand-on-strong: var(--non-semantic-text-brand-on-strong);
+    --fill-non-semantic-brand-on-strong: var(--non-semantic-text-brand-on-strong);
+    --stroke-non-semantic-brand-on-strong: var(--non-semantic-text-brand-on-strong);
+    --text-color-non-semantic-brand-on-subtle: var(--non-semantic-text-brand-on-subtle);
+    --decoration-non-semantic-brand-on-subtle: var(--non-semantic-text-brand-on-subtle);
+    --fill-non-semantic-brand-on-subtle: var(--non-semantic-text-brand-on-subtle);
+    --stroke-non-semantic-brand-on-subtle: var(--non-semantic-text-brand-on-subtle);
+    --text-color-non-semantic-cyan-on-strong: var(--non-semantic-text-cyan-on-strong);
+    --decoration-non-semantic-cyan-on-strong: var(--non-semantic-text-cyan-on-strong);
+    --fill-non-semantic-cyan-on-strong: var(--non-semantic-text-cyan-on-strong);
+    --stroke-non-semantic-cyan-on-strong: var(--non-semantic-text-cyan-on-strong);
+    --text-color-non-semantic-cyan-on-subtle: var(--non-semantic-text-cyan-on-subtle);
+    --decoration-non-semantic-cyan-on-subtle: var(--non-semantic-text-cyan-on-subtle);
+    --fill-non-semantic-cyan-on-subtle: var(--non-semantic-text-cyan-on-subtle);
+    --stroke-non-semantic-cyan-on-subtle: var(--non-semantic-text-cyan-on-subtle);
+    --text-color-non-semantic-green-on-strong: var(--non-semantic-text-green-on-strong);
+    --decoration-non-semantic-green-on-strong: var(--non-semantic-text-green-on-strong);
+    --fill-non-semantic-green-on-strong: var(--non-semantic-text-green-on-strong);
+    --stroke-non-semantic-green-on-strong: var(--non-semantic-text-green-on-strong);
+    --text-color-non-semantic-green-on-subtle: var(--non-semantic-text-green-on-subtle);
+    --decoration-non-semantic-green-on-subtle: var(--non-semantic-text-green-on-subtle);
+    --fill-non-semantic-green-on-subtle: var(--non-semantic-text-green-on-subtle);
+    --stroke-non-semantic-green-on-subtle: var(--non-semantic-text-green-on-subtle);
+    --text-color-non-semantic-indigo-on-strong: var(--non-semantic-text-indigo-on-strong);
+    --decoration-non-semantic-indigo-on-strong: var(--non-semantic-text-indigo-on-strong);
+    --fill-non-semantic-indigo-on-strong: var(--non-semantic-text-indigo-on-strong);
+    --stroke-non-semantic-indigo-on-strong: var(--non-semantic-text-indigo-on-strong);
+    --text-color-non-semantic-indigo-on-subtle: var(--non-semantic-text-indigo-on-subtle);
+    --decoration-non-semantic-indigo-on-subtle: var(--non-semantic-text-indigo-on-subtle);
+    --fill-non-semantic-indigo-on-subtle: var(--non-semantic-text-indigo-on-subtle);
+    --stroke-non-semantic-indigo-on-subtle: var(--non-semantic-text-indigo-on-subtle);
+    --text-color-non-semantic-lime-on-strong: var(--non-semantic-text-lime-on-strong);
+    --decoration-non-semantic-lime-on-strong: var(--non-semantic-text-lime-on-strong);
+    --fill-non-semantic-lime-on-strong: var(--non-semantic-text-lime-on-strong);
+    --stroke-non-semantic-lime-on-strong: var(--non-semantic-text-lime-on-strong);
+    --text-color-non-semantic-lime-on-subtle: var(--non-semantic-text-lime-on-subtle);
+    --decoration-non-semantic-lime-on-subtle: var(--non-semantic-text-lime-on-subtle);
+    --fill-non-semantic-lime-on-subtle: var(--non-semantic-text-lime-on-subtle);
+    --stroke-non-semantic-lime-on-subtle: var(--non-semantic-text-lime-on-subtle);
+    --text-color-non-semantic-orange-on-strong: var(--non-semantic-text-orange-on-strong);
+    --decoration-non-semantic-orange-on-strong: var(--non-semantic-text-orange-on-strong);
+    --fill-non-semantic-orange-on-strong: var(--non-semantic-text-orange-on-strong);
+    --stroke-non-semantic-orange-on-strong: var(--non-semantic-text-orange-on-strong);
+    --text-color-non-semantic-orange-on-subtle: var(--non-semantic-text-orange-on-subtle);
+    --decoration-non-semantic-orange-on-subtle: var(--non-semantic-text-orange-on-subtle);
+    --fill-non-semantic-orange-on-subtle: var(--non-semantic-text-orange-on-subtle);
+    --stroke-non-semantic-orange-on-subtle: var(--non-semantic-text-orange-on-subtle);
+    --text-color-non-semantic-pink-on-strong: var(--non-semantic-text-pink-on-strong);
+    --decoration-non-semantic-pink-on-strong: var(--non-semantic-text-pink-on-strong);
+    --fill-non-semantic-pink-on-strong: var(--non-semantic-text-pink-on-strong);
+    --stroke-non-semantic-pink-on-strong: var(--non-semantic-text-pink-on-strong);
+    --text-color-non-semantic-pink-on-subtle: var(--non-semantic-text-pink-on-subtle);
+    --decoration-non-semantic-pink-on-subtle: var(--non-semantic-text-pink-on-subtle);
+    --fill-non-semantic-pink-on-subtle: var(--non-semantic-text-pink-on-subtle);
+    --stroke-non-semantic-pink-on-subtle: var(--non-semantic-text-pink-on-subtle);
+    --text-color-non-semantic-purple-on-strong: var(--non-semantic-text-purple-on-strong);
+    --decoration-non-semantic-purple-on-strong: var(--non-semantic-text-purple-on-strong);
+    --fill-non-semantic-purple-on-strong: var(--non-semantic-text-purple-on-strong);
+    --stroke-non-semantic-purple-on-strong: var(--non-semantic-text-purple-on-strong);
+    --text-color-non-semantic-purple-on-subtle: var(--non-semantic-text-purple-on-subtle);
+    --decoration-non-semantic-purple-on-subtle: var(--non-semantic-text-purple-on-subtle);
+    --fill-non-semantic-purple-on-subtle: var(--non-semantic-text-purple-on-subtle);
+    --stroke-non-semantic-purple-on-subtle: var(--non-semantic-text-purple-on-subtle);
+    --text-color-non-semantic-red-on-strong: var(--non-semantic-text-red-on-strong);
+    --decoration-non-semantic-red-on-strong: var(--non-semantic-text-red-on-strong);
+    --fill-non-semantic-red-on-strong: var(--non-semantic-text-red-on-strong);
+    --stroke-non-semantic-red-on-strong: var(--non-semantic-text-red-on-strong);
+    --text-color-non-semantic-red-on-subtle: var(--non-semantic-text-red-on-subtle);
+    --decoration-non-semantic-red-on-subtle: var(--non-semantic-text-red-on-subtle);
+    --fill-non-semantic-red-on-subtle: var(--non-semantic-text-red-on-subtle);
+    --stroke-non-semantic-red-on-subtle: var(--non-semantic-text-red-on-subtle);
+    --text-color-non-semantic-teal-on-strong: var(--non-semantic-text-teal-on-strong);
+    --decoration-non-semantic-teal-on-strong: var(--non-semantic-text-teal-on-strong);
+    --fill-non-semantic-teal-on-strong: var(--non-semantic-text-teal-on-strong);
+    --stroke-non-semantic-teal-on-strong: var(--non-semantic-text-teal-on-strong);
+    --text-color-non-semantic-teal-on-subtle: var(--non-semantic-text-teal-on-subtle);
+    --decoration-non-semantic-teal-on-subtle: var(--non-semantic-text-teal-on-subtle);
+    --fill-non-semantic-teal-on-subtle: var(--non-semantic-text-teal-on-subtle);
+    --stroke-non-semantic-teal-on-subtle: var(--non-semantic-text-teal-on-subtle);
+    --text-color-non-semantic-violet-on-strong: var(--non-semantic-text-violet-on-strong);
+    --decoration-non-semantic-violet-on-strong: var(--non-semantic-text-violet-on-strong);
+    --fill-non-semantic-violet-on-strong: var(--non-semantic-text-violet-on-strong);
+    --stroke-non-semantic-violet-on-strong: var(--non-semantic-text-violet-on-strong);
+    --text-color-non-semantic-violet-on-subtle: var(--non-semantic-text-violet-on-subtle);
+    --decoration-non-semantic-violet-on-subtle: var(--non-semantic-text-violet-on-subtle);
+    --fill-non-semantic-violet-on-subtle: var(--non-semantic-text-violet-on-subtle);
+    --stroke-non-semantic-violet-on-subtle: var(--non-semantic-text-violet-on-subtle);
+    --text-color-non-semantic-yellow-on-strong: var(--non-semantic-text-yellow-on-strong);
+    --decoration-non-semantic-yellow-on-strong: var(--non-semantic-text-yellow-on-strong);
+    --fill-non-semantic-yellow-on-strong: var(--non-semantic-text-yellow-on-strong);
+    --stroke-non-semantic-yellow-on-strong: var(--non-semantic-text-yellow-on-strong);
+    --text-color-non-semantic-yellow-on-subtle: var(--non-semantic-text-yellow-on-subtle);
+    --decoration-non-semantic-yellow-on-subtle: var(--non-semantic-text-yellow-on-subtle);
+    --fill-non-semantic-yellow-on-subtle: var(--non-semantic-text-yellow-on-subtle);
+    --stroke-non-semantic-yellow-on-subtle: var(--non-semantic-text-yellow-on-subtle);
+    --background-color-semantic-info: var(--semantic-fill-info);
+    --outline-color-semantic-info: var(--semantic-fill-info);
+    --background-color-semantic-negative: var(--semantic-fill-negative);
+    --outline-color-semantic-negative: var(--semantic-fill-negative);
+    --background-color-semantic-neutral: var(--semantic-fill-neutral);
+    --outline-color-semantic-neutral: var(--semantic-fill-neutral);
+    --background-color-semantic-notice: var(--semantic-fill-notice);
+    --outline-color-semantic-notice: var(--semantic-fill-notice);
+    --background-color-semantic-positive: var(--semantic-fill-positive);
+    --outline-color-semantic-positive: var(--semantic-fill-positive);
+    --background-color-semantic-inverse-info: var(--semantic-fill-inverse-info);
+    --outline-color-semantic-inverse-info: var(--semantic-fill-inverse-info);
+    --background-color-semantic-inverse-negative: var(--semantic-fill-inverse-negative);
+    --outline-color-semantic-inverse-negative: var(--semantic-fill-inverse-negative);
+    --background-color-semantic-inverse-neutral: var(--semantic-fill-inverse-neutral);
+    --outline-color-semantic-inverse-neutral: var(--semantic-fill-inverse-neutral);
+    --background-color-semantic-inverse-notice: var(--semantic-fill-inverse-notice);
+    --outline-color-semantic-inverse-notice: var(--semantic-fill-inverse-notice);
+    --background-color-semantic-inverse-positive: var(--semantic-fill-inverse-positive);
+    --outline-color-semantic-inverse-positive: var(--semantic-fill-inverse-positive);
+    --border-color-semantic-info: var(--semantic-stroke-info);
+    --border-color-semantic-negative: var(--semantic-stroke-negative);
+    --border-color-semantic-neutral: var(--semantic-stroke-neutral);
+    --border-color-semantic-notice: var(--semantic-stroke-notice);
+    --border-color-semantic-positive: var(--semantic-stroke-positive);
+    --text-color-semantic-info: var(--semantic-text-info);
+    --decoration-semantic-info: var(--semantic-text-info);
+    --fill-semantic-info: var(--semantic-text-info);
+    --stroke-semantic-info: var(--semantic-text-info);
+    --text-color-semantic-negative: var(--semantic-text-negative);
+    --decoration-semantic-negative: var(--semantic-text-negative);
+    --fill-semantic-negative: var(--semantic-text-negative);
+    --stroke-semantic-negative: var(--semantic-text-negative);
+    --text-color-semantic-neutral: var(--semantic-text-neutral);
+    --decoration-semantic-neutral: var(--semantic-text-neutral);
+    --fill-semantic-neutral: var(--semantic-text-neutral);
+    --stroke-semantic-neutral: var(--semantic-text-neutral);
+    --text-color-semantic-notice: var(--semantic-text-notice);
+    --decoration-semantic-notice: var(--semantic-text-notice);
+    --fill-semantic-notice: var(--semantic-text-notice);
+    --stroke-semantic-notice: var(--semantic-text-notice);
+    --text-color-semantic-positive: var(--semantic-text-positive);
+    --decoration-semantic-positive: var(--semantic-text-positive);
+    --fill-semantic-positive: var(--semantic-text-positive);
+    --stroke-semantic-positive: var(--semantic-text-positive);
+    --text-color-semantic-on-inverse-info: var(--semantic-text-on-inverse-info);
+    --decoration-semantic-on-inverse-info: var(--semantic-text-on-inverse-info);
+    --fill-semantic-on-inverse-info: var(--semantic-text-on-inverse-info);
+    --stroke-semantic-on-inverse-info: var(--semantic-text-on-inverse-info);
+    --text-color-semantic-on-inverse-negative: var(--semantic-text-on-inverse-negative);
+    --decoration-semantic-on-inverse-negative: var(--semantic-text-on-inverse-negative);
+    --fill-semantic-on-inverse-negative: var(--semantic-text-on-inverse-negative);
+    --stroke-semantic-on-inverse-negative: var(--semantic-text-on-inverse-negative);
+    --text-color-semantic-on-inverse-neutral: var(--semantic-text-on-inverse-neutral);
+    --decoration-semantic-on-inverse-neutral: var(--semantic-text-on-inverse-neutral);
+    --fill-semantic-on-inverse-neutral: var(--semantic-text-on-inverse-neutral);
+    --stroke-semantic-on-inverse-neutral: var(--semantic-text-on-inverse-neutral);
+    --text-color-semantic-on-inverse-notice: var(--semantic-text-on-inverse-notice);
+    --decoration-semantic-on-inverse-notice: var(--semantic-text-on-inverse-notice);
+    --fill-semantic-on-inverse-notice: var(--semantic-text-on-inverse-notice);
+    --stroke-semantic-on-inverse-notice: var(--semantic-text-on-inverse-notice);
+    --text-color-semantic-on-inverse-positive: var(--semantic-text-on-inverse-positive);
+    --decoration-semantic-on-inverse-positive: var(--semantic-text-on-inverse-positive);
+    --fill-semantic-on-inverse-positive: var(--semantic-text-on-inverse-positive);
+    --stroke-semantic-on-inverse-positive: var(--semantic-text-on-inverse-positive);
+    --text-color-semantic-on-subtle-info: var(--semantic-text-on-subtle-info);
+    --decoration-semantic-on-subtle-info: var(--semantic-text-on-subtle-info);
+    --fill-semantic-on-subtle-info: var(--semantic-text-on-subtle-info);
+    --stroke-semantic-on-subtle-info: var(--semantic-text-on-subtle-info);
+    --text-color-semantic-on-subtle-negative: var(--semantic-text-on-subtle-negative);
+    --decoration-semantic-on-subtle-negative: var(--semantic-text-on-subtle-negative);
+    --fill-semantic-on-subtle-negative: var(--semantic-text-on-subtle-negative);
+    --stroke-semantic-on-subtle-negative: var(--semantic-text-on-subtle-negative);
+    --text-color-semantic-on-subtle-neutral: var(--semantic-text-on-subtle-neutral);
+    --decoration-semantic-on-subtle-neutral: var(--semantic-text-on-subtle-neutral);
+    --fill-semantic-on-subtle-neutral: var(--semantic-text-on-subtle-neutral);
+    --stroke-semantic-on-subtle-neutral: var(--semantic-text-on-subtle-neutral);
+    --text-color-semantic-on-subtle-notice: var(--semantic-text-on-subtle-notice);
+    --decoration-semantic-on-subtle-notice: var(--semantic-text-on-subtle-notice);
+    --fill-semantic-on-subtle-notice: var(--semantic-text-on-subtle-notice);
+    --stroke-semantic-on-subtle-notice: var(--semantic-text-on-subtle-notice);
+    --text-color-semantic-on-subtle-positive: var(--semantic-text-on-subtle-positive);
+    --decoration-semantic-on-subtle-positive: var(--semantic-text-on-subtle-positive);
+    --fill-semantic-on-subtle-positive: var(--semantic-text-on-subtle-positive);
+    --stroke-semantic-on-subtle-positive: var(--semantic-text-on-subtle-positive);
+    --background-color-static-background: var(--static-fill-background);
+    --outline-color-static-background: var(--static-fill-background);
+    --background-color-static-container: var(--static-fill-container);
+    --outline-color-static-container: var(--static-fill-container);
+    --background-color-static-foreground: var(--static-fill-foreground);
+    --outline-color-static-foreground: var(--static-fill-foreground);
+    --background-color-static-overlay: var(--static-fill-overlay);
+    --outline-color-static-overlay: var(--static-fill-overlay);
+    --background-color-static-alpha-base: var(--static-fill-alpha-base);
+    --outline-color-static-alpha-base: var(--static-fill-alpha-base);
+    --background-color-static-alpha-strong: var(--static-fill-alpha-strong);
+    --outline-color-static-alpha-strong: var(--static-fill-alpha-strong);
+    --background-color-static-alpha-subtle: var(--static-fill-alpha-subtle);
+    --outline-color-static-alpha-subtle: var(--static-fill-alpha-subtle);
+    --background-color-static-highlight-base: var(--static-fill-highlight-base);
+    --outline-color-static-highlight-base: var(--static-fill-highlight-base);
+    --background-color-static-highlight-inverse: var(--static-fill-highlight-inverse);
+    --outline-color-static-highlight-inverse: var(--static-fill-highlight-inverse);
+    --background-color-static-highlight-subtle: var(--static-fill-highlight-subtle);
+    --outline-color-static-highlight-subtle: var(--static-fill-highlight-subtle);
+    --background-color-static-inverse-background: var(--static-fill-inverse-background);
+    --outline-color-static-inverse-background: var(--static-fill-inverse-background);
+    --background-color-static-inverse-container: var(--static-fill-inverse-container);
+    --outline-color-static-inverse-container: var(--static-fill-inverse-container);
+    --background-color-static-inverse-foreground: var(--static-fill-inverse-foreground);
+    --outline-color-static-inverse-foreground: var(--static-fill-inverse-foreground);
+    --background-color-static-inverse-overlay: var(--static-fill-inverse-overlay);
+    --outline-color-static-inverse-overlay: var(--static-fill-inverse-overlay);
+    --background-color-static-inverse-alpha-base: var(--static-fill-inverse-alpha-base);
+    --outline-color-static-inverse-alpha-base: var(--static-fill-inverse-alpha-base);
+    --background-color-static-inverse-alpha-strong: var(--static-fill-inverse-alpha-strong);
+    --outline-color-static-inverse-alpha-strong: var(--static-fill-inverse-alpha-strong);
+    --background-color-static-inverse-alpha-subtle: var(--static-fill-inverse-alpha-subtle);
+    --outline-color-static-inverse-alpha-subtle: var(--static-fill-inverse-alpha-subtle);
+    --shadow-static-focus: var(--static-shadow-focus);
+    --shadow-static-outline: var(--static-shadow-outline);
+    --border-color-static-base: var(--static-stroke-base);
+    --outline-color-static-base: var(--static-stroke-base);
+    --border-color-static-strong: var(--static-stroke-strong);
+    --outline-color-static-strong: var(--static-stroke-strong);
+    --border-color-static-subtle: var(--static-stroke-subtle);
+    --outline-color-static-subtle: var(--static-stroke-subtle);
+    --border-color-static-inverse-base: var(--static-stroke-inverse-base);
+    --outline-color-static-inverse-base: var(--static-stroke-inverse-base);
+    --border-color-static-inverse-strong: var(--static-stroke-inverse-strong);
+    --outline-color-static-inverse-strong: var(--static-stroke-inverse-strong);
+    --border-color-static-inverse-subtle: var(--static-stroke-inverse-subtle);
+    --outline-color-static-inverse-subtle: var(--static-stroke-inverse-subtle);
+    --text-color-static-base: var(--static-text-base);
+    --decoration-static-base: var(--static-text-base);
+    --fill-static-base: var(--static-text-base);
+    --stroke-static-base: var(--static-text-base);
+    --text-color-static-strong: var(--static-text-strong);
+    --decoration-static-strong: var(--static-text-strong);
+    --fill-static-strong: var(--static-text-strong);
+    --stroke-static-strong: var(--static-text-strong);
+    --text-color-static-subtle: var(--static-text-subtle);
+    --decoration-static-subtle: var(--static-text-subtle);
+    --fill-static-subtle: var(--static-text-subtle);
+    --stroke-static-subtle: var(--static-text-subtle);
+    --text-color-static-inverse-base: var(--static-text-inverse-base);
+    --decoration-static-inverse-base: var(--static-text-inverse-base);
+    --fill-static-inverse-base: var(--static-text-inverse-base);
+    --stroke-static-inverse-base: var(--static-text-inverse-base);
+    --text-color-static-inverse-strong: var(--static-text-inverse-strong);
+    --decoration-static-inverse-strong: var(--static-text-inverse-strong);
+    --fill-static-inverse-strong: var(--static-text-inverse-strong);
+    --stroke-static-inverse-strong: var(--static-text-inverse-strong);
+    --text-color-static-inverse-subtle: var(--static-text-inverse-subtle);
+    --decoration-static-inverse-subtle: var(--static-text-inverse-subtle);
+    --fill-static-inverse-subtle: var(--static-text-inverse-subtle);
+    --stroke-static-inverse-subtle: var(--static-text-inverse-subtle);
+  }
+}

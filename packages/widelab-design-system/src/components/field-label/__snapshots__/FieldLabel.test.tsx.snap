@@ -1,0 +1,249 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`FieldLabel > FieldLabel Snapshots > matches snapshot for basic label 1`] = `
+<div
+  class="flex flex-wrap items-start gap-3 w-fit"
+>
+  <div
+    class="flex min-w-0 flex-1 items-center gap-3"
+  >
+    <label
+      class="text-static-strong typography-label-strong-sm flex min-w-0 flex-wrap items-center gap-3"
+    >
+      <span
+        class="min-w-0 break-words"
+      >
+        Test Label
+      </span>
+    </label>
+  </div>
+</div>
+`;
+
+exports[`FieldLabel > FieldLabel Snapshots > matches snapshot for label with all features 1`] = `
+<div
+  class="flex flex-col gap-3"
+>
+  <div
+    class="flex flex-wrap items-start gap-3"
+  >
+    <div
+      class="flex min-w-0 flex-1 items-center gap-3"
+    >
+      <label
+        class="text-static-strong typography-label-strong-sm flex min-w-0 flex-wrap items-center gap-3"
+      >
+        <span
+          class="min-w-0 break-words"
+        >
+          Test Label
+        </span>
+        <span
+          class="text-semantic-negative typography-label-sm shrink-0"
+        >
+          *
+        </span>
+        <span
+          class="text-static-subtle typography-label-sm shrink-0"
+        >
+          (optional)
+        </span>
+      </label>
+      <svg
+        aria-label="tooltip"
+        class="text-static-subtle focus-visible:wds-focus-visible h-9 w-9 shrink-0 rounded-full"
+        data-state="closed"
+        fill="none"
+        height="1em"
+        tabindex="0"
+        viewBox="0 0 24 24"
+        width="1em"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m1 15h-2v-6h2zm0-8h-2V7h2z"
+          fill="currentColor"
+        />
+      </svg>
+    </div>
+    <div
+      class="flex flex-shrink-0 items-center gap-2"
+    >
+      <div
+        class="text-static-text-subtle typography-label-sm"
+      >
+        0/100
+      </div>
+    </div>
+  </div>
+  <div
+    class="text-static-subtle typography-body-md"
+  >
+    This is a description
+  </div>
+</div>
+`;
+
+exports[`FieldLabel > FieldLabel Snapshots > matches snapshot for label with aside 1`] = `
+<div
+  class="flex flex-wrap items-start gap-3"
+>
+  <div
+    class="flex min-w-0 flex-1 items-center gap-3"
+  >
+    <label
+      class="text-static-strong typography-label-strong-sm flex min-w-0 flex-wrap items-center gap-3"
+    >
+      <span
+        class="min-w-0 break-words"
+      >
+        Test Label
+      </span>
+    </label>
+  </div>
+  <div
+    class="flex flex-shrink-0 items-center gap-2"
+  >
+    <div
+      class="text-static-text-subtle typography-label-sm"
+    >
+      0/100
+    </div>
+  </div>
+</div>
+`;
+
+exports[`FieldLabel > FieldLabel Snapshots > matches snapshot for label with description 1`] = `
+<div
+  class="flex flex-col gap-3 w-fit"
+>
+  <div
+    class="flex flex-wrap items-start gap-3 w-fit"
+  >
+    <div
+      class="flex min-w-0 flex-1 items-center gap-3"
+    >
+      <label
+        class="text-static-strong typography-label-strong-sm flex min-w-0 flex-wrap items-center gap-3"
+      >
+        <span
+          class="min-w-0 break-words"
+        >
+          Test Label
+        </span>
+      </label>
+    </div>
+  </div>
+  <div
+    class="text-static-subtle typography-body-md"
+  >
+    This is a description
+  </div>
+</div>
+`;
+
+exports[`FieldLabel > FieldLabel Snapshots > matches snapshot for label with long text 1`] = `
+<div
+  class="flex flex-wrap items-start gap-3 w-fit"
+>
+  <div
+    class="flex min-w-0 flex-1 items-center gap-3"
+  >
+    <label
+      class="text-static-strong typography-label-strong-sm flex min-w-0 flex-wrap items-center gap-3"
+    >
+      <span
+        class="min-w-0 break-words"
+      >
+        This is a very long label text that should wrap properly when it exceeds the available width
+      </span>
+    </label>
+  </div>
+</div>
+`;
+
+exports[`FieldLabel > FieldLabel Snapshots > matches snapshot for label with suffix 1`] = `
+<div
+  class="flex flex-wrap items-start gap-3 w-fit"
+>
+  <div
+    class="flex min-w-0 flex-1 items-center gap-3"
+  >
+    <label
+      class="text-static-strong typography-label-strong-sm flex min-w-0 flex-wrap items-center gap-3"
+    >
+      <span
+        class="min-w-0 break-words"
+      >
+        Test Label
+      </span>
+      <span
+        class="text-static-subtle typography-label-sm shrink-0"
+      >
+        (optional)
+      </span>
+    </label>
+  </div>
+</div>
+`;
+
+exports[`FieldLabel > FieldLabel Snapshots > matches snapshot for label with tooltip 1`] = `
+<div
+  class="flex flex-wrap items-start gap-3 w-fit"
+>
+  <div
+    class="flex min-w-0 flex-1 items-center gap-3"
+  >
+    <label
+      class="text-static-strong typography-label-strong-sm flex min-w-0 flex-wrap items-center gap-3"
+    >
+      <span
+        class="min-w-0 break-words"
+      >
+        Test Label
+      </span>
+    </label>
+    <svg
+      aria-label="tooltip"
+      class="text-static-subtle focus-visible:wds-focus-visible h-9 w-9 shrink-0 rounded-full"
+      data-state="closed"
+      fill="none"
+      height="1em"
+      tabindex="0"
+      viewBox="0 0 24 24"
+      width="1em"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m1 15h-2v-6h2zm0-8h-2V7h2z"
+        fill="currentColor"
+      />
+    </svg>
+  </div>
+</div>
+`;
+
+exports[`FieldLabel > FieldLabel Snapshots > matches snapshot for required label 1`] = `
+<div
+  class="flex flex-wrap items-start gap-3 w-fit"
+>
+  <div
+    class="flex min-w-0 flex-1 items-center gap-3"
+  >
+    <label
+      class="text-static-strong typography-label-strong-sm flex min-w-0 flex-wrap items-center gap-3"
+    >
+      <span
+        class="min-w-0 break-words"
+      >
+        Test Label
+      </span>
+      <span
+        class="text-semantic-negative typography-label-sm shrink-0"
+      >
+        *
+      </span>
+    </label>
+  </div>
+</div>
+`;

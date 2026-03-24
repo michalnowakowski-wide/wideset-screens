@@ -1,0 +1,137 @@
+name: Auto Create PR
+
+on:
+  # Trigger on branch push events to auto-create PRs (NOT on PR creation/updates)
+  # This runs on every push to feature branches, but will skip if PR already exists
+  push:
+    branches-ignore:
+      - main
+      - develop
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pull-requests: write
+
+# Ensure only one run per branch at a time (prevents race conditions & duplicates)
+concurrency:
+  group: pr-autocreate-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  open-pr:
+    runs-on: ubuntu-latest
+
+    # Don’t run for Dependabot commits or Dependabot branches
+    if: ${{ github.actor != 'dependabot[bot]' && !startsWith(github.ref_name, 'dependabot/') }}
+
+    env:
+      # PAT for Code Rabbit PR author seat (needs `repo` scope)
+      GH_TOKEN: ${{ secrets.PR_AUTHOR_CODE_RABBIT_TOKEN }} # YOU NEED TO ADD THIS PAT TO THE REPO SETTINGS
+      # Current repo in owner/name format (used by gh CLI)
+      REPO: ${{ github.repository }}
+      # Current branch that triggered the workflow
+      BRANCH: ${{ github.ref_name }}
+      # Always target PRs against the dev branch
+      BASE: develop
+      # Repository owner (needed to disambiguate forks)
+      OWNER: ${{ github.repository_owner }}
+      # Actor (person who pushed the commits)
+      PUSHER: ${{ github.actor }}
+
+    steps:
+      # Required so gh CLI commands work against a checked-out repo
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      # Verify GitHub CLI is available (GH_TOKEN is automatically used from env)
+      - name: Verify GitHub CLI
+        run: gh --version
+
+      # Check if PR already exists early to avoid unnecessary work
+      - name: Check if PR already exists
+        id: check
+        run: |
+          set -euo pipefail
+          # Use gh pr list to reliably find open PRs from this branch to the base
+          PR_COUNT="$(gh pr list \
+            --repo "$REPO" \
+            --head "${BRANCH}" \
+            --base "${BASE}" \
+            --state open \
+            --json number \
+            --jq 'length')"
+
+          if [[ "$PR_COUNT" -gt 0 ]]; then
+            echo "Found $PR_COUNT open PR(s) from ${BRANCH} → ${BASE}. Skipping PR creation."
+            echo "exists=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "No open PR found from ${BRANCH} → ${BASE}. Will create PR."
+            echo "exists=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Extract PR title from branch name
+        if: steps.check.outputs.exists == 'false'
+        id: extract_title
+        run: |
+          set -euo pipefail
+
+          # Branch format: type/task-id/description
+          # Example: feature/86992mj37/add-pr-template
+          # Expected PR title: [CU-86992mj37] Add pr template | pusher-nickname
+
+          BRANCH="${BRANCH}"
+          PUSHER_NAME="${PUSHER}"
+          PR_TITLE=""
+
+          # Try to parse branch name: <type>/<task-id>/<description>
+          if [[ $BRANCH =~ ^[^/]+/([^/]+)/(.+)$ ]]; then
+            TASK_ID="${BASH_REMATCH[1]}"
+            DESCRIPTION="${BASH_REMATCH[2]}"
+            # Replace hyphens with spaces in description for title
+            DESCRIPTION="${DESCRIPTION//-/ }"
+            # Capitalize first letter
+            DESCRIPTION="$(tr '[:lower:]' '[:upper:]' <<< ${DESCRIPTION:0:1})${DESCRIPTION:1}"
+            PR_TITLE="[CU-${TASK_ID}] ${DESCRIPTION} | ${PUSHER_NAME}"
+          else
+            # Fallback to branch name if parsing fails
+            PR_TITLE="${BRANCH} | ${PUSHER_NAME}"
+          fi
+
+          echo "Extracted PR title: ${PR_TITLE}"
+          echo "title=${PR_TITLE}" >> "$GITHUB_OUTPUT"
+
+      - name: Create PR from current branch (if not exists)
+        if: steps.check.outputs.exists == 'false'
+        run: |
+          set -euo pipefail
+          
+          # Create PR with template if it exists, otherwise with empty body
+          if [ -f ".github/pull_request_template.md" ]; then
+            if ! gh pr create \
+              --repo "$REPO" \
+              --head "${BRANCH}" \
+              --base "${BASE}" \
+              --title "${{ steps.extract_title.outputs.title }}" \
+              --draft \
+              --body-file ".github/pull_request_template.md"; then
+              echo "Looks like a PR was created concurrently. Re-checking…"
+              gh pr view --repo "$REPO" --head "${BRANCH}" --base "${BASE}" --web || true
+            else
+              echo "✅ Successfully created draft PR from ${BRANCH} → ${BASE}"
+            fi
+          else
+            echo "Warning: PR template not found at .github/pull_request_template.md, using empty body"
+            if ! gh pr create \
+              --repo "$REPO" \
+              --head "${BRANCH}" \
+              --base "${BASE}" \
+              --title "${{ steps.extract_title.outputs.title }}" \
+              --draft \
+              --body ""; then
+              echo "Looks like a PR was created concurrently. Re-checking…"
+              gh pr view --repo "$REPO" --head "${BRANCH}" --base "${BASE}" --web || true
+            else
+              echo "✅ Successfully created draft PR from ${BRANCH} → ${BASE}"
+            fi
+          fi
