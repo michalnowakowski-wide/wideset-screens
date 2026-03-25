@@ -10,6 +10,40 @@ When in doubt about a prop, read the source:
 - `{Component}.types.ts` — all props and types
 - `{Component}.tsx` — sub-components attached to the main export
 
+> **For LLMs:** Before writing any component usage, read its `.variants.ts` file. Never guess variant values. See `CLAUDE.md` for design token class names, icon sizing, Tailwind caveats, and the browser MCP workflow.
+
+---
+
+## Design token classes (quick reference)
+
+Use these Tailwind utility classes for custom layout and wrapping elements. **Do not use `bg-background-color-primary` or similar — those do not exist.**
+
+| Token | Class |
+|-------|-------|
+| Page/card background | `bg-static-background` |
+| Sidebar / secondary surface | `bg-static-highlight-subtle` |
+| Hover / active state bg | `bg-static-highlight-base` |
+| Primary text | `text-static-base` |
+| Secondary / muted text | `text-static-subtle` |
+| Heading / strong text | `text-static-strong` |
+| Default border | `border-static-base` |
+| Divider / hairline | `border-static-subtle` |
+
+---
+
+## Icons
+
+```tsx
+import { IconDashboardLine, IconSearch } from '@widelab-development/design-system'
+
+// Icons are 1em × 1em SVGs — control size via font-size on a wrapper
+<span style={{ fontSize: 16, display: 'flex', alignItems: 'center' }}>
+  <IconDashboardLine />
+</span>
+```
+
+Available icons: see `packages/widelab-design-system/src/icons/index.ts`
+
 ---
 
 ## Button

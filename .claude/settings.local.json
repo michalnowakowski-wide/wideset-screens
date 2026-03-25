@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(update-config)",
+      "Bash(node:*)",
+      "mcp__playwright__browser_navigate",
+      "mcp__playwright__browser_take_screenshot",
+      "Bash(pnpm --filter starter add -D @tailwindcss/vite tailwindcss)",
+      "mcp__playwright__browser_evaluate"
+    ]
+  }
+}

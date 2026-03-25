@@ -28,6 +28,52 @@ Open this repo in [Cursor](https://www.cursor.com) or use [Claude Code](https://
 
 The AI will look up component APIs directly from the source in `packages/widelab-design-system/src/components/` — so it always uses correct prop names and variant values.
 
+## Browser MCP (visual AI iteration)
+
+The repo includes a **Playwright MCP server** that lets Claude Code see your running app in the browser — take screenshots, click around, and fix visual issues without you having to describe what's wrong.
+
+### First-time setup
+
+You only need to do this once.
+
+**1. Install Playwright browsers**
+
+Run this in your terminal:
+
+```bash
+npx playwright install chromium
+```
+
+This downloads the browser that Playwright controls (~150 MB). It takes a minute.
+
+**2. Restart Claude Code**
+
+Close and reopen Claude Code in this folder. The MCP server activates on startup.
+
+That's it — no API keys, no config files to edit.
+
+### Using it
+
+Make sure your dev server is running (`pnpm dev`), then just ask Claude:
+
+> *"Take a screenshot of localhost:5173 and fix anything that looks off"*
+
+> *"The sidebar looks weird — can you check it and improve it?"*
+
+> *"Click the Settings nav item and screenshot the result"*
+
+Claude will open the browser, capture what it sees, and edit the code to fix it — then screenshot again to confirm.
+
+### Troubleshooting
+
+**"Browser not found" error** — run `npx playwright install chromium` and restart Claude Code.
+
+**Nothing happens** — make sure `pnpm dev` is running and the app is reachable at `http://localhost:5173`.
+
+**MCP server not connecting** — open `/mcp` in Claude Code to check server status, or restart Claude Code.
+
+---
+
 ## Available components
 
 See [`docs/components.md`](./docs/components.md) for the full component reference with props and usage examples.
