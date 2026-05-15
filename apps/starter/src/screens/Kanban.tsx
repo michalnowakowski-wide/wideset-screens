@@ -158,6 +158,7 @@ function NavLink({ icon: Icon, label, active }: { icon: typeof IconAdd; label: s
     <a
       href="#"
       onClick={(e) => e.preventDefault()}
+      className={`ws-ghost ws-focus${active ? ' is-selected' : ''}`}
       style={{
         display: 'flex',
         alignItems: 'center',
@@ -181,6 +182,7 @@ function SpaceItem({ color, label }: { color: 'violet' | 'green' | 'blue'; label
     <a
       href="#"
       onClick={(e) => e.preventDefault()}
+      className="ws-ghost ws-focus"
       style={{
         display: 'flex',
         alignItems: 'center',
@@ -290,6 +292,7 @@ function SidebarContent() {
       <div style={{ padding: '12px 12px 4px' }}>
         <button
           type="button"
+          className="ws-ghost ws-focus"
           style={{
             width: '100%',
             display: 'flex',
@@ -602,6 +605,7 @@ function CardAssignee({ data }: { data: CardDataAssignee }) {
 function KanbanCard({ data }: { data: CardData }) {
   return (
     <div
+      className="ws-card"
       style={{
         background: 'var(--static-fill-foreground)',
         border: '1px solid var(--static-stroke-base)',

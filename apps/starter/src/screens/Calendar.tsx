@@ -132,6 +132,7 @@ function ChipEvent({ ev }: { ev: EventChip }) {
   const width = span > 1 ? span * 184 - 13 : '100%'
   return (
     <div
+      className="ws-chip"
       style={{
         width,
         background: t.bg,
@@ -158,6 +159,7 @@ function ChipEvent({ ev }: { ev: EventChip }) {
 function ShiftEvent({ ev }: { ev: EventShift }) {
   return (
     <div
+      className="ws-chip"
       style={{
         width: '100%',
         borderRadius: '6px 8px 8px 6px',
@@ -189,6 +191,7 @@ function CalendarCell({
   const topOffset = weekday ? 32 : 6
   return (
     <div
+      className="ws-cell"
       style={{
         width: colWidth,
         minWidth: colWidth,
@@ -310,6 +313,7 @@ function NavRow({
     <a
       href="#"
       onClick={(e) => e.preventDefault()}
+      className={`ws-ghost ws-focus${active ? ' is-selected' : ''}`}
       style={{
         display: 'flex',
         alignItems: 'center',
@@ -459,6 +463,7 @@ function TabButton({
   return (
     <button
       type="button"
+      className={`ws-ghost ws-focus${active ? ' is-selected' : ''}`}
       style={{
         display: 'flex',
         alignItems: 'center',
@@ -540,6 +545,7 @@ function ActionButton({
   return (
     <button
       type="button"
+      className={`ws-ghost ws-focus${active ? ' is-selected' : ''}`}
       style={{
         display: 'flex',
         alignItems: 'center',

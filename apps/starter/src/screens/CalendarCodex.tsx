@@ -146,6 +146,7 @@ function NavRow({
     <a
       href="#"
       onClick={(event) => event.preventDefault()}
+      className={`ws-ghost ws-focus${active ? ' is-selected' : ''}`}
       style={{
         display: 'flex',
         alignItems: 'center',
@@ -197,6 +198,7 @@ function ProjectRow({ label, tone }: { label: string; tone: ProjectTone }) {
     <a
       href="#"
       onClick={(event) => event.preventDefault()}
+      className="ws-ghost ws-focus"
       style={{
         display: 'flex',
         alignItems: 'center',
@@ -336,6 +338,7 @@ function TextButton({
   return (
     <button
       type="button"
+      className={`ws-ghost ws-focus${active ? ' is-selected' : ''}`}
       style={{
         display: 'flex',
         alignItems: 'center',
@@ -466,7 +469,7 @@ function EventChip({ event }: { event: Extract<CalendarEvent, { kind: 'chip' }> 
   }
 
   return (
-    <div style={style}>
+    <div className="ws-chip" style={style}>
       <span
         style={{
           fontSize: 12,
@@ -502,6 +505,7 @@ function ShiftEvent({ event }: { event: Extract<CalendarEvent, { kind: 'shift' }
   return (
     <div style={{ paddingTop: event.offset ?? 0 }}>
       <div
+        className="ws-chip"
         style={{
           width: '100%',
           borderRadius: '6px 8px 8px 6px',
@@ -576,6 +580,7 @@ function CalendarCell({
 
   return (
     <div
+      className="ws-cell"
       style={{
         width,
         minWidth: width,

@@ -430,6 +430,7 @@ function DataRow({
 }) {
   return (
     <div
+      className="ws-row"
       style={{
         display: 'flex',
         height: 32,
@@ -524,6 +525,7 @@ function TopHeader() {
             <button
               key={label}
               type="button"
+              className={`ws-ghost ws-focus${i === 0 ? ' is-selected' : ''}`}
               style={{
                 border: 'none',
                 background: 'transparent',

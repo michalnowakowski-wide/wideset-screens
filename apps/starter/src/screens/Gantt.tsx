@@ -179,6 +179,7 @@ function GanttBar({ bar }: { bar: Bar }) {
   const solid = bar.tone === 'solid'
   return (
     <div
+      className="ws-chip"
       style={{
         position: 'absolute',
         left: bar.start * WEEK_PX,
@@ -439,7 +440,7 @@ function SubtaskRow({
   trailing?: ReactNode
 }) {
   return (
-    <div style={{ display: 'flex', alignItems: 'center', gap: 16, padding: '8px 12px' }}>
+    <div className="ws-row" style={{ display: 'flex', alignItems: 'center', gap: 16, padding: '8px 12px' }}>
       <Checkbox checked={checked} />
       <span
         style={{

@@ -1,0 +1,67 @@
+/* ------------------------------------------------------------------ *
+ *  Interactive states for the prototype screens.
+ *
+ *  The screens are built with inline `style` objects, and an inline
+ *  value beats a normal class selector. So these state rules use
+ *  `!important` — confined to this file, which does nothing but
+ *  states — so hover / active / focus reliably win over the inline
+ *  base style without having to refactor every screen's inline CSS.
+ *
+ *  Apply via className:
+ *    ws-ghost     — transparent control (nav row, tab / action button)
+ *    is-selected  — modifier on a ws-ghost that is the current one
+ *    ws-focus     — adds a keyboard focus-visible ring
+ *    ws-row       — data-table row hover highlight
+ *    ws-card      — card hover elevation
+ *    ws-chip      — colored chip / timeline bar hover
+ *    ws-cell      — calendar day-cell hover
+ * ------------------------------------------------------------------ */
+
+.ws-ghost,
+.ws-row,
+.ws-cell {
+  transition: background-color 120ms ease;
+}
+
+/* Transparent control — subtle grey on hover, a step darker when pressed */
+.ws-ghost { cursor: pointer; }
+.ws-ghost:hover { background-color: var(--static-fill-alpha-subtle) !important; }
+.ws-ghost:active { background-color: var(--static-fill-alpha-base) !important; }
+
+/* An already-selected control starts grey, so it darkens further */
+.ws-ghost.is-selected:hover { background-color: var(--static-fill-alpha-base) !important; }
+.ws-ghost.is-selected:active { background-color: var(--static-fill-alpha-strong) !important; }
+
+/* Keyboard focus ring — shown for keyboard users, never on mouse click */
+.ws-focus:focus-visible {
+  outline: 2px solid var(--dynamic-stroke-primary-default) !important;
+  outline-offset: -2px;
+}
+
+/* Data-table row */
+.ws-row { cursor: pointer; }
+.ws-row:hover { background-color: var(--static-fill-alpha-subtle) !important; }
+
+/* Calendar day cell */
+.ws-cell { cursor: pointer; }
+.ws-cell:hover { background-color: var(--static-fill-alpha-subtle) !important; }
+
+/* Card — lifts with a soft shadow and a firmer border */
+.ws-card {
+  cursor: pointer;
+  transition: box-shadow 140ms ease, border-color 140ms ease;
+}
+.ws-card:hover {
+  border-color: var(--static-stroke-base) !important;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05), 0 6px 16px rgba(0, 0, 0, 0.09) !important;
+}
+
+/* Colored chip / timeline bar — slight darken + soft shadow */
+.ws-chip {
+  cursor: pointer;
+  transition: filter 120ms ease, box-shadow 120ms ease;
+}
+.ws-chip:hover {
+  filter: brightness(0.96);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
+}
