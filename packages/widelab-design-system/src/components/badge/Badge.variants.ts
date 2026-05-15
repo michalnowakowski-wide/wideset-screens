@@ -10,6 +10,7 @@ export const badgeVariants = cva(
         notice: 'bg-semantic-inverse-notice text-semantic-on-inverse-notice',
         info: 'bg-semantic-inverse-info text-semantic-on-inverse-info',
         neutral: 'bg-semantic-inverse-neutral text-semantic-on-inverse-neutral',
+        purple: 'bg-non-semantic-purple-strong text-non-semantic-purple-on-strong',
       },
       size: {
         sm: 'typography-caption-strong-md h-11 min-w-11 gap-2 p-1 px-4',
@@ -56,6 +57,11 @@ export const badgeVariants = cva(
         color: 'neutral',
         emphasis: 'low',
         className: 'bg-semantic-neutral text-semantic-on-subtle-neutral',
+      },
+      {
+        color: 'purple',
+        emphasis: 'low',
+        className: 'bg-non-semantic-purple-subtle text-non-semantic-purple-on-subtle',
       },
     ],
   },
